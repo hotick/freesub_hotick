@@ -18,20 +18,20 @@ proxies:
   servername: dl.google.com
   client-fingerprint: chrome
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - hotick
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: css.rbxcdn.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - hotick
   server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/WangCai2🇨🇳
+  sni: https://t.me/oneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - hotick
+  server: 160.187.100.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - hotick
   server: 116.213.43.43
@@ -46,20 +46,6 @@ proxies:
     short-id: ed571d022f7bc3bf
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - hotick
-  server: 34y35554.cloudflare.182682.xyz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-  tls: true
-  servername: tw1.bbusxxxh.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: tw1.bbusxxxh.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,7 +55,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 03 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 04 - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 05 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,6 +64,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 03 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 04 - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 05 - hotick
 rules:
 - MATCH,PROXIES

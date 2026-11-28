@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - hotick
-  server: 201.58.176.19
+  server: 48.102.138.212
   port: 443
   udp: true
   type: vless
@@ -13,11 +13,20 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: chrome
+    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
+    short-id: 68bf8009e520f8da
+  servername: lesson13.schoolpizorbz.xyz
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02 - hotick
+  server: 89.167.80.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: edge-test-01.arrowinout.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 03 - hotick
   server: 31.76.21.252
   port: 443
   udp: true
@@ -30,7 +39,41 @@ proxies:
     short-id: 190004e1840538bf
   servername: lesson5.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - hotick
+- name: 🇫🇮 芬兰 (Finland) 04 - hotick
+  server: 201.58.176.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  servername: lesson9.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - hotick
+  server: 94.183.164.119
+  port: 24433
+  udp: true
+  type: hysteria2
+  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  sni: 94.183.164.119
+  skip-cert-verify: true
+- name: 🇫🇮 芬兰 (Finland) 06 - hotick
+  server: 83.143.112.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 07 - hotick
   server: 2.27.122.255
   port: 443
   udp: true
@@ -43,7 +86,7 @@ proxies:
     short-id: d52d3ecf49447c2a
   servername: sun9-37.userapi.com
   client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 04 - hotick
+- name: 🇫🇮 芬兰 (Finland) 08 - hotick
   server: mail1.besttotaldns.com
   port: 443
   udp: true
@@ -54,15 +97,7 @@ proxies:
   servername: mail1.besttotaldns.com
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - hotick
-  server: 94.183.164.119
-  port: 24433
-  udp: true
-  type: hysteria2
-  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  sni: lakes.blog-forme.ru
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - hotick
+- name: 🇫🇮 芬兰 (Finland) 09 - hotick
   server: 31.76.8.195
   port: 443
   udp: true
@@ -75,17 +110,6 @@ proxies:
     short-id: ae3cdc4eca7374a8
   servername: lesson12.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 07 - hotick
-  server: 85.8.201.186
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7aa77858-f235-000c-9434-7ab060848b17
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cdn.mornismp.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,6 +122,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - hotick
   - 🇫🇮 芬兰 (Finland) 06 - hotick
   - 🇫🇮 芬兰 (Finland) 07 - hotick
+  - 🇫🇮 芬兰 (Finland) 08 - hotick
+  - 🇫🇮 芬兰 (Finland) 09 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -110,5 +136,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - hotick
   - 🇫🇮 芬兰 (Finland) 06 - hotick
   - 🇫🇮 芬兰 (Finland) 07 - hotick
+  - 🇫🇮 芬兰 (Finland) 08 - hotick
+  - 🇫🇮 芬兰 (Finland) 09 - hotick
 rules:
 - MATCH,PROXIES

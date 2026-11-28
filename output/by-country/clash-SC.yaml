@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - hotick
+  server: 5.157.10.2
+  port: 443
+  udp: true
+  type: vless
+  uuid: f88bc31a-c30a-4a7f-bca6-5bc95d5bb593
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: x6p656szvu_3CKLsJ4NtkooRvdTVGx7IoPca_p58_jA
+    short-id: fb442438e2223836
+  servername: sweringa.rottshieldsons.pics
+  client-fingerprint: chrome
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - hotick
   server: 46.29.255.123
   port: 59539
   udp: true
@@ -22,11 +35,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 02 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 02 - hotick
 rules:
 - MATCH,PROXIES

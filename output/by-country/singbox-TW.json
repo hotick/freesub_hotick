@@ -27,24 +27,24 @@
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
-      "server": "vpn-tw-002.fastervpn.world",
+      "server": "103.115.109.49",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "css.rbxcdn.com",
+        "server_name": "https://t.me/oneclickvpnkeys",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
-      "server": "103.115.109.49",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/WangCai2🇨🇳",
+        "server_name": "127.0.0.1",
         "insecure": true
       }
     },
@@ -70,25 +70,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - hotick",
-      "server": "34y35554.cloudflare.182682.xyz",
-      "server_port": 443,
-      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
-      "tls": {
-        "enabled": true,
-        "server_name": "tw1.bbusxxxh.top",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "tw1.bbusxxxh.top"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -96,8 +77,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 05 - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 04 - hotick"
       ]
     },
     {
@@ -107,8 +87,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 05 - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 04 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
