@@ -28,8 +28,20 @@ proxies:
     public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
     short-id: 4b198dc3bfffb7af
   servername: max.ru
-  client-fingerprint: chrome
+  client-fingerprint: qq
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - hotick
+  server: 82.202.182.12
+  port: 5269
+  udp: true
+  type: vless
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  tls: true
+  reality-opts:
+    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
+    short-id: 9473acb8aaf08627
+  servername: max.ru
+  client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - hotick
   server: 168.113.141.142
   port: 443
   udp: true
@@ -50,6 +62,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - hotick
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +71,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - hotick
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - hotick
 rules:
 - MATCH,PROXIES

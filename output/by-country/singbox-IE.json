@@ -5,21 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 01 (移动家宽) - hotick",
-      "server": "130.94.25.12",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 01 - hotick",
+      "server": "83.141.74.58",
       "server_port": 443,
-      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
+      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "navi.bankrate.com",
+        "server_name": "addons.mozilla.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
-          "short_id": "2da72ce6"
+          "public_key": "OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4",
+          "short_id": "c4e18b88"
         }
       }
     },
@@ -28,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 (移动家宽) - hotick"
+        "🇮🇪 爱尔兰 (Ireland) 01 - hotick"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 (移动家宽) - hotick"
+        "🇮🇪 爱尔兰 (Ireland) 01 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

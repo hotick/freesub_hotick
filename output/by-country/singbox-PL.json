@@ -7,25 +7,25 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - hotick",
       "server": "217.30.10.44",
-      "server_port": 9071,
+      "server_port": 9076,
       "method": "aes-256-cfb",
-      "password": "mENfxTFQpRKKh4As"
+      "password": "S2zDyyPcmZN2h8EC"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 02 - hotick",
       "server": "217.30.10.44",
-      "server_port": 9099,
+      "server_port": 9063,
       "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
+      "password": "aQqJbtwFGcCCaeL3"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 03 - hotick",
       "server": "217.30.10.44",
-      "server_port": 9076,
+      "server_port": 9071,
       "method": "aes-256-cfb",
-      "password": "S2zDyyPcmZN2h8EC"
+      "password": "mENfxTFQpRKKh4As"
     },
     {
       "type": "shadowsocks",
@@ -39,29 +39,63 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 05 - hotick",
       "server": "217.30.10.44",
-      "server_port": 9063,
+      "server_port": 9062,
       "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
+      "password": "tkhHVxxfM2QErBWe"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 06 - hotick",
       "server": "217.30.10.44",
-      "server_port": 9006,
+      "server_port": 9099,
       "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
+      "password": "7heRqkPG3hg4UnRm"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 07 - hotick",
-      "server": "217.30.10.44",
-      "server_port": 9042,
-      "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "server": "201.58.178.197",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson4.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk",
+          "short_id": "0df067145606c0b0"
+        }
+      }
     },
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 08 - hotick",
+      "server": "201.58.178.207",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson2.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo",
+          "short_id": "fd417540c0fab072"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 09 - hotick",
       "server": "177.202.76.30",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -82,7 +116,24 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 09 - hotick",
+      "tag": "🇵🇱 波兰 (Poland) 10 - hotick",
+      "server": "45.194.66.177",
+      "server_port": 443,
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 11 - hotick",
       "server": "201.58.178.236",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -103,28 +154,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 10 - hotick",
-      "server": "201.58.178.197",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson4.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk",
-          "short_id": "0df067145606c0b0"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 11 - hotick",
+      "tag": "🇵🇱 波兰 (Poland) 12 - hotick",
       "server": "48.102.174.147",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -145,45 +175,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 12 - hotick",
-      "server": "45.194.66.177",
-      "server_port": 443,
-      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "31tawwo0.virtual-network.lol",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 13 - hotick",
-      "server": "pl2r-a.hpdata.click",
-      "server_port": 443,
-      "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "wargaming.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg",
-          "short_id": "b41a7f2ce963d81a"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 14 - hotick",
       "server": "82.118.22.161",
       "server_port": 443,
       "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
@@ -193,7 +185,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -219,8 +211,7 @@
         "🇵🇱 波兰 (Poland) 10 - hotick",
         "🇵🇱 波兰 (Poland) 11 - hotick",
         "🇵🇱 波兰 (Poland) 12 - hotick",
-        "🇵🇱 波兰 (Poland) 13 - hotick",
-        "🇵🇱 波兰 (Poland) 14 - hotick"
+        "🇵🇱 波兰 (Poland) 13 - hotick"
       ]
     },
     {
@@ -239,8 +230,7 @@
         "🇵🇱 波兰 (Poland) 10 - hotick",
         "🇵🇱 波兰 (Poland) 11 - hotick",
         "🇵🇱 波兰 (Poland) 12 - hotick",
-        "🇵🇱 波兰 (Poland) 13 - hotick",
-        "🇵🇱 波兰 (Poland) 14 - hotick"
+        "🇵🇱 波兰 (Poland) 13 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
