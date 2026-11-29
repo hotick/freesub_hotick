@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - hotick
   server: 217.30.10.44
-  port: 9095
+  port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: N7j3pdTYkKmsy8CR
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 (Poland) 02 - hotick
   server: 217.30.10.44
   port: 9099
@@ -20,11 +20,11 @@ proxies:
   password: 7heRqkPG3hg4UnRm
 - name: 🇵🇱 波兰 (Poland) 03 - hotick
   server: 217.30.10.44
-  port: 9006
+  port: 9076
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
+  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 04 - hotick
   server: 217.30.10.44
   port: 9052
@@ -40,18 +40,21 @@ proxies:
   cipher: aes-256-cfb
   password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 (Poland) 06 - hotick
-  server: 45.194.66.177
-  port: 443
+  server: 217.30.10.44
+  port: 9006
   udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 07 - hotick
-  server: 201.58.178.207
+  server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 (Poland) 08 - hotick
+  server: 177.202.76.30
   port: 443
   udp: true
   type: vless
@@ -59,11 +62,11 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: fd417540c0fab072
-  servername: lesson2.schoolpizorbz.xyz
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+  servername: lesson14.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 - hotick
+- name: 🇵🇱 波兰 (Poland) 09 - hotick
   server: 201.58.178.236
   port: 443
   udp: true
@@ -75,8 +78,21 @@ proxies:
     public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
     short-id: d14566fcec627162
   servername: lesson1.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 09 - hotick
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 10 - hotick
+  server: 201.58.178.197
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  servername: lesson4.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 11 - hotick
   server: 48.102.174.147
   port: 443
   udp: true
@@ -89,14 +105,31 @@ proxies:
     short-id: 4e1a1a1c3d18869e
   servername: lesson15.schoolpizorbz.xyz
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 10 - hotick
-  server: 217.30.10.44
-  port: 9071
+- name: 🇵🇱 波兰 (Poland) 12 - hotick
+  server: 45.194.66.177
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 11 - hotick
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 13 - hotick
+  server: pl2r-a.hpdata.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg
+    short-id: b41a7f2ce963d81a
+  servername: wargaming.net
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 14 - hotick
   server: 82.118.22.161
   port: 443
   udp: true
@@ -125,6 +158,9 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 - hotick
   - 🇵🇱 波兰 (Poland) 10 - hotick
   - 🇵🇱 波兰 (Poland) 11 - hotick
+  - 🇵🇱 波兰 (Poland) 12 - hotick
+  - 🇵🇱 波兰 (Poland) 13 - hotick
+  - 🇵🇱 波兰 (Poland) 14 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -141,5 +177,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 - hotick
   - 🇵🇱 波兰 (Poland) 10 - hotick
   - 🇵🇱 波兰 (Poland) 11 - hotick
+  - 🇵🇱 波兰 (Poland) 12 - hotick
+  - 🇵🇱 波兰 (Poland) 13 - hotick
+  - 🇵🇱 波兰 (Poland) 14 - hotick
 rules:
 - MATCH,PROXIES

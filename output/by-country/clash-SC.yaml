@@ -5,19 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - hotick
-  server: 5.157.10.2
+  server: 45.207.207.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - hotick
+  server: 201.4.100.9
   port: 443
   udp: true
   type: vless
-  uuid: f88bc31a-c30a-4a7f-bca6-5bc95d5bb593
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: x6p656szvu_3CKLsJ4NtkooRvdTVGx7IoPca_p58_jA
-    short-id: fb442438e2223836
-  servername: sweringa.rottshieldsons.pics
-  client-fingerprint: chrome
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - hotick
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+  servername: betmenvpn.store
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - hotick
   server: 46.29.255.123
   port: 59539
   udp: true
@@ -28,7 +35,33 @@ proxies:
   reality-opts:
     public-key: R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ
   servername: cloudflare-dns.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - hotick
+  server: 136.234.179.41
+  port: 443
+  udp: true
+  type: vless
+  uuid: af74ebba-45ac-42de-93ad-795239baa870
+  tls: true
+  servername: v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws
+- name: 🇸🇨 塞舌尔 (Seychelles) 05 - hotick
+  server: 45.86.158.111
+  port: 443
+  udp: true
+  type: vless
+  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
+    short-id: aaf5efcafe9a1b1e
+  servername: c3f5cb9e.fi23.h1clayd.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +69,9 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - hotick
   - 🇸🇨 塞舌尔 (Seychelles) 02 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 04 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,5 +79,8 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - hotick
   - 🇸🇨 塞舌尔 (Seychelles) 02 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 04 - hotick
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - hotick
 rules:
 - MATCH,PROXIES
