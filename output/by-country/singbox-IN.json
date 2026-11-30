@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇮🇳 印度 (India) 01 - hotick",
+      "server": "64.227.160.216",
+      "server_port": 12502,
+      "method": "aes-128-gcm",
+      "password": "Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH"
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02 - hotick",
       "server": "13.140.56.100",
       "server_port": 14430,
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
@@ -19,7 +27,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - hotick",
+      "tag": "🇮🇳 印度 (India) 03 - hotick",
+      "server": "185.67.126.88",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 - hotick",
       "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
@@ -39,29 +63,17 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 03 - hotick",
+      "tag": "🇮🇳 印度 (India) 05 - hotick",
       "server": "152.67.8.205",
       "server_port": 80,
       "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
       "security": "auto",
       "transport": {
-        "type": "ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - hotick",
-      "server": "xray-ikmqcro3-rapid-river-6.cloady.io",
-      "server_port": 443,
-      "uuid": "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b",
-      "tls": {
-        "enabled": true,
-        "server_name": "xray-ikmqcro3-rapid-river-6.cloady.io",
-        "insecure": false
-      },
-      "transport": {
         "type": "ws",
-        "path": "/c54a815e676d9acc"
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0204"
+        }
       }
     },
     {
@@ -72,7 +84,8 @@
         "🇮🇳 印度 (India) 01 - hotick",
         "🇮🇳 印度 (India) 02 - hotick",
         "🇮🇳 印度 (India) 03 - hotick",
-        "🇮🇳 印度 (India) 04 - hotick"
+        "🇮🇳 印度 (India) 04 - hotick",
+        "🇮🇳 印度 (India) 05 - hotick"
       ]
     },
     {
@@ -82,7 +95,8 @@
         "🇮🇳 印度 (India) 01 - hotick",
         "🇮🇳 印度 (India) 02 - hotick",
         "🇮🇳 印度 (India) 03 - hotick",
-        "🇮🇳 印度 (India) 04 - hotick"
+        "🇮🇳 印度 (India) 04 - hotick",
+        "🇮🇳 印度 (India) 05 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
