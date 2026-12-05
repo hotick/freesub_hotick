@@ -11,19 +11,11 @@
       "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - hotick",
-      "server": "netherlandemg.zeromusix.top",
-      "server_port": 6464,
-      "method": "chacha20-ietf-poly1305",
-      "password": "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - hotick",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - hotick",
       "server": "37.221.76.116",
-      "server_port": 2093,
-      "uuid": "8b7a8f61-74c0-491f-bbba-ea153edb1a4b",
+      "server_port": 2092,
+      "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -34,8 +26,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM",
-          "short_id": "8a9725533854a7e8"
+          "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
+          "short_id": "716b7eba38125f3a"
         }
       }
     },
@@ -45,8 +37,7 @@
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - hotick",
-        "🇹🇷 土耳其 (Turkey) 02 - hotick",
-        "🇹🇷 土耳其 (Turkey) 03 - hotick"
+        "🇹🇷 土耳其 (Turkey) 02 - hotick"
       ]
     },
     {
@@ -54,8 +45,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - hotick",
-        "🇹🇷 土耳其 (Turkey) 02 - hotick",
-        "🇹🇷 土耳其 (Turkey) 03 - hotick"
+        "🇹🇷 土耳其 (Turkey) 02 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

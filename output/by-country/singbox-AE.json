@@ -22,6 +22,28 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 03 - hotick",
+      "server": "217.60.147.54",
+      "server_port": 443,
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
+      "tls": {
+        "enabled": true,
+        "server_name": "217.60.147.54",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 - hotick",
       "server": "95.174.68.188",
       "server_port": 14430,
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
@@ -30,27 +52,6 @@
         "path": "/vless",
         "headers": {
           "Host": "95.174.68.188"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - hotick",
-      "server": "vde.b.qaz.it.com",
-      "server_port": 9543,
-      "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
         }
       }
     },
@@ -69,6 +70,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - hotick",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -77,7 +99,8 @@
         "🇦🇪 阿联酋 (UAE) 02 - hotick",
         "🇦🇪 阿联酋 (UAE) 03 - hotick",
         "🇦🇪 阿联酋 (UAE) 04 - hotick",
-        "🇦🇪 阿联酋 (UAE) 05 - hotick"
+        "🇦🇪 阿联酋 (UAE) 05 - hotick",
+        "🇦🇪 阿联酋 (UAE) 06 - hotick"
       ]
     },
     {
@@ -88,7 +111,8 @@
         "🇦🇪 阿联酋 (UAE) 02 - hotick",
         "🇦🇪 阿联酋 (UAE) 03 - hotick",
         "🇦🇪 阿联酋 (UAE) 04 - hotick",
-        "🇦🇪 阿联酋 (UAE) 05 - hotick"
+        "🇦🇪 阿联酋 (UAE) 05 - hotick",
+        "🇦🇪 阿联酋 (UAE) 06 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
