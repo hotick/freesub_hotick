@@ -20,32 +20,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 02 - hotick",
-      "server": "82.117.225.12",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 - hotick",
-        "🇦🇺 澳大利亚 (Australia) 02 - hotick"
+        "🇦🇺 澳大利亚 (Australia) 01 - hotick"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - hotick",
-        "🇦🇺 澳大利亚 (Australia) 02 - hotick"
+        "🇦🇺 澳大利亚 (Australia) 01 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

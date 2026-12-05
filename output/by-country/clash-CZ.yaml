@@ -5,29 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - hotick
-  server: 195.123.245.241
+  server: 138.124.37.18
   port: 443
   udp: true
   type: vless
-  uuid: 7c053ca8-38cc-45e2-930c-eda1fd66f903
-  flow: xtls-rprx-vision
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
   tls: true
   reality-opts:
-    public-key: hlY5ce1UsVIgE46y5PlEZhUsSaXUnCtoDLLaGrhInjw
-    short-id: 23d0950d60bc0d5b
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
+    public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
+  servername: de-modx.nodexphere.net
+  client-fingerprint: firefox
+- name: 🇨🇿 捷克 (Czech) 02 - hotick
+  server: 153.76.190.31
+  port: 2083
+  udp: true
+  type: vless
+  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
+  tls: true
+  servername: speedtestmark.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: speedtestmark.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - hotick
+  - 🇨🇿 捷克 (Czech) 02 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - hotick
+  - 🇨🇿 捷克 (Czech) 02 - hotick
 rules:
 - MATCH,PROXIES

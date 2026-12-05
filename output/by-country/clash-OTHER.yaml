@@ -5,46 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hotick
-  server: 104.27.88.172
+  server: 104.17.147.222
   port: 80
   udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-52108a2d5224
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /api/ws
+    path: /ws
     headers:
-      Host: web-app-nr6wpa.app-tp57xz.workers.dev
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 02 - hotick
-  server: 104.21.57.84
-  port: 8443
+  server: 104.17.147.222
+  port: 80
   udp: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws?ed=2048
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 03 - hotick
-  server: 104.21.57.84
-  port: 8443
+  server: 104.17.147.222
+  port: 80
   udp: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
