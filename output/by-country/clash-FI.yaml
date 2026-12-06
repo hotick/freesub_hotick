@@ -5,17 +5,39 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - hotick
-  server: 45.144.234.157
-  port: 14430
+  server: fin1.nfnpx.online
+  port: 443
   udp: true
   type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: fin1.nfnpx.online
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02 - hotick
+  server: 95.216.27.15
+  port: 2054
+  udp: true
+  type: vless
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  tls: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - hotick
+  server: fi.alderfield.apruxdomain.xyz
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: fi.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 04 - hotick
   server: 77.83.247.149
   port: 443
   udp: true
@@ -28,36 +50,7 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03 - hotick
-  server: 177.202.65.183
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: fi.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 04 - hotick
-  server: 138.124.241.81
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
-  sni: media.embrofree.org
-  skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 05 - hotick
-  server: 72.35.246.39
-  port: 2053
-  udp: true
-  type: vless
-  uuid: b6c29ae7-4748-4049-b642-b695c0d2c776
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TSOm7XIZvGzYoCbh_lFFA9PTQJqI-JU5kKIAffGmUWg
-    short-id: 5e39e518bfac6392
-  servername: vk.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 06 - hotick
   server: 2.27.122.255
   port: 443
   udp: true
@@ -70,42 +63,56 @@ proxies:
     short-id: d52d3ecf49447c2a
   servername: sun9-37.userapi.com
   client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 07 - hotick
-  server: 84.22.150.39
-  port: 7443
-  udp: true
-  type: vless
-  uuid: 5cc814de-2bbb-4409-ad8c-ee841ca7bad1
-  tls: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 08 - hotick
-  server: 45.15.186.177
-  port: 23545
-  udp: true
-  type: vless
-  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
-    short-id: 4c9499e6fc251e0c
-  servername: fi-1.udpstream.shop
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 09 - hotick
-  server: 48.102.142.245
+- name: 🇫🇮 芬兰 (Finland) 06 - hotick
+  server: 138.124.241.81
   port: 443
   udp: true
   type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  sni: media.embrofree.org
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 07 - hotick
+  server: docs.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: docs.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇫🇮 芬兰 (Finland) 08 - hotick
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇫🇮 芬兰 (Finland) 09 - hotick
+  server: storage-finland.peregrine-sub.net
+  port: 25353
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+  servername: storage-finland.peregrine-sub.net
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 10 - hotick
+  server: fi-reserv.alderfield.apruxdomain.xyz
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 26a4d668-904e-4fe9-874c-66860c593549
   sni: fi-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -120,6 +127,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 07 - hotick
   - 🇫🇮 芬兰 (Finland) 08 - hotick
   - 🇫🇮 芬兰 (Finland) 09 - hotick
+  - 🇫🇮 芬兰 (Finland) 10 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -134,5 +142,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 07 - hotick
   - 🇫🇮 芬兰 (Finland) 08 - hotick
   - 🇫🇮 芬兰 (Finland) 09 - hotick
+  - 🇫🇮 芬兰 (Finland) 10 - hotick
 rules:
 - MATCH,PROXIES
