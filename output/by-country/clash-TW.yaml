@@ -5,13 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - hotick
-  server: 103.115.109.49
+  server: 103.246.219.153
   port: 443
   udp: true
   type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
-  skip-cert-verify: true
+  password: kmFFq58o-3S3CApfRMdeNjnA
+  sni: sky2.tw.fastline0927.com
+  skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - hotick
   server: 103.246.219.152
   port: 443
@@ -26,6 +26,48 @@ proxies:
   servername: www.apple.com
   client-fingerprint: firefox
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - hotick
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - hotick
+  server: xw600.tw.fastinterbf.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
+    short-id: 7dfc093ffd580612
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - hotick
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - hotick
+  server: xw1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: dabd7ab0701e8e66
+  servername: www.hdtou.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - hotick
   server: 156.245.236.104
   port: 59317
   udp: true
@@ -34,14 +76,6 @@ proxies:
   network: ws
   ws-opts:
     path: /adac6223
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - hotick
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +85,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 03 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 04 - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 05 - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 06 - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 07 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +97,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 03 - hotick
   - 🇹🇼 中国台湾 (Taiwan) 04 - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 05 - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 06 - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 07 - hotick
 rules:
 - MATCH,PROXIES
