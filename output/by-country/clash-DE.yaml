@@ -5,119 +5,109 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - hotick
-  server: 185.176.204.18
-  port: 19999
+  server: 136.176.66.193
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
 - name: 🇩🇪 德国 (Germany) 02 - hotick
-  server: 193.108.116.98
-  port: 19999
+  server: 107.151.141.97
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
 - name: 🇩🇪 德国 (Germany) 03 - hotick
-  server: 159.195.207.238
-  port: 49313
-  udp: true
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇩🇪 德国 (Germany) 04 - hotick
-  server: 34.245.79.222
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 05 - hotick
-  server: 138.201.189.65
-  port: 1080
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-- name: 🇩🇪 德国 (Germany) 06 - hotick
-  server: 47.245.174.67
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 07 - hotick
   server: 8.211.33.153
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 08 - hotick
-  server: 107.151.141.229
+- name: 🇩🇪 德国 (Germany) 04 - hotick
+  server: 8.209.117.187
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-- name: 🇩🇪 德国 (Germany) 09 - hotick
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 05 - hotick
+  server: 8.220.81.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 06 - hotick
   server: 47.91.77.165
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 07 - hotick
+  server: 185.176.204.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 08 - hotick
+  server: 8.209.100.119
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 09 - hotick
+  server: 103.215.127.33
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
 - name: 🇩🇪 德国 (Germany) 10 - hotick
-  server: 47.254.148.169
+  server: 8.211.50.195
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 11 - hotick
-  server: 3.72.1.172
+  server: 34.242.236.69
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 12 - hotick
-  server: 169.150.210.233
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 13 - hotick
-  server: 163.245.42.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 14 - hotick
-  server: 163.245.42.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 15 - hotick
-  server: 89.127.3.124
+  server: 18.132.194.203
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 13 - hotick
+  server: 193.108.116.98
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 14 - hotick
+  server: 138.201.189.65
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇩🇪 德国 (Germany) 15 - hotick
+  server: 159.195.207.238
+  port: 49313
+  udp: true
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - name: 🇩🇪 德国 (Germany) 16 - hotick
   server: 9.247.23.209
   port: 443
@@ -143,26 +133,6 @@ proxies:
   servername: mother-earth.fyi
   client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 18 - hotick
-  server: 18.132.194.203
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 19 - hotick
-  server: 109.106.15.99
-  port: 443
-  udp: true
-  type: vless
-  uuid: c1e03378-a52a-0004-898a-1edd57c26ed5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: key-master-saver.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 20 - hotick
   server: 185.177.229.95
   port: 1270
   udp: true
@@ -173,38 +143,54 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 21 - hotick
-  server: 193.108.119.87
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 22 - hotick
-  server: 146.70.20.147
+- name: 🇩🇪 德国 (Germany) 19 - hotick
+  server: 172.104.240.130
   port: 8080
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 23 - hotick
-  server: 37.46.199.138
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: vlesse.fsonwon.tech
+- name: 🇩🇪 德国 (Germany) 20 - hotick
+  server: 163.245.42.56
   port: 443
   udp: true
   type: vless
-  uuid: 792adb6f-cf3d-0004-92a7-018295ec24e6
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: brointelengence.com
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 24 - hotick
+- name: 🇩🇪 德国 (Germany) 21 - hotick
+  server: 216.106.187.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 22 - hotick
+  server: 163.245.42.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 23 - hotick
   server: 57.129.41.216
   port: 80
   udp: true
@@ -213,21 +199,10 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇩🇪 德国 (Germany) 25 - hotick
-  server: 151.241.173.112
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
-    short-id: 8a8fb1485bee7c6b
-  servername: www.apple.com
-  client-fingerprint: ''
-- name: 🇩🇪 德国 (Germany) 26 - hotick
-  server: 195.206.235.72
+    headers:
+      Host: ov-germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 24 - hotick
+  server: 201.8.71.251
   port: 443
   udp: true
   type: vless
@@ -238,49 +213,21 @@ proxies:
     short-id: e572b6579ea525d4
   servername: 71b840t.de7.h1clayd.click
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 27 - hotick
-  server: 3.9.13.148
-  port: 443
+- name: 🇩🇪 德国 (Germany) 25 - hotick
+  server: 169.150.210.233
+  port: 8080
   udp: true
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 28 - hotick
-  server: 152.53.182.222
-  port: 8443
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 (Germany) 26 - hotick
+  server: 146.70.20.147
+  port: 8080
   udp: true
-  type: vless
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  servername: www.github.com
-  client-fingerprint: ios
-- name: 🇩🇪 德国 (Germany) 29 - hotick
-  server: 37.46.199.138
-  port: 443
-  udp: true
-  type: vless
-  uuid: 14185c26-c66d-0004-ac76-8718af263464
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: key-master-saver.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 30 - hotick
-  server: 91.107.169.224
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 31 - hotick
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 (Germany) 27 - hotick
   server: 178.104.236.189
   port: 8455
   udp: true
@@ -293,27 +240,115 @@ proxies:
     short-id: 802d309a6102f126
   servername: ads.x5.ru
   client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 28 - hotick
+  server: 91.107.169.224
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+- name: 🇩🇪 德国 (Germany) 29 - hotick
+  server: 2.31.148.116
+  port: 4444
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6rb6UxUGSCTM1c-Grz3QyRbnsjynlDbv
+- name: 🇩🇪 德国 (Germany) 30 - hotick
+  server: 49.13.132.54
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 8bc73eae-38eb-4d6b-8a63-855d1aa14cfa
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.54.132.13.49.clients.your-server.de
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 31 - hotick
+  server: 104.24.181.93
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579eefp=unsafe
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
 - name: 🇩🇪 德国 (Germany) 32 - hotick
-  server: 216.106.187.170
+  server: 185.255.115.103
   port: 443
   udp: true
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
   tls: true
-  servername: kuruish.org
-  skip-cert-verify: true
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: ios
 - name: 🇩🇪 德国 (Germany) 33 - hotick
-  server: 2.27.41.111
+  server: 109.106.15.99
   port: 443
   udp: true
-  type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: de.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
+  type: vless
+  uuid: c1e03378-a52a-0004-898a-1edd57c26ed5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 34 - hotick
-  server: 185.246.223.36
-  port: 8443
+  server: 151.241.173.112
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
+    short-id: 8a8fb1485bee7c6b
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 35 - hotick
+  server: 179.254.148.55
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: ger4.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 36 - hotick
+  server: 37.46.199.138
+  port: 443
+  udp: true
+  type: vless
+  uuid: 14185c26-c66d-0004-ac76-8718af263464
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 37 - hotick
+  server: 177.3.216.57
+  port: 443
   udp: true
   type: vless
   uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
@@ -323,29 +358,15 @@ proxies:
     public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
     short-id: 8f3c6e2a1b5d4f09
   servername: tradingview.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 35 - hotick
-  server: vlesse.fsonwon.tech
-  port: 8080
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 38 - hotick
+  server: 213.202.208.199
+  port: 5000
   udp: true
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 (Germany) 36 - hotick
-  server: 177.3.221.167
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 26a4d668-904e-4fe9-874c-66860c593549
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 37 - hotick
+  type: ss
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: 🇩🇪 德国 (Germany) 39 - hotick
   server: 82.118.19.153
   port: 443
   udp: true
@@ -357,24 +378,151 @@ proxies:
     public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
     short-id: 670ed9f350bd8ee0
   servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 40 - hotick
+  server: 152.53.182.222
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 38 - hotick
-  server: 185.255.115.237
+- name: 🇩🇪 德国 (Germany) 41 - hotick
+  server: 49.12.106.247
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  sni: 49.12.106.247
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+- name: 🇩🇪 德国 (Germany) 42 - hotick
+  server: 01zhuweyungs.foxvpn551144.workers.dev
   port: 443
   udp: true
   type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  uuid: 50414e45-4c5f-5a45-5553-94f3a9eb1425
+  tls: true
+  servername: 01zhuweyungs.foxvpn551144.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/94f3a9eb1425
+    headers:
+      Host: 01zhuweyungs.foxvpn551144.workers.dev
+- name: 🇩🇪 德国 (Germany) 43 - hotick
+  server: ov-germany1.09vpn.com
+  port: 80
+  udp: true
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇩🇪 德国 (Germany) 44 - hotick
+  server: 31.58.118.183
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 45 - hotick
+  server: static.104.7.18.78.clients.your-server.de
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 9dc04454-fa71-494d-92c5-0618332a9c77
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.107.217.233.167.clients.your-server.de
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 46 - hotick
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
-    short-id: 9e2a54a22596a95d
-  servername: fdd919g.de40.hopnode.icu
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 47 - hotick
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ef359a01db50
-- name: 🇩🇪 德国 (Germany) 39 - hotick
-  server: vlesse.fsonwon.tech
+- name: 🇩🇪 德国 (Germany) 48 - hotick
+  server: avgobeat.org
+  port: 443
+  udp: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: avgobeat.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: 🇩🇪 德国 (Germany) 49 - hotick
+  server: 188.114.97.3
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🇩🇪 德国 (Germany) 50 - hotick
+  server: 91.107.188.129
+  port: 2083
+  udp: true
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇩🇪 德国 (Germany) 51 - hotick
+  server: static.252.108.99.91.clients.your-server.de
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 8bc73eae-38eb-4d6b-8a63-855d1aa14cfa
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.229.163.46.78.clients.your-server.de
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 52 - hotick
+  server: 172.104.240.130
   port: 443
   udp: true
   type: vmess
@@ -389,60 +537,22 @@ proxies:
     path: /vmess
     headers:
       Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 (Germany) 40 - hotick
-  server: vde.b.qaz.it.com
-  port: 9543
+- name: 🇩🇪 德国 (Germany) 53 - hotick
+  server: 80.240.18.227
+  port: 10051
   udp: true
   type: vless
-  uuid: fdbffe99-2c3f-4e6e-8f95-b630986fba22
-  flow: xtls-rprx-vision
+  uuid: f4d859eb-abc6-4c57-9eee-8fe9e2ef0f94
   tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 41 - hotick
-  server: 47.254.183.65
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 42 - hotick
-  server: 47.254.183.65
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 43 - hotick
-  server: vde.b.qaz.it.com
-  port: 9543
-  udp: true
-  type: vless
-  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 44 - hotick
-  server: 91.107.188.129
-  port: 2083
-  udp: true
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  servername: site.check-looks.space
+  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
-- name: 🇩🇪 德国 (Germany) 45 - hotick
+    path: /@Marisa_kristi
+    headers:
+      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+- name: 🇩🇪 德国 (Germany) 54 - hotick
   server: 191.217.215.228
   port: 2096
   udp: true
@@ -451,55 +561,110 @@ proxies:
   tls: true
   servername: st3b6e5.rumedia-cdn.com
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /cdn/v3/live
-- name: 🇩🇪 德国 (Germany) 46 - hotick
-  server: vde.b.qaz.it.com
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 8c0690fc-6fc2-45fd-b41d-60ec999eb70f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 47 - hotick
-  server: 82.39.171.12
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 55 - hotick
+  server: 6izx53eiuuzs.sandy-canyon-9143.workers.dev
   port: 443
   udp: true
   type: vless
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  flow: xtls-rprx-vision
+  uuid: 50414e45-4c5f-5a45-5553-17877f908191
   tls: true
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  servername: yahoo.com
+  servername: 6izx53eiuuzs.sandy-canyon-9143.workers.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 48 - hotick
-  server: dc1.evilnet.lat
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/17877f908191
+    headers:
+      Host: 6izx53eiuuzs.sandy-canyon-9143.workers.dev
+- name: 🇩🇪 德国 (Germany) 56 - hotick
+  server: c3c488t.de27.hopnode.icu
   port: 443
   udp: true
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 49 - hotick
-  server: 49.12.106.247
-  port: 8443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 57 - hotick
+  server: voucherportal.cleanfoodshop.org
+  port: 443
   udp: true
-  type: hysteria2
-  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
-  sni: 49.12.106.247
+  type: vless
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  tls: true
+  servername: voucherportal.cleanfoodshop.org
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
-- name: 🇩🇪 德国 (Germany) 50 - hotick
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
+- name: 🇩🇪 德国 (Germany) 58 - hotick
+  server: 185.125.103.62
+  port: 8082
+  udp: true
+  type: vless
+  uuid: e431e7d1-2bbe-4907-8015-29f05d3558ac
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇩🇪 德国 (Germany) 59 - hotick
+  server: 157.254.38.210
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 60 - hotick
+  server: 91.107.185.86
+  port: 16893
+  udp: true
+  type: vless
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  tls: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 61 - hotick
+  server: 46.62.152.237
+  port: 8009
+  udp: true
+  type: vless
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  tls: true
+  servername: hy.cksurge.ir
+  skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 62 - hotick
+  server: web.belka.tv
+  port: 443
+  udp: true
+  type: vless
+  uuid: 721a4f21-c72f-4bf4-b2db-c2b35756a98b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+  servername: web.belka.tv
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 63 - hotick
   server: 46.149.68.20
   port: 8457
   udp: true
@@ -512,106 +677,89 @@ proxies:
     short-id: 802d309a6102f126
   servername: ads.x5.ru
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 51 - hotick
-  server: 195.206.235.202
-  port: 443
+- name: 🇩🇪 德国 (Germany) 64 - hotick
+  server: vde.b.qaz.it.com
+  port: 9543
   udp: true
   type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-  servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 52 - hotick
-  server: OV-Germany1.09vpn.com
-  port: 80
-  udp: true
-  type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 53 - hotick
-  server: 157.254.38.210
-  port: 20003
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 54 - hotick
-  server: 104.21.63.142
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 55 - hotick
-  server: 46.62.152.237
-  port: 8009
-  udp: true
-  type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  tls: true
-  servername: hy.cksurge.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 56 - hotick
-  server: 93.123.101.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: a346c521-7a7f-452b-9356-a4893feb5982
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-  servername: de14-r.bankai.party
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 57 - hotick
-  server: 57.129.113.16
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 58 - hotick
-  server: 212.17.225.65
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-  servername: ger10.starmy.store
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 59 - hotick
-  server: 136.176.66.193
+- name: 🇩🇪 德国 (Germany) 65 - hotick
+  server: 82.39.171.12
   port: 443
+  udp: true
+  type: vless
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  servername: yahoo.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 66 - hotick
+  server: 45.129.242.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 67 - hotick
+  server: 185.255.115.237
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
+    short-id: 9e2a54a22596a95d
+  servername: fdd919g.de40.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ef359a01db50
+- name: 🇩🇪 德国 (Germany) 68 - hotick
+  server: 144.31.125.60
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
+    short-id: 85c86a9863
+  servername: www.intel.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 69 - hotick
+  server: 178.105.180.142
+  port: 4443
+  udp: true
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+- name: 🇩🇪 德国 (Germany) 70 - hotick
+  server: 201.79.86.171
+  port: 157
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-- name: 🇩🇪 德国 (Germany) 60 - hotick
-  server: 47.91.73.73
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 61 - hotick
+  password: DMOtVNe6RODF8kRMNmzCrw
+- name: 🇩🇪 德国 (Germany) 71 - hotick
   server: a8083et.de21.nodegate.club
   port: 443
   udp: true
@@ -623,107 +771,77 @@ proxies:
     short-id: 39496c3904d5ab31
   servername: a8083et.de21.nodegate.club
   client-fingerprint: ios
-- name: 🇩🇪 德国 (Germany) 62 - hotick
-  server: 104.18.0.181
-  port: 2052
+- name: 🇩🇪 德国 (Germany) 72 - hotick
+  server: 57.129.113.16
+  port: 8388
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 63 - hotick
-  server: 172.67.146.84
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 64 - hotick
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 73 - hotick
   server: 178.162.254.38
   port: 8388
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: 🇩🇪 德国 (Germany) 65 - hotick
-  server: 45.129.242.56
-  port: 443
+- name: 🇩🇪 德国 (Germany) 74 - hotick
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇩🇪 德国 (Germany) 75 - hotick
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇩🇪 德国 (Germany) 76 - hotick
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇩🇪 德国 (Germany) 77 - hotick
+  server: vde.b.qaz.it.com
+  port: 9543
   udp: true
   type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  uuid: 8c0690fc-6fc2-45fd-b41d-60ec999eb70f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 66 - hotick
-  server: 45.129.242.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 67 - hotick
-  server: 45.129.242.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  servername: www.cloudflare.com
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 68 - hotick
-  server: 45.129.242.56
+- name: 🇩🇪 德国 (Germany) 78 - hotick
+  server: 93.123.101.198
   port: 443
   udp: true
   type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  servername: www.cloudflare.com
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+  servername: de14-r.bankai.party
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 69 - hotick
-  server: 178.105.180.142
-  port: 4443
+- name: 🇩🇪 德国 (Germany) 79 - hotick
+  server: 104.16.0.1
+  port: 2052
   udp: true
-  type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  alterId: 0
-  cipher: auto
-- name: 🇩🇪 德国 (Germany) 70 - hotick
-  server: 47.254.167.157
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 71 - hotick
-  server: 8.209.106.54
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -800,6 +918,14 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 69 - hotick
   - 🇩🇪 德国 (Germany) 70 - hotick
   - 🇩🇪 德国 (Germany) 71 - hotick
+  - 🇩🇪 德国 (Germany) 72 - hotick
+  - 🇩🇪 德国 (Germany) 73 - hotick
+  - 🇩🇪 德国 (Germany) 74 - hotick
+  - 🇩🇪 德国 (Germany) 75 - hotick
+  - 🇩🇪 德国 (Germany) 76 - hotick
+  - 🇩🇪 德国 (Germany) 77 - hotick
+  - 🇩🇪 德国 (Germany) 78 - hotick
+  - 🇩🇪 德国 (Germany) 79 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -876,5 +1002,13 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 69 - hotick
   - 🇩🇪 德国 (Germany) 70 - hotick
   - 🇩🇪 德国 (Germany) 71 - hotick
+  - 🇩🇪 德国 (Germany) 72 - hotick
+  - 🇩🇪 德国 (Germany) 73 - hotick
+  - 🇩🇪 德国 (Germany) 74 - hotick
+  - 🇩🇪 德国 (Germany) 75 - hotick
+  - 🇩🇪 德国 (Germany) 76 - hotick
+  - 🇩🇪 德国 (Germany) 77 - hotick
+  - 🇩🇪 德国 (Germany) 78 - hotick
+  - 🇩🇪 德国 (Germany) 79 - hotick
 rules:
 - MATCH,PROXIES

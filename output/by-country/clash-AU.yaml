@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - hotick
+  server: 192.9.179.140
+  port: 51000
+  udp: true
+  type: hysteria2
+  password: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
+  sni: cn.cremedelamer.com
+  skip-cert-verify: true
+- name: 🇦🇺 澳大利亚 (Australia) 02 - hotick
   server: 152.67.115.203
   port: 443
   udp: true
@@ -20,11 +28,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇦🇺 澳大利亚 (Australia) 01 - hotick
+  - 🇦🇺 澳大利亚 (Australia) 02 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇦🇺 澳大利亚 (Australia) 01 - hotick
+  - 🇦🇺 澳大利亚 (Australia) 02 - hotick
 rules:
 - MATCH,PROXIES
