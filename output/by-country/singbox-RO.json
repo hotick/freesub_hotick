@@ -6,13 +6,13 @@
     {
       "type": "hysteria2",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - hotick",
-      "server": "185.156.44.99",
+      "server": "72.5.43.195",
       "server_port": 443,
-      "password": "gf1:gfhysteria2024",
+      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
       "tls": {
         "enabled": true,
-        "server_name": "google.com",
-        "insecure": true
+        "server_name": "buch-3.turbo-tunnel.com",
+        "insecure": false
       }
     },
     {
@@ -37,12 +37,25 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - hotick",
+      "server": "185.156.44.99",
+      "server_port": 443,
+      "password": "gf1:gfhysteria2024",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amazon.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - hotick",
-        "🇷🇴 罗马尼亚 (Romania) 02 - hotick"
+        "🇷🇴 罗马尼亚 (Romania) 02 - hotick",
+        "🇷🇴 罗马尼亚 (Romania) 03 - hotick"
       ]
     },
     {
@@ -50,7 +63,8 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - hotick",
-        "🇷🇴 罗马尼亚 (Romania) 02 - hotick"
+        "🇷🇴 罗马尼亚 (Romania) 02 - hotick",
+        "🇷🇴 罗马尼亚 (Romania) 03 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

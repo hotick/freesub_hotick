@@ -6,46 +6,6 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 - hotick",
-      "server": "178.212.35.198",
-      "server_port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-          "short_id": "6bdc8320"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - hotick",
-      "server": "93.152.217.175",
-      "server_port": 443,
-      "uuid": "cb37b50d-6568-0003-a138-793bc34e02ca",
-      "tls": {
-        "enabled": true,
-        "server_name": "insightfailover.ratethatrestaurant.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03 - hotick",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -54,7 +14,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -65,27 +25,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - hotick",
-      "server": "insightfailover.ratethatrestaurant.org",
-      "server_port": 443,
-      "uuid": "cb37b50d-6568-0003-a138-793bc34e02ca",
-      "tls": {
-        "enabled": true,
-        "server_name": "insightfailover.ratethatrestaurant.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05 - hotick",
+      "tag": "🇮🇳 印度 (India) 02 - hotick",
       "server": "13.140.56.100",
       "server_port": 14430,
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
@@ -99,57 +39,34 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 06 - hotick",
-      "server": "img2.plumstatic.com",
+      "tag": "🇮🇳 印度 (India) 03 - hotick",
+      "server": "178.212.35.198",
       "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
         "enabled": true,
-        "server_name": "img2.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 07 - hotick",
-      "server": "wallweb-fae2.shipzo.tech",
-      "server_port": 443,
-      "uuid": "6b08d5f8-26dc-4188-9367-08383530a4a2",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-fae2.shipzo.tech",
-        "insecure": false,
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "wallweb-fae2.shipzo.tech"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 08 - hotick",
-      "server": "xray-dmr3b3hy-calm-maple-7.cloady.io",
+      "tag": "🇮🇳 印度 (India) 04 - hotick",
+      "server": "13.140.74.242",
       "server_port": 443,
       "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
       "tls": {
         "enabled": true,
         "server_name": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -160,17 +77,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 09 - hotick",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -178,12 +84,7 @@
         "🇮🇳 印度 (India) 01 - hotick",
         "🇮🇳 印度 (India) 02 - hotick",
         "🇮🇳 印度 (India) 03 - hotick",
-        "🇮🇳 印度 (India) 04 - hotick",
-        "🇮🇳 印度 (India) 05 - hotick",
-        "🇮🇳 印度 (India) 06 - hotick",
-        "🇮🇳 印度 (India) 07 - hotick",
-        "🇮🇳 印度 (India) 08 - hotick",
-        "🇮🇳 印度 (India) 09 - hotick"
+        "🇮🇳 印度 (India) 04 - hotick"
       ]
     },
     {
@@ -193,12 +94,7 @@
         "🇮🇳 印度 (India) 01 - hotick",
         "🇮🇳 印度 (India) 02 - hotick",
         "🇮🇳 印度 (India) 03 - hotick",
-        "🇮🇳 印度 (India) 04 - hotick",
-        "🇮🇳 印度 (India) 05 - hotick",
-        "🇮🇳 印度 (India) 06 - hotick",
-        "🇮🇳 印度 (India) 07 - hotick",
-        "🇮🇳 印度 (India) 08 - hotick",
-        "🇮🇳 印度 (India) 09 - hotick"
+        "🇮🇳 印度 (India) 04 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

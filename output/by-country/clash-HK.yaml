@@ -5,49 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - hotick
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - hotick
-  server: 82.29.36.252
+  server: 8.210.92.38
   port: 443
   udp: true
   type: vless
-  uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U
-  servername: www.mtr.com.hk
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - hotick
-  server: vpn-hk-004.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - hotick
-  server: 202.146.222.54
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - hotick
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: google.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - hotick
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - hotick
   server: hk3n.wxgqlfx.vip
   port: 35193
   udp: true
@@ -60,7 +30,15 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - hotick
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - hotick
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - hotick
   server: 202.146.222.89
   port: 443
   udp: true
@@ -68,13 +46,33 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: https://t.me/clashv8🇨🇳
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - hotick
-  server: 31.57.108.24
-  port: 154
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - hotick
+  server: 202.146.222.29
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: httpst.mewangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - hotick
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - hotick
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  udp: true
+  type: vmess
+  uuid: rootface
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /tg@rootface
 proxy-groups:
 - name: PROXIES
   type: select
@@ -87,7 +85,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 05 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 06 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 07 - hotick
-  - 🇭🇰 中国香港 (Hong Kong) 08 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,6 +97,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 05 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 06 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 07 - hotick
-  - 🇭🇰 中国香港 (Hong Kong) 08 - hotick
 rules:
 - MATCH,PROXIES

@@ -6,28 +6,6 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - hotick",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - hotick",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -37,7 +15,7 @@
         "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -48,8 +26,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - hotick",
-      "server": "196.196.149.4",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - hotick",
+      "server": "ec5a2bg.es2.hopnode.icu",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": {
@@ -57,7 +35,7 @@
         "server_name": "ec5a2bg.es2.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -71,35 +49,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - hotick",
-      "server": "45.158.185.170",
-      "server_port": 443,
-      "uuid": "e0491fdb-aa3f-4b6b-b96e-f2f91aa5a38f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl3.omgcloud.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM",
-          "short_id": ""
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 (Seychelles) 01 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - hotick"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - hotick"
       ]
     },
     {
@@ -107,9 +62,7 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 塞舌尔 (Seychelles) 01 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - hotick"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

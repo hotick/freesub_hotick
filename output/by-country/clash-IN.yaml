@@ -5,31 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - hotick
-  server: 178.212.35.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 02 - hotick
-  server: 93.152.217.175
-  port: 443
-  udp: true
-  type: vless
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-  tls: true
-  servername: insightfailover.ratethatrestaurant.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-- name: 🇮🇳 印度 (India) 03 - hotick
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -40,21 +15,8 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 04 - hotick
-  server: insightfailover.ratethatrestaurant.org
-  port: 443
-  udp: true
-  type: vless
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-  tls: true
-  servername: insightfailover.ratethatrestaurant.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-- name: 🇮🇳 印度 (India) 05 - hotick
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 02 - hotick
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -65,35 +27,20 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 06 - hotick
-  server: img2.plumstatic.com
+- name: 🇮🇳 印度 (India) 03 - hotick
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   tls: true
-  servername: img2.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇮🇳 印度 (India) 07 - hotick
-  server: wallweb-fae2.shipzo.tech
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
-  tls: true
-  servername: wallweb-fae2.shipzo.tech
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-fae2.shipzo.tech
-- name: 🇮🇳 印度 (India) 08 - hotick
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 04 - hotick
+  server: 13.140.74.242
   port: 443
   udp: true
   type: vless
@@ -101,23 +48,11 @@ proxies:
   tls: true
   servername: xray-dmr3b3hy-calm-maple-7.cloady.io
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /0175469f14317d82
     headers:
       Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇮🇳 印度 (India) 09 - hotick
-  server: 152.67.8.205
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -127,11 +62,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - hotick
   - 🇮🇳 印度 (India) 03 - hotick
   - 🇮🇳 印度 (India) 04 - hotick
-  - 🇮🇳 印度 (India) 05 - hotick
-  - 🇮🇳 印度 (India) 06 - hotick
-  - 🇮🇳 印度 (India) 07 - hotick
-  - 🇮🇳 印度 (India) 08 - hotick
-  - 🇮🇳 印度 (India) 09 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -141,10 +71,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - hotick
   - 🇮🇳 印度 (India) 03 - hotick
   - 🇮🇳 印度 (India) 04 - hotick
-  - 🇮🇳 印度 (India) 05 - hotick
-  - 🇮🇳 印度 (India) 06 - hotick
-  - 🇮🇳 印度 (India) 07 - hotick
-  - 🇮🇳 印度 (India) 08 - hotick
-  - 🇮🇳 印度 (India) 09 - hotick
 rules:
 - MATCH,PROXIES

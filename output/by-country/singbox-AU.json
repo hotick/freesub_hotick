@@ -20,32 +20,18 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇦🇺 澳大利亚 (Australia) 02 - hotick",
-      "server": "192.9.179.140",
-      "server_port": 51000,
-      "password": "8b1faf91-b14b-49fb-8b48-5e836d1969ce",
-      "tls": {
-        "enabled": true,
-        "server_name": "cn.cremedelamer.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 - hotick",
-        "🇦🇺 澳大利亚 (Australia) 02 - hotick"
+        "🇦🇺 澳大利亚 (Australia) 01 - hotick"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - hotick",
-        "🇦🇺 澳大利亚 (Australia) 02 - hotick"
+        "🇦🇺 澳大利亚 (Australia) 01 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
