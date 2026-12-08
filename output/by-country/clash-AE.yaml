@@ -19,6 +19,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - hotick
+  server: 89.125.151.127
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+- name: 🇦🇪 阿联酋 (UAE) 04 - hotick
   server: 144.31.130.140
   port: 443
   udp: true
@@ -31,31 +38,44 @@ proxies:
     short-id: eda3fdbedf69a6a3
   servername: ae1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 04 - hotick
-  server: 217.60.147.54
+- name: 🇦🇪 阿联酋 (UAE) 05 - hotick
+  server: 212.192.3.63
+  port: 9543
+  udp: true
+  type: vless
+  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 06 - hotick
+  server: 138.124.121.153
   port: 443
   udp: true
   type: vless
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
   tls: true
-  servername: 217.60.147.54
+  servername: img.photostockhub.online
   skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇦🇪 阿联酋 (UAE) 05 - hotick
-  server: 95.174.68.188
-  port: 14430
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 07 - hotick
+  server: 212.192.3.113
+  port: 9543
   udp: true
   type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 06 - hotick
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 08 - hotick
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -66,19 +86,18 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 07 - hotick
-  server: blob.plumstatic.com
-  port: 443
+- name: 🇦🇪 阿联酋 (UAE) 09 - hotick
+  server: 95.174.68.188
+  port: 14430
   udp: true
   type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: blob.plumstatic.com
-  skip-cert-verify: false
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   network: ws
   ws-opts:
-    path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 08 - hotick
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 10 - hotick
   server: static.plumstatic.com
   port: 443
   udp: true
@@ -86,6 +105,18 @@ proxies:
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   tls: true
   servername: static.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇦🇪 阿联酋 (UAE) 11 - hotick
+  server: blob.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: blob.plumstatic.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
@@ -104,6 +135,9 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - hotick
   - 🇦🇪 阿联酋 (UAE) 07 - hotick
   - 🇦🇪 阿联酋 (UAE) 08 - hotick
+  - 🇦🇪 阿联酋 (UAE) 09 - hotick
+  - 🇦🇪 阿联酋 (UAE) 10 - hotick
+  - 🇦🇪 阿联酋 (UAE) 11 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -117,5 +151,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - hotick
   - 🇦🇪 阿联酋 (UAE) 07 - hotick
   - 🇦🇪 阿联酋 (UAE) 08 - hotick
+  - 🇦🇪 阿联酋 (UAE) 09 - hotick
+  - 🇦🇪 阿联酋 (UAE) 10 - hotick
+  - 🇦🇪 阿联酋 (UAE) 11 - hotick
 rules:
 - MATCH,PROXIES
