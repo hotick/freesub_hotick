@@ -15,9 +15,9 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 02 - hotick
-  server: in.smrtai.top
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
@@ -29,32 +29,17 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - hotick
-  server: 93.152.217.175
-  port: 443
+  server: 13.140.56.100
+  port: 14430
   udp: true
   type: vless
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-  tls: true
-  servername: insightfailover.ratethatrestaurant.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   network: ws
   ws-opts:
-    path: /media/ws/
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 04 - hotick
-  server: insightfailover.ratethatrestaurant.org
-  port: 443
-  udp: true
-  type: vless
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-  tls: true
-  servername: insightfailover.ratethatrestaurant.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-- name: 🇮🇳 印度 (India) 05 - hotick
   server: 13.140.74.242
   port: 443
   udp: true
@@ -69,7 +54,7 @@ proxies:
     path: /0175469f14317d82
     headers:
       Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇮🇳 印度 (India) 06 - hotick
+- name: 🇮🇳 印度 (India) 05 - hotick
   server: 152.67.8.205
   port: 80
   udp: true
@@ -90,7 +75,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - hotick
   - 🇮🇳 印度 (India) 04 - hotick
   - 🇮🇳 印度 (India) 05 - hotick
-  - 🇮🇳 印度 (India) 06 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,6 +85,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - hotick
   - 🇮🇳 印度 (India) 04 - hotick
   - 🇮🇳 印度 (India) 05 - hotick
-  - 🇮🇳 印度 (India) 06 - hotick
 rules:
 - MATCH,PROXIES
