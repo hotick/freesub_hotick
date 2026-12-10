@@ -6,68 +6,75 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - hotick
   server: 217.30.10.44
-  port: 9041
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02 - hotick
-  server: 217.30.10.44
-  port: 9095
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: N7j3pdTYkKmsy8CR
-- name: 🇵🇱 波兰 (Poland) 03 - hotick
   server: 217.30.10.44
   port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: S7KwUu7yBy58S3Ga
-- name: 🇵🇱 波兰 (Poland) 04 - hotick
+- name: 🇵🇱 波兰 (Poland) 03 - hotick
   server: 217.30.10.44
   port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 05 - hotick
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 06 - hotick
+- name: 🇵🇱 波兰 (Poland) 04 - hotick
   server: 217.30.10.44
   port: 9099
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 07 - hotick
+- name: 🇵🇱 波兰 (Poland) 05 - hotick
   server: 217.30.10.44
-  port: 9052
+  port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
-- name: 🇵🇱 波兰 (Poland) 08 - hotick
-  server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
-- name: 🇵🇱 波兰 (Poland) 09 - hotick
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 06 - hotick
   server: 217.30.10.44
   port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: aQqJbtwFGcCCaeL3
+- name: 🇵🇱 波兰 (Poland) 07 - hotick
+  server: 217.30.10.44
+  port: 9006
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+- name: 🇵🇱 波兰 (Poland) 08 - hotick
+  server: 217.30.10.44
+  port: 9095
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: N7j3pdTYkKmsy8CR
+- name: 🇵🇱 波兰 (Poland) 09 - hotick
+  server: 217.30.10.44
+  port: 9076
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 10 - hotick
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 11 - hotick
   server: 45.194.66.177
   port: 443
   udp: true
@@ -77,7 +84,88 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 11 - hotick
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 12 - hotick
+  server: 177.202.71.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 13 - hotick
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 14 - hotick
+  server: 82.22.41.62
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  servername: usher.ttvnw.net
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 15 - hotick
+  server: 84.75.64.244
+  port: 443
+  udp: true
+  type: vless
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  tls: true
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+    short-id: 3931b14844ada3ca
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 16 - hotick
+  server: 144.31.130.140
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
+    short-id: eda3fdbedf69a6a3
+  servername: ae1.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 17 - hotick
+  server: pl3.nihaoschool.space
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0456b119-77f5-4262-9220-a4ce928de66a
+  sni: pl3.nihaoschool.space
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 18 - hotick
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
+  sni: static.24ip.me
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 19 - hotick
   server: 195.206.235.114
   port: 443
   udp: true
@@ -92,41 +180,29 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: df97e0be0d84
-- name: 🇵🇱 波兰 (Poland) 12 - hotick
-  server: 144.31.4.91
+- name: 🇵🇱 波兰 (Poland) 20 - hotick
+  server: credit.last-man-app.tokenized.name
+  port: 21652
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+- name: 🇵🇱 波兰 (Poland) 21 - hotick
+  server: 170.168.5.35
   port: 443
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: 1f43201f-a694-0017-bf02-7403987c198b
   tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: pl2.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 13 - hotick
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3
-  sni: 151.115.101.137
-  skip-cert-verify: true
-- name: 🇵🇱 波兰 (Poland) 14 - hotick
-  server: 144.31.171.1
-  port: 443
-  udp: true
-  type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  tls: true
-  servername: pl2.omgcloud.ru
+  servername: ru1g.offzaim.online
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 15 - hotick
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /cd
+    headers:
+      Host: ru1g.offzaim.online
+- name: 🇵🇱 波兰 (Poland) 22 - hotick
   server: 82.118.22.161
   port: 443
   udp: true
@@ -138,8 +214,8 @@ proxies:
     public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
     short-id: fa3ea655619a3e78
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 16 - hotick
+  client-fingerprint: random
+- name: 🇵🇱 波兰 (Poland) 23 - hotick
   server: 150.251.113.34
   port: 443
   udp: true
@@ -173,6 +249,13 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 14 - hotick
   - 🇵🇱 波兰 (Poland) 15 - hotick
   - 🇵🇱 波兰 (Poland) 16 - hotick
+  - 🇵🇱 波兰 (Poland) 17 - hotick
+  - 🇵🇱 波兰 (Poland) 18 - hotick
+  - 🇵🇱 波兰 (Poland) 19 - hotick
+  - 🇵🇱 波兰 (Poland) 20 - hotick
+  - 🇵🇱 波兰 (Poland) 21 - hotick
+  - 🇵🇱 波兰 (Poland) 22 - hotick
+  - 🇵🇱 波兰 (Poland) 23 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -194,5 +277,12 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 14 - hotick
   - 🇵🇱 波兰 (Poland) 15 - hotick
   - 🇵🇱 波兰 (Poland) 16 - hotick
+  - 🇵🇱 波兰 (Poland) 17 - hotick
+  - 🇵🇱 波兰 (Poland) 18 - hotick
+  - 🇵🇱 波兰 (Poland) 19 - hotick
+  - 🇵🇱 波兰 (Poland) 20 - hotick
+  - 🇵🇱 波兰 (Poland) 21 - hotick
+  - 🇵🇱 波兰 (Poland) 22 - hotick
+  - 🇵🇱 波兰 (Poland) 23 - hotick
 rules:
 - MATCH,PROXIES

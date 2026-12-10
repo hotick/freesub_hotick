@@ -4,29 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇮🇳 印度 (India) 01 - hotick",
-      "server": "194.61.31.126",
-      "server_port": 2053,
-      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
+      "server": "starlink-fin1.251313.xyz",
+      "server_port": 443,
+      "password": "G56238Q0EQESm3j5LFzql2DR",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
-          "short_id": "83877c9bc8b1934e"
-        }
+        "server_name": "www.cloudflare.com",
+        "insecure": true
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 02 - hotick",
-      "server": "178.212.35.198",
+      "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -34,7 +26,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -46,6 +38,26 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 03 - hotick",
+      "server": "93.152.217.175",
+      "server_port": 443,
+      "uuid": "cb37b50d-6568-0003-a138-793bc34e02ca",
+      "tls": {
+        "enabled": true,
+        "server_name": "insightfailover.ratethatrestaurant.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 - hotick",
       "server": "13.140.56.100",
       "server_port": 14430,
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
@@ -59,18 +71,34 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - hotick",
+      "tag": "🇮🇳 印度 (India) 05 - hotick",
+      "server": "194.61.31.126",
+      "server_port": 2053,
+      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
+          "short_id": "83877c9bc8b1934e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 06 - hotick",
       "server": "13.140.74.242",
       "server_port": 443,
       "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
       "tls": {
         "enabled": true,
         "server_name": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -78,17 +106,6 @@
         "headers": {
           "Host": "xray-dmr3b3hy-calm-maple-7.cloady.io"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 05 - hotick",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws"
       }
     },
     {
@@ -100,7 +117,8 @@
         "🇮🇳 印度 (India) 02 - hotick",
         "🇮🇳 印度 (India) 03 - hotick",
         "🇮🇳 印度 (India) 04 - hotick",
-        "🇮🇳 印度 (India) 05 - hotick"
+        "🇮🇳 印度 (India) 05 - hotick",
+        "🇮🇳 印度 (India) 06 - hotick"
       ]
     },
     {
@@ -111,7 +129,8 @@
         "🇮🇳 印度 (India) 02 - hotick",
         "🇮🇳 印度 (India) 03 - hotick",
         "🇮🇳 印度 (India) 04 - hotick",
-        "🇮🇳 印度 (India) 05 - hotick"
+        "🇮🇳 印度 (India) 05 - hotick",
+        "🇮🇳 印度 (India) 06 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

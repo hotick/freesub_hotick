@@ -6,21 +6,21 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - hotick",
-      "server": "85.192.48.101",
+      "server": "178.214.125.5",
       "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-139b-b0a6-18597bca5c11",
+      "uuid": "b97f0812-31dd-4855-9e6d-c27d235e7637",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fin1.nfnpx.online",
+        "server_name": "7k2mx9qvwp.mail.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-          "short_id": "c47eebaddf019503"
+          "public_key": "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY",
+          "short_id": "6172ba9cffe9c22f"
         }
       }
     },
@@ -47,43 +47,46 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 03 - hotick",
-      "server": "201.24.125.191",
-      "server_port": 25570,
-      "uuid": "740b9c33-3f1a-4269-bd09-a9fa7e4a80c1",
+      "server": "85.192.48.101",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-139b-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "kookas.fi",
+        "server_name": "fin1.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
-          "short_id": "43dcff53849b81e6"
+          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
+          "short_id": "c47eebaddf019503"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 04 - hotick",
-      "server": "153.56.228.250",
-      "server_port": 25353,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
+      "server": "217.144.186.218",
+      "server_port": 2053,
+      "uuid": "98bf7a11-dc28-45d8-a10e-5182314adbe5",
       "tls": {
         "enabled": true,
-        "server_name": "storage-finland.peregrine-sub.net",
+        "server_name": "cover.pulsedvpn.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
-          "short_id": "664b92f5168dd1b4"
+          "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
+          "short_id": "2d68a3ea032368b8"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
@@ -98,12 +101,45 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
           "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 06 - hotick",
+      "server": "31.76.21.209",
+      "server_port": 443,
+      "password": "KeEPe6sQMHPMhcquOfu2x0nDArSinU2N",
+      "tls": {
+        "enabled": true,
+        "server_name": "pine60.gazette.help",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 07 - hotick",
+      "server": "201.24.125.191",
+      "server_port": 25570,
+      "uuid": "740b9c33-3f1a-4269-bd09-a9fa7e4a80c1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kookas.fi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+          "short_id": "43dcff53849b81e6"
         }
       }
     },
@@ -116,7 +152,9 @@
         "🇫🇮 芬兰 (Finland) 02 - hotick",
         "🇫🇮 芬兰 (Finland) 03 - hotick",
         "🇫🇮 芬兰 (Finland) 04 - hotick",
-        "🇫🇮 芬兰 (Finland) 05 - hotick"
+        "🇫🇮 芬兰 (Finland) 05 - hotick",
+        "🇫🇮 芬兰 (Finland) 06 - hotick",
+        "🇫🇮 芬兰 (Finland) 07 - hotick"
       ]
     },
     {
@@ -127,7 +165,9 @@
         "🇫🇮 芬兰 (Finland) 02 - hotick",
         "🇫🇮 芬兰 (Finland) 03 - hotick",
         "🇫🇮 芬兰 (Finland) 04 - hotick",
-        "🇫🇮 芬兰 (Finland) 05 - hotick"
+        "🇫🇮 芬兰 (Finland) 05 - hotick",
+        "🇫🇮 芬兰 (Finland) 06 - hotick",
+        "🇫🇮 芬兰 (Finland) 07 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
