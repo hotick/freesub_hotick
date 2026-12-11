@@ -13,61 +13,26 @@ proxies:
   tls: true
   servername: tansy-crest.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: qq
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 3fa1cdac1830d911
 - name: 🇷🇺 俄罗斯 (Russia) 02 - hotick
-  server: xinnusvpn.duckdns.org
-  port: 8443
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - hotick
   server: 103.88.243.142
   port: 11592
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: srv-17e124
+  sni: srv-17e124.21freedom.net
   skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - hotick
-  server: sanaeipanel.vudfaro.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c
-  tls: true
-  reality-opts:
-    public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo
-    short-id: 9678f70a3852
-  servername: aparat.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 05 - hotick
-  server: 176.57.215.54
-  port: 37508
-  udp: true
-  type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-  tls: true
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 (Russia) 06 - hotick
   server: 9a7c6ct.msk5.hopnode.icu
   port: 443
   udp: true
@@ -79,7 +44,20 @@ proxies:
     public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
     short-id: 2c88f347d4db6b6c
   servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 05 - hotick
+  server: 217.199.252.41
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y
+    short-id: db45c4b584b4c3d8
+  servername: folio245.illustrates.help
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -90,7 +68,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - hotick
   - 🇷🇺 俄罗斯 (Russia) 04 - hotick
   - 🇷🇺 俄罗斯 (Russia) 05 - hotick
-  - 🇷🇺 俄罗斯 (Russia) 06 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,6 +78,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - hotick
   - 🇷🇺 俄罗斯 (Russia) 04 - hotick
   - 🇷🇺 俄罗斯 (Russia) 05 - hotick
-  - 🇷🇺 俄罗斯 (Russia) 06 - hotick
 rules:
 - MATCH,PROXIES

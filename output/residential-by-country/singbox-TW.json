@@ -4,11 +4,23 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
+      "type": "trojan",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - hotick",
-      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+      "server": "203.74.127.194",
+      "server_port": 20005,
+      "password": "aa2a99aedbb0487a",
+      "tls": {
+        "enabled": true,
+        "server_name": "it194.pacemakere.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
+      "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
-      "password": "0324fbc29561",
+      "password": "2902c46c8493",
       "tls": {
         "enabled": true,
         "server_name": "px.ads.linkedin.com",
@@ -17,7 +29,7 @@
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - hotick",
       "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -33,7 +45,8 @@
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - hotick"
       ]
     },
     {
@@ -41,7 +54,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
