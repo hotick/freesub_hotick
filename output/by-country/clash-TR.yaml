@@ -13,25 +13,12 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇹🇷 土耳其 (Turkey) 02 - hotick
-  server: 45.92.219.110
-  port: 2089
+  server: netherlandemg.zeromusix.top
+  port: 6464
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-- name: 🇹🇷 土耳其 (Turkey) 03 - hotick
-  server: 45.151.31.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE
-    short-id: deb082597de3b923
-  servername: tr1.nfnpx.online
-  client-fingerprint: firefox
+  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,7 +26,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - hotick
   - 🇹🇷 土耳其 (Turkey) 02 - hotick
-  - 🇹🇷 土耳其 (Turkey) 03 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,6 +33,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - hotick
   - 🇹🇷 土耳其 (Turkey) 02 - hotick
-  - 🇹🇷 土耳其 (Turkey) 03 - hotick
 rules:
 - MATCH,PROXIES

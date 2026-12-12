@@ -14,31 +14,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - hotick",
-      "server": "45.92.219.110",
-      "server_port": 2089,
+      "server": "netherlandemg.zeromusix.top",
+      "server_port": 6464,
       "method": "chacha20-ietf-poly1305",
-      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - hotick",
-      "server": "45.151.31.207",
-      "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE",
-          "short_id": "deb082597de3b923"
-        }
-      }
+      "password": "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
     },
     {
       "type": "selector",
@@ -46,8 +25,7 @@
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - hotick",
-        "🇹🇷 土耳其 (Turkey) 02 - hotick",
-        "🇹🇷 土耳其 (Turkey) 03 - hotick"
+        "🇹🇷 土耳其 (Turkey) 02 - hotick"
       ]
     },
     {
@@ -55,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - hotick",
-        "🇹🇷 土耳其 (Turkey) 02 - hotick",
-        "🇹🇷 土耳其 (Turkey) 03 - hotick"
+        "🇹🇷 土耳其 (Turkey) 02 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

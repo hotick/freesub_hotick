@@ -5,103 +5,460 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - hotick
-  server: 8.216.6.223
+  server: 8.216.15.55
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 02 - hotick
-  server: 8.209.253.213
+  server: 8.209.196.11
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 - hotick
-  server: 8.216.8.0
+  server: 8.216.9.151
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 - hotick
-  server: 8.209.249.205
+  server: 8.216.6.19
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - hotick
-  server: 8.216.9.190
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 06 - hotick
-  server: 8.216.8.84
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 07 - hotick
-  server: 8.216.15.30
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 08 - hotick
-  server: 8.216.17.52
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 09 - hotick
   server: 8.216.9.154
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
+- name: 🇯🇵 日本 (Japan) 06 - hotick
+  server: 8.216.8.135
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 07 - hotick
+  server: 47.245.32.129
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 08 - hotick
+  server: 172.237.13.73
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: l687GgWVkR2hOKCmp799zA
+- name: 🇯🇵 日本 (Japan) 09 - hotick
+  server: 8.216.9.142
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 10 - hotick
-  server: 8.209.197.190
+  server: 47.245.54.15
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 11 - hotick
-  server: jp.sth-outline.giize.com
-  port: 1081
+  server: 8.209.197.190
+  port: 5555
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: r711ALsXTIQgmPTvUCqVkw
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 12 - hotick
+  server: 8.216.4.146
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 13 - hotick
+  server: 47.91.15.111
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 14 - hotick
+  server: 8.216.1.127
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 15 - hotick
+  server: 8.209.198.176
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 16 - hotick
+  server: 8.216.14.14
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 17 - hotick
+  server: 8.211.154.126
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 18 - hotick
+  server: 8.211.174.191
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 19 - hotick
+  server: 8.216.18.173
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 20 - hotick
+  server: 8.211.128.146
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 21 - hotick
+  server: 8.216.8.84
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 22 - hotick
+  server: 8.216.8.0
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 23 - hotick
+  server: 8.209.253.213
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 24 - hotick
+  server: 47.74.24.29
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 25 - hotick
+  server: 47.91.15.175
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 26 - hotick
+  server: 8.216.14.94
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 27 - hotick
+  server: 8.216.17.86
+  port: 6666
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 28 - hotick
+  server: 8.216.17.19
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 29 - hotick
+  server: 8.216.7.48
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 30 - hotick
+  server: 8.216.16.102
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 31 - hotick
+  server: 47.74.27.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 32 - hotick
+  server: 8.216.3.160
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 33 - hotick
+  server: 8.209.245.25
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 34 - hotick
+  server: 8.216.7.10
+  port: 6666
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 35 - hotick
+  server: 8.211.132.94
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 36 - hotick
+  server: 8.216.9.42
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 37 - hotick
+  server: 8.209.221.90
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 38 - hotick
+  server: 8.216.11.25
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 39 - hotick
+  server: 47.74.41.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 40 - hotick
+  server: 8.209.199.75
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 41 - hotick
+  server: 47.74.9.21
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 42 - hotick
+  server: 47.91.2.13
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 43 - hotick
+  server: 8.216.15.30
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 44 - hotick
+  server: 8.216.18.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 45 - hotick
+  server: 8.211.131.30
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 46 - hotick
+  server: 8.209.221.183
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 47 - hotick
+  server: 47.245.40.193
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 48 - hotick
+  server: 8.216.17.189
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 49 - hotick
+  server: 47.74.49.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 50 - hotick
+  server: 8.216.9.217
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 51 - hotick
+  server: 8.209.236.164
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 52 - hotick
+  server: 8.209.249.205
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 53 - hotick
+  server: 47.91.29.60
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 54 - hotick
+  server: 47.74.17.125
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 55 - hotick
+  server: 47.91.31.150
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 56 - hotick
+  server: 47.74.40.243
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 57 - hotick
+  server: 8.216.8.185
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 58 - hotick
+  server: 8.209.222.150
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 59 - hotick
+  server: 8.216.9.190
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 60 - hotick
+  server: 84.247.155.196
+  port: 80
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 61 - hotick
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 62 - hotick
+  server: 8.209.249.190
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 63 - hotick
   server: jp-telegram-khp25-viber-09773510813.premiumx.giize.com
   port: 1080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: cac43476cb1542a4830250444128b863
-- name: 🇯🇵 日本 (Japan) 13 - hotick
-  server: 103.137.215.121
+- name: 🇯🇵 日本 (Japan) 64 - hotick
+  server: 23.175.24.62
   port: 443
   udp: true
   type: vless
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 14 - hotick
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 65 - hotick
   server: 23.175.24.78
   port: 443
   udp: true
@@ -114,7 +471,36 @@ proxies:
     short-id: 24a3286fe092a0c5
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 15 - hotick
+- name: 🇯🇵 日本 (Japan) 66 - hotick
+  server: 94.177.131.173
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 67 - hotick
+  server: 38.207.136.9
+  port: 443
+  udp: true
+  type: hysteria2
+  password: FuxeHy2_2026Pass
+  sni: jp.fuxe-source.top
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 68 - hotick
+  server: 103.137.215.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 69 - hotick
   server: 158.101.151.157
   port: 443
   udp: true
@@ -126,21 +512,47 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 16 - hotick
-  server: 23.175.24.62
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 70 - hotick
+  server: 168.138.43.75
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: 🇯🇵 日本 (Japan) 71 - hotick
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 72 - hotick
+  server: 116.206.93.33
   port: 443
   udp: true
   type: vless
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 17 - hotick
+- name: 🇯🇵 日本 (Japan) 73 - hotick
   server: 168.110.63.247
   port: 8081
   udp: true
@@ -153,43 +565,61 @@ proxies:
     path: /vless
     headers:
       Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 18 - hotick
-  server: 161.33.20.255
-  port: 8880
+- name: 🇯🇵 日本 (Japan) 74 - hotick
+  server: 193.123.160.109
+  port: 8443
   udp: true
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇯🇵 日本 (Japan) 19 - hotick
+  type: trojan
+  password: F3NzMNuYnG7akU2mSlBY
+  sni: 193.123.160.109
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 75 - hotick
+  server: 8.216.0.168
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 76 - hotick
   server: 129.225.181.46
   port: 8443
   udp: true
   type: hysteria2
   password: oracle_hy2_pass_2026
-  sni: off%2cjp
+  sni: bing.com%252cjp
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 20 - hotick
-  server: 185.184.223.135
+- name: 🇯🇵 日本 (Japan) 77 - hotick
+  server: jpa.123069.xyz
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 78 - hotick
+  server: oracle.fuxe-source.top
   port: 443
   udp: true
   type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: bing.com
+  password: FuxeHy2_2026Pass
+  sni: oracle.fuxe-source.top
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 21 - hotick
-  server: 139.162.91.209
+- name: 🇯🇵 日本 (Japan) 79 - hotick
+  server: 84.247.155.196
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 80 - hotick
+  server: 45.76.100.165
   port: 443
   udp: true
   type: vless
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   tls: true
   reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: 83fcd6d1
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -197,14 +627,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 22 - hotick
-  server: jpa.123069.xyz
-  port: 53758
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 23 - hotick
+- name: 🇯🇵 日本 (Japan) 81 - hotick
   server: 45.63.127.213
   port: 443
   udp: true
@@ -221,7 +644,64 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 24 - hotick
+- name: 🇯🇵 日本 (Japan) 82 - hotick
+  server: 139.162.91.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 83 - hotick
+  server: 185.184.223.135
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 84 - hotick
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 85 - hotick
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇯🇵 日本 (Japan) 86 - hotick
   server: 139.162.91.137
   port: 443
   udp: true
@@ -238,14 +718,37 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 25 - hotick
-  server: 84.247.155.196
-  port: 80
+- name: 🇯🇵 日本 (Japan) 87 - hotick
+  server: 54.64.16.147
+  port: 8087
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 26 - hotick
+  cipher: chacha20-ietf-poly1305
+  password: fuckfuckxjpgfw
+- name: 🇯🇵 日本 (Japan) 88 - hotick
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 89 - hotick
+  server: 104.17.0.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 90 - hotick
   server: jp.075661.xyz
   port: 46935
   udp: true
@@ -257,80 +760,7 @@ proxies:
     public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
     short-id: e582410c5e3ccd68
   servername: yahoo.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 27 - hotick
-  server: 142.91.101.39
-  port: 627
-  udp: true
-  type: vless
-  uuid: 569b5df8-ffab-4e9f-b999-21479d7a62a6
-  tls: true
-  servername: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
-- name: 🇯🇵 日本 (Japan) 28 - hotick
-  server: 142.91.101.39
-  port: 627
-  udp: true
-  type: vless
-  uuid: 8199228b-e84b-42a2-9268-e400391e483a
-  tls: true
-  servername: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
-  skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
-- name: 🇯🇵 日本 (Japan) 29 - hotick
-  server: ipv4.ap-northeast-1.aws.proxy.moslb.com
-  port: 8087
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: fuckfuckxjpgfw
-- name: 🇯🇵 日本 (Japan) 30 - hotick
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: 8.211.175.236
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 31 - hotick
-  server: 84.247.155.196
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 32 - hotick
-  server: 116.206.93.33
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 33 - hotick
-  server: oracle.fuxe-source.top
-  port: 443
-  udp: true
-  type: hysteria2
-  password: FuxeHy2_2026Pass
-  sni: oracle.fuxe-source.top
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -369,6 +799,63 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 31 - hotick
   - 🇯🇵 日本 (Japan) 32 - hotick
   - 🇯🇵 日本 (Japan) 33 - hotick
+  - 🇯🇵 日本 (Japan) 34 - hotick
+  - 🇯🇵 日本 (Japan) 35 - hotick
+  - 🇯🇵 日本 (Japan) 36 - hotick
+  - 🇯🇵 日本 (Japan) 37 - hotick
+  - 🇯🇵 日本 (Japan) 38 - hotick
+  - 🇯🇵 日本 (Japan) 39 - hotick
+  - 🇯🇵 日本 (Japan) 40 - hotick
+  - 🇯🇵 日本 (Japan) 41 - hotick
+  - 🇯🇵 日本 (Japan) 42 - hotick
+  - 🇯🇵 日本 (Japan) 43 - hotick
+  - 🇯🇵 日本 (Japan) 44 - hotick
+  - 🇯🇵 日本 (Japan) 45 - hotick
+  - 🇯🇵 日本 (Japan) 46 - hotick
+  - 🇯🇵 日本 (Japan) 47 - hotick
+  - 🇯🇵 日本 (Japan) 48 - hotick
+  - 🇯🇵 日本 (Japan) 49 - hotick
+  - 🇯🇵 日本 (Japan) 50 - hotick
+  - 🇯🇵 日本 (Japan) 51 - hotick
+  - 🇯🇵 日本 (Japan) 52 - hotick
+  - 🇯🇵 日本 (Japan) 53 - hotick
+  - 🇯🇵 日本 (Japan) 54 - hotick
+  - 🇯🇵 日本 (Japan) 55 - hotick
+  - 🇯🇵 日本 (Japan) 56 - hotick
+  - 🇯🇵 日本 (Japan) 57 - hotick
+  - 🇯🇵 日本 (Japan) 58 - hotick
+  - 🇯🇵 日本 (Japan) 59 - hotick
+  - 🇯🇵 日本 (Japan) 60 - hotick
+  - 🇯🇵 日本 (Japan) 61 - hotick
+  - 🇯🇵 日本 (Japan) 62 - hotick
+  - 🇯🇵 日本 (Japan) 63 - hotick
+  - 🇯🇵 日本 (Japan) 64 - hotick
+  - 🇯🇵 日本 (Japan) 65 - hotick
+  - 🇯🇵 日本 (Japan) 66 - hotick
+  - 🇯🇵 日本 (Japan) 67 - hotick
+  - 🇯🇵 日本 (Japan) 68 - hotick
+  - 🇯🇵 日本 (Japan) 69 - hotick
+  - 🇯🇵 日本 (Japan) 70 - hotick
+  - 🇯🇵 日本 (Japan) 71 - hotick
+  - 🇯🇵 日本 (Japan) 72 - hotick
+  - 🇯🇵 日本 (Japan) 73 - hotick
+  - 🇯🇵 日本 (Japan) 74 - hotick
+  - 🇯🇵 日本 (Japan) 75 - hotick
+  - 🇯🇵 日本 (Japan) 76 - hotick
+  - 🇯🇵 日本 (Japan) 77 - hotick
+  - 🇯🇵 日本 (Japan) 78 - hotick
+  - 🇯🇵 日本 (Japan) 79 - hotick
+  - 🇯🇵 日本 (Japan) 80 - hotick
+  - 🇯🇵 日本 (Japan) 81 - hotick
+  - 🇯🇵 日本 (Japan) 82 - hotick
+  - 🇯🇵 日本 (Japan) 83 - hotick
+  - 🇯🇵 日本 (Japan) 84 - hotick
+  - 🇯🇵 日本 (Japan) 85 - hotick
+  - 🇯🇵 日本 (Japan) 86 - hotick
+  - 🇯🇵 日本 (Japan) 87 - hotick
+  - 🇯🇵 日本 (Japan) 88 - hotick
+  - 🇯🇵 日本 (Japan) 89 - hotick
+  - 🇯🇵 日本 (Japan) 90 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -407,5 +894,62 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 31 - hotick
   - 🇯🇵 日本 (Japan) 32 - hotick
   - 🇯🇵 日本 (Japan) 33 - hotick
+  - 🇯🇵 日本 (Japan) 34 - hotick
+  - 🇯🇵 日本 (Japan) 35 - hotick
+  - 🇯🇵 日本 (Japan) 36 - hotick
+  - 🇯🇵 日本 (Japan) 37 - hotick
+  - 🇯🇵 日本 (Japan) 38 - hotick
+  - 🇯🇵 日本 (Japan) 39 - hotick
+  - 🇯🇵 日本 (Japan) 40 - hotick
+  - 🇯🇵 日本 (Japan) 41 - hotick
+  - 🇯🇵 日本 (Japan) 42 - hotick
+  - 🇯🇵 日本 (Japan) 43 - hotick
+  - 🇯🇵 日本 (Japan) 44 - hotick
+  - 🇯🇵 日本 (Japan) 45 - hotick
+  - 🇯🇵 日本 (Japan) 46 - hotick
+  - 🇯🇵 日本 (Japan) 47 - hotick
+  - 🇯🇵 日本 (Japan) 48 - hotick
+  - 🇯🇵 日本 (Japan) 49 - hotick
+  - 🇯🇵 日本 (Japan) 50 - hotick
+  - 🇯🇵 日本 (Japan) 51 - hotick
+  - 🇯🇵 日本 (Japan) 52 - hotick
+  - 🇯🇵 日本 (Japan) 53 - hotick
+  - 🇯🇵 日本 (Japan) 54 - hotick
+  - 🇯🇵 日本 (Japan) 55 - hotick
+  - 🇯🇵 日本 (Japan) 56 - hotick
+  - 🇯🇵 日本 (Japan) 57 - hotick
+  - 🇯🇵 日本 (Japan) 58 - hotick
+  - 🇯🇵 日本 (Japan) 59 - hotick
+  - 🇯🇵 日本 (Japan) 60 - hotick
+  - 🇯🇵 日本 (Japan) 61 - hotick
+  - 🇯🇵 日本 (Japan) 62 - hotick
+  - 🇯🇵 日本 (Japan) 63 - hotick
+  - 🇯🇵 日本 (Japan) 64 - hotick
+  - 🇯🇵 日本 (Japan) 65 - hotick
+  - 🇯🇵 日本 (Japan) 66 - hotick
+  - 🇯🇵 日本 (Japan) 67 - hotick
+  - 🇯🇵 日本 (Japan) 68 - hotick
+  - 🇯🇵 日本 (Japan) 69 - hotick
+  - 🇯🇵 日本 (Japan) 70 - hotick
+  - 🇯🇵 日本 (Japan) 71 - hotick
+  - 🇯🇵 日本 (Japan) 72 - hotick
+  - 🇯🇵 日本 (Japan) 73 - hotick
+  - 🇯🇵 日本 (Japan) 74 - hotick
+  - 🇯🇵 日本 (Japan) 75 - hotick
+  - 🇯🇵 日本 (Japan) 76 - hotick
+  - 🇯🇵 日本 (Japan) 77 - hotick
+  - 🇯🇵 日本 (Japan) 78 - hotick
+  - 🇯🇵 日本 (Japan) 79 - hotick
+  - 🇯🇵 日本 (Japan) 80 - hotick
+  - 🇯🇵 日本 (Japan) 81 - hotick
+  - 🇯🇵 日本 (Japan) 82 - hotick
+  - 🇯🇵 日本 (Japan) 83 - hotick
+  - 🇯🇵 日本 (Japan) 84 - hotick
+  - 🇯🇵 日本 (Japan) 85 - hotick
+  - 🇯🇵 日本 (Japan) 86 - hotick
+  - 🇯🇵 日本 (Japan) 87 - hotick
+  - 🇯🇵 日本 (Japan) 88 - hotick
+  - 🇯🇵 日本 (Japan) 89 - hotick
+  - 🇯🇵 日本 (Japan) 90 - hotick
 rules:
 - MATCH,PROXIES

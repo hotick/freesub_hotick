@@ -4,90 +4,28 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 - hotick",
-      "server": "222.167.237.177",
-      "server_port": 443,
-      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
-      "tls": {
-        "enabled": true,
-        "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "86851c9f1da3ba07"
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 - hotick",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
     },
     {
       "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
       "server": "103.88.243.142",
       "server_port": 11592,
       "password": "41edb44c8e",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124",
+        "server_name": "103.88.243.142",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - hotick",
-      "server": "45.132.178.181",
-      "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "user-ru24.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
-          "short_id": "ce4cd8d433634055"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - hotick",
-      "server": "176.108.255.143",
-      "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "by1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8",
-          "short_id": "105c8ced5e3ffd65"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
       "server": "80.66.79.158",
       "server_port": 443,
       "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
@@ -107,61 +45,16 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - hotick",
-      "server": "176.109.108.223",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - hotick",
+      "server": "vkmos.juk.su",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "c12e8e70-410d-4fb5-9409-b0068b8999f4",
       "tls": {
         "enabled": true,
-        "server_name": "user-ru24.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
-          "short_id": "ce4cd8d433634055"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - hotick",
-      "server": "3ac64dg.msk5.hopnode.icu",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "tls": {
-        "enabled": true,
-        "server_name": "3ac64dg.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
-          "short_id": "36042356472229fd"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "df15f9ab7ee1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - hotick",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
-      "tls": {
-        "enabled": true,
-        "server_name": "bioton-trade.ru",
+        "server_name": "cdn.juk.su",
         "insecure": false,
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
@@ -169,16 +62,13 @@
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
-        }
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 10 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - hotick",
       "server": "185.178.208.167",
       "server_port": 443,
       "uuid": "77732a7c-ee0b-0001-ac74-1859ca2bf9ad",
@@ -203,30 +93,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 11 - hotick",
-      "server": "130.49.189.27",
-      "server_port": 443,
-      "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
-      "tls": {
-        "enabled": true,
-        "server_name": "dji.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0",
-          "short_id": "09487e55"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -235,13 +101,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
         "🇷🇺 俄罗斯 (Russia) 03 - hotick",
         "🇷🇺 俄罗斯 (Russia) 04 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 05 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 06 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 07 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 08 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 09 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 10 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 11 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 05 - hotick"
       ]
     },
     {
@@ -252,13 +112,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
         "🇷🇺 俄罗斯 (Russia) 03 - hotick",
         "🇷🇺 俄罗斯 (Russia) 04 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 05 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 06 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 07 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 08 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 09 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 10 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 11 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 05 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
