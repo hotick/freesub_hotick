@@ -4,23 +4,52 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - hotick",
-      "server": "203.74.127.194",
-      "server_port": 20005,
-      "password": "aa2a99aedbb0487a",
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - hotick",
+      "server": "206.1.96.242",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
+      "server": "154.9.247.40",
+      "server_port": 443,
+      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "it194.pacemakere.com",
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+          "short_id": "67e88077ab331caa"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇵🇱 波兰 (Poland) 03 (家宽) - hotick",
+      "server": "nownl.cishosts.org",
+      "server_port": 8443,
+      "password": "0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA",
+      "tls": {
+        "enabled": true,
+        "server_name": "nownl.cishosts.org",
         "insecure": false
       }
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
-      "server": "er8u54dh.df6h451rh.xin",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
-      "password": "2902c46c8493",
+      "password": "0324fbc29561",
       "tls": {
         "enabled": true,
         "server_name": "px.ads.linkedin.com",
@@ -29,41 +58,8 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - hotick",
-      "server": "5641sdds.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - hotick",
-      "server": "38.17.64.196",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
-        }
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - hotick",
-      "server": "ibsdsf.df6h451rh.xin",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick",
+      "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
       "tls": {
@@ -75,7 +71,31 @@
     {
       "type": "anytls",
       "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick",
-      "server": "rtifgjdr.df6h451rh.xin",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - hotick",
+      "server": "5641sdds.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "images.ctfassets.net",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - hotick",
+      "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
       "tls": {
@@ -89,24 +109,28 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - hotick",
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - hotick",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - hotick",
-        "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick"
+        "🇵🇱 波兰 (Poland) 03 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick",
+        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - hotick",
+        "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - hotick"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - hotick",
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - hotick",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - hotick",
-        "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick"
+        "🇵🇱 波兰 (Poland) 03 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick",
+        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - hotick",
+        "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

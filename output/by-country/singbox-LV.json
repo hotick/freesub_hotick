@@ -7,17 +7,17 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - hotick",
       "server": "185.135.86.175",
-      "server_port": 9036,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "hbtvgUz5uNYyB3Rf"
+      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - hotick",
       "server": "185.135.86.175",
-      "server_port": 9068,
+      "server_port": 9036,
       "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
+      "password": "hbtvgUz5uNYyB3Rf"
     },
     {
       "type": "shadowsocks",
@@ -31,17 +31,17 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - hotick",
       "server": "185.135.86.175",
-      "server_port": 9007,
+      "server_port": 9034,
       "method": "aes-256-cfb",
-      "password": "kSPmvwdFzGMMW5pY"
+      "password": "Yg4MbdXFQ9HFFVY6"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - hotick",
       "server": "185.135.86.175",
-      "server_port": 9017,
+      "server_port": 9007,
       "method": "aes-256-cfb",
-      "password": "HAVAdE3nXhqA5nHp"
+      "password": "kSPmvwdFzGMMW5pY"
     },
     {
       "type": "shadowsocks",
@@ -52,24 +52,8 @@
       "password": "37Z4TFCYhfxcpc9Q"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - hotick",
-      "server": "185.135.86.175",
-      "server_port": 9033,
-      "method": "aes-256-cfb",
-      "password": "UTJA57ypk2XKQpnm"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - hotick",
-      "server": "185.135.86.175",
-      "server_port": 9034,
-      "method": "aes-256-cfb",
-      "password": "Yg4MbdXFQ9HFFVY6"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - hotick",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - hotick",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -99,9 +83,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 04 - hotick",
         "🇱🇻 拉脱维亚 (Latvia) 05 - hotick",
         "🇱🇻 拉脱维亚 (Latvia) 06 - hotick",
-        "🇱🇻 拉脱维亚 (Latvia) 07 - hotick",
-        "🇱🇻 拉脱维亚 (Latvia) 08 - hotick",
-        "🇱🇻 拉脱维亚 (Latvia) 09 - hotick"
+        "🇱🇻 拉脱维亚 (Latvia) 07 - hotick"
       ]
     },
     {
@@ -114,9 +96,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 04 - hotick",
         "🇱🇻 拉脱维亚 (Latvia) 05 - hotick",
         "🇱🇻 拉脱维亚 (Latvia) 06 - hotick",
-        "🇱🇻 拉脱维亚 (Latvia) 07 - hotick",
-        "🇱🇻 拉脱维亚 (Latvia) 08 - hotick",
-        "🇱🇻 拉脱维亚 (Latvia) 09 - hotick"
+        "🇱🇻 拉脱维亚 (Latvia) 07 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
