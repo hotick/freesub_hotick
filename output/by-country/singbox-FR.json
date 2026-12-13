@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 01 - hotick",
-      "server": "198.244.201.129",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 02 - hotick",
       "server": "198.244.202.215",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,7 +13,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 03 - hotick",
+      "tag": "🇫🇷 法国 (France) 02 - hotick",
       "server": "79.137.99.183",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -29,31 +21,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 04 - hotick",
-      "server": "23.162.152.22",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 05 - hotick",
-      "server": "167.17.64.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 06 - hotick",
-      "server": "23.162.152.245",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ySGkGhr2sKHV"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 07 - hotick",
+      "tag": "🇫🇷 法国 (France) 03 - hotick",
       "server": "167.17.64.22",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -61,7 +29,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 08 - hotick",
+      "tag": "🇫🇷 法国 (France) 04 - hotick",
+      "server": "167.17.64.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 05 - hotick",
+      "server": "23.162.152.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 06 - hotick",
       "server": "38.109.228.110",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -69,7 +53,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 09 - hotick",
+      "tag": "🇫🇷 法国 (France) 07 - hotick",
       "server": "172.99.189.142",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -77,15 +61,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 10 - hotick",
+      "tag": "🇫🇷 法国 (France) 08 - hotick",
       "server": "167.17.64.175",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 09 - hotick",
+      "server": "23.162.152.245",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ySGkGhr2sKHV"
+    },
+    {
       "type": "hysteria2",
-      "tag": "🇫🇷 法国 (France) 11 - hotick",
+      "tag": "🇫🇷 法国 (France) 10 - hotick",
       "server": "62.210.147.2",
       "server_port": 43115,
       "password": "github.com/Alvin9999-newpac/fanqiang",
@@ -96,9 +88,21 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇫🇷 法国 (France) 11 - hotick",
+      "server": "13.36.234.11",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "13.36.234.11",
+        "insecure": true
+      }
+    },
+    {
       "type": "vmess",
       "tag": "🇫🇷 法国 (France) 12 - hotick",
-      "server": "162.19.82.57",
+      "server": "46.105.222.157",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -111,33 +115,28 @@
     {
       "type": "vless",
       "tag": "🇫🇷 法国 (France) 13 - hotick",
-      "server": "152.228.162.19",
-      "server_port": 80,
-      "uuid": "5ce84688-f535-46ad-a512-37b17becf6ea",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/",
-        "headers": {
-          "Host": "akamaized.net"
+      "server": "51.255.37.164",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
         }
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇫🇷 法国 (France) 14 - hotick",
-      "server": "13.36.234.11",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn-fr-001.fastervpn.world",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 15 - hotick",
-      "server": "23.162.152.127",
+      "server": "91.134.35.72",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -145,48 +144,35 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇷 法国 (France) 16 - hotick",
-      "server": "62.210.124.146",
-      "server_port": 22000,
-      "password": "dongtaiwang.com",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 17 - hotick",
-      "server": "46.105.222.156",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇷 法国 (France) 18 - hotick",
-      "server": "62.210.7.139",
-      "server_port": 60111,
-      "password": "github.com/Alvin9999-newpac/fanqiang",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 19 - hotick",
+      "tag": "🇫🇷 法国 (France) 15 - hotick",
+      "server": "152.228.162.19",
+      "server_port": 80,
+      "uuid": "f5c47e9c-914a-4a91-a81e-a5a77bc10fc1",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 16 - hotick",
+      "server": "46.105.222.153",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 17 - hotick",
       "server": "62.210.91.10",
       "server_port": 23576,
       "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
@@ -207,7 +193,27 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 20 - hotick",
+      "tag": "🇫🇷 法国 (France) 18 - hotick",
+      "server": "51.77.217.70",
+      "server_port": 2053,
+      "uuid": "d4ff3428-d624-4ce6-837a-713b14d3841d",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA",
+          "short_id": "a20cbc598110b179"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 19 - hotick",
       "server": "167.17.64.176",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -217,7 +223,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -227,17 +233,29 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 20 - hotick",
+      "server": "23.162.152.127",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇫🇷 法国 (France) 21 - hotick",
-      "server": "51.68.34.78",
-      "server_port": 20275,
-      "uuid": "1f6c7131-2910-4e5e-9703-e489c4da0031",
-      "transport": {
-        "type": "ws",
-        "path": "/vless-5",
-        "headers": {
-          "Host": "51.68.34.78"
-        }
+      "server": "172.99.189.239",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -262,95 +280,9 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇫🇷 法国 (France) 23 - hotick",
-      "server": "46.105.222.153",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 24 - hotick",
-      "server": "46.105.222.157",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 25 - hotick",
-      "server": "172.99.189.239",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 26 - hotick",
-      "server": "edge.bookmai.com",
-      "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 27 - hotick",
-      "server": "79.137.99.183",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷 法国 (France) 28 - hotick",
-      "server": "91.134.35.72",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 29 - hotick",
-      "server": "167.17.64.42",
+      "server": "172.99.189.133",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -359,7 +291,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -369,20 +301,29 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇫🇷 法国 (France) 30 - hotick",
-      "server": "82.24.142.18",
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 24 - hotick",
+      "server": "edge.bookmai.com",
       "server_port": 443,
-      "password": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fr3.umarketvpn.pro",
-        "insecure": false
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 31 - hotick",
+      "tag": "🇫🇷 法国 (France) 25 - hotick",
       "server": "54.37.136.194",
       "server_port": 2053,
       "uuid": "9958519e-fd0b-4e73-8169-68d807f35c69",
@@ -401,72 +342,33 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 32 - hotick",
-      "server": "103.112.70.144",
-      "server_port": 33812,
-      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+      "type": "vmess",
+      "tag": "🇫🇷 法国 (France) 26 - hotick",
+      "server": "46.105.222.156",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "fr.jetstoreapp.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c",
-          "short_id": "6fb688b3edeccf54"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "2cc6475aba20"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 33 - hotick",
-      "server": "ov-france1.09vpn.com",
-      "server_port": 80,
-      "uuid": "25f86cb1-2140-4085-abcb-c3a0ea7a4be0",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/",
-        "headers": {
-          "Host": "ov-france1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 34 - hotick",
-      "server": "18.65.40.49",
+      "type": "hysteria2",
+      "tag": "🇫🇷 法国 (France) 27 - hotick",
+      "server": "82.24.142.18",
       "server_port": 443,
-      "uuid": "d9aeb9e5-754b-45f4-a940-94fbfd255c29",
+      "password": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
       "tls": {
         "enabled": true,
-        "server_name": "djb2br1cgydas.cloudfront.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "djb2br1cgydas.cloudfront.net"
-        }
+        "server_name": "fr3.umarketvpn.pro",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 35 - hotick",
+      "tag": "🇫🇷 法国 (France) 28 - hotick",
       "server": "161.97.160.224",
       "server_port": 443,
       "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
@@ -486,9 +388,53 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇫🇷 法国 (France) 29 - hotick",
+      "server": "62.210.7.139",
+      "server_port": 60111,
+      "password": "github.com/Alvin9999-newpac/fanqiang",
+      "tls": {
+        "enabled": true,
+        "server_name": "t.me",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 36 - hotick",
-      "server": "172.99.189.133",
+      "tag": "🇫🇷 法国 (France) 30 - hotick",
+      "server": "103.112.70.144",
+      "server_port": 33812,
+      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr.jetstoreapp.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c",
+          "short_id": "6fb688b3edeccf54"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "2cc6475aba20"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 31 - hotick",
+      "server": "leviko-gb7769.shopingggg.ir",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 32 - hotick",
+      "server": "167.17.64.42",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -497,7 +443,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -507,8 +453,20 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇫🇷 法国 (France) 33 - hotick",
+      "server": "62.210.124.146",
+      "server_port": 22000,
+      "password": "dongtaiwang.com",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 37 - hotick",
+      "tag": "🇫🇷 法国 (France) 34 - hotick",
       "server": "145.223.68.58",
       "server_port": 443,
       "uuid": "edb50d20-2d3e-4c1e-8a75-a17168a89aa5",
@@ -518,7 +476,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -529,22 +487,27 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 38 - hotick",
-      "server": "51.77.217.70",
-      "server_port": 2053,
-      "uuid": "d4ff3428-d624-4ce6-837a-713b14d3841d",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA",
-          "short_id": "a20cbc598110b179"
+      "tag": "🇫🇷 法国 (France) 35 - hotick",
+      "server": "ov-france1.09vpn.com",
+      "server_port": 80,
+      "uuid": "25f86cb1-2140-4085-abcb-c3a0ea7a4be0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "ov-france1.09vpn.com"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 36 - hotick",
+      "server": "ov-france1.09vpn.com",
+      "server_port": 80,
+      "uuid": "f5c47e9c-914a-4a91-a81e-a5a77bc10fc1",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/"
       }
     },
     {
@@ -587,9 +550,7 @@
         "🇫🇷 法国 (France) 33 - hotick",
         "🇫🇷 法国 (France) 34 - hotick",
         "🇫🇷 法国 (France) 35 - hotick",
-        "🇫🇷 法国 (France) 36 - hotick",
-        "🇫🇷 法国 (France) 37 - hotick",
-        "🇫🇷 法国 (France) 38 - hotick"
+        "🇫🇷 法国 (France) 36 - hotick"
       ]
     },
     {
@@ -631,9 +592,7 @@
         "🇫🇷 法国 (France) 33 - hotick",
         "🇫🇷 法国 (France) 34 - hotick",
         "🇫🇷 法国 (France) 35 - hotick",
-        "🇫🇷 法国 (France) 36 - hotick",
-        "🇫🇷 法国 (France) 37 - hotick",
-        "🇫🇷 法国 (France) 38 - hotick"
+        "🇫🇷 法国 (France) 36 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

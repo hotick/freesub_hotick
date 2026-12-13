@@ -5,6 +5,45 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - hotick
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - hotick
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - hotick
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - hotick
   server: 188.132.174.106
   port: 443
   udp: true
@@ -17,61 +56,21 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hotick
-  server: f01.fzvip1.com
-  port: 27110
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇵🇭 菲律宾 (Philippines) 03 (家宽) - hotick
-  server: f01.fzvip1.com
-  port: 27305
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - hotick
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick
-  server: er8u54dh.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick
-  server: a54ge.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - hotick
-  server: rtifgjdr.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - hotick
+  server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 08 (家宽) - hotick
-  server: f01.fzvip1.com
-  port: 27300
+- name: 🇰🇷 韩国 (South Korea) 08 (家宽) - hotick
+  server: ddrr2.tube-cat.com
+  port: 25476
   udp: true
   type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: r.kr3.cat.bilibili.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -79,25 +78,25 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - hotick
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hotick
-  - 🇵🇭 菲律宾 (Philippines) 03 (家宽) - hotick
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - hotick
-  - 🇨🇦 加拿大 (Canada) 08 (家宽) - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - hotick
+  - 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - hotick
+  - 🇰🇷 韩国 (South Korea) 08 (家宽) - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - hotick
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hotick
-  - 🇵🇭 菲律宾 (Philippines) 03 (家宽) - hotick
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - hotick
-  - 🇨🇦 加拿大 (Canada) 08 (家宽) - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - hotick
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - hotick
+  - 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - hotick
+  - 🇰🇷 韩国 (South Korea) 08 (家宽) - hotick
 rules:
 - MATCH,PROXIES

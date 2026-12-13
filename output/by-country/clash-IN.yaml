@@ -5,29 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - hotick
-  server: 194.61.31.126
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
-  tls: true
-  reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-    short-id: 83877c9bc8b1934e
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 02 - hotick
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 03 - hotick
   server: in.smrtai.top
   port: 443
   udp: true
@@ -39,19 +16,28 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: random
-- name: 🇮🇳 印度 (India) 04 - hotick
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
+- name: 🇮🇳 印度 (India) 02 - hotick
+  server: 194.61.31.126
+  port: 2053
   udp: true
   type: vless
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
   tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 03 - hotick
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   network: ws
   ws-opts:
-    path: /0175469f14317d82
-- name: 🇮🇳 印度 (India) 05 - hotick
+    path: /vless
+- name: 🇮🇳 印度 (India) 04 - hotick
   server: 152.67.8.205
   port: 80
   udp: true
@@ -71,7 +57,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - hotick
   - 🇮🇳 印度 (India) 03 - hotick
   - 🇮🇳 印度 (India) 04 - hotick
-  - 🇮🇳 印度 (India) 05 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,6 +66,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - hotick
   - 🇮🇳 印度 (India) 03 - hotick
   - 🇮🇳 印度 (India) 04 - hotick
-  - 🇮🇳 印度 (India) 05 - hotick
 rules:
 - MATCH,PROXIES

@@ -6,62 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 01 - hotick",
-      "server": "8.216.15.55",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 02 - hotick",
-      "server": "8.209.196.11",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 03 - hotick",
-      "server": "8.216.9.151",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 04 - hotick",
-      "server": "8.216.6.19",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 05 - hotick",
-      "server": "8.216.9.154",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 06 - hotick",
-      "server": "8.216.8.135",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 07 - hotick",
-      "server": "47.245.32.129",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 08 - hotick",
       "server": "172.237.13.73",
       "server_port": 1081,
       "method": "chacha20-ietf-poly1305",
@@ -69,23 +13,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 09 - hotick",
-      "server": "8.216.9.142",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 10 - hotick",
-      "server": "47.245.54.15",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 11 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 02 - hotick",
       "server": "8.209.197.190",
       "server_port": 5555,
       "method": "aes-256-gcm",
@@ -93,159 +21,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 12 - hotick",
-      "server": "8.216.4.146",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 13 - hotick",
-      "server": "47.91.15.111",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 14 - hotick",
-      "server": "8.216.1.127",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 15 - hotick",
-      "server": "8.209.198.176",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 16 - hotick",
-      "server": "8.216.14.14",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 17 - hotick",
-      "server": "8.211.154.126",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 18 - hotick",
-      "server": "8.211.174.191",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 19 - hotick",
-      "server": "8.216.18.173",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 20 - hotick",
-      "server": "8.211.128.146",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 21 - hotick",
-      "server": "8.216.8.84",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 22 - hotick",
-      "server": "8.216.8.0",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 23 - hotick",
-      "server": "8.209.253.213",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 24 - hotick",
-      "server": "47.74.24.29",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 25 - hotick",
-      "server": "47.91.15.175",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 26 - hotick",
-      "server": "8.216.14.94",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 27 - hotick",
-      "server": "8.216.17.86",
-      "server_port": 6666,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 28 - hotick",
-      "server": "8.216.17.19",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 29 - hotick",
-      "server": "8.216.7.48",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 30 - hotick",
-      "server": "8.216.16.102",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 31 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 03 - hotick",
       "server": "47.74.27.11",
       "server_port": 5555,
       "method": "aes-256-gcm",
@@ -253,317 +29,46 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 32 - hotick",
-      "server": "8.216.3.160",
+      "tag": "🇯🇵 日本 (Japan) 04 - hotick",
+      "server": "8.209.198.176",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 33 - hotick",
-      "server": "8.209.245.25",
+      "tag": "🇯🇵 日本 (Japan) 05 - hotick",
+      "server": "8.216.8.0",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 34 - hotick",
-      "server": "8.216.7.10",
-      "server_port": 6666,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 35 - hotick",
-      "server": "8.211.132.94",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 36 - hotick",
-      "server": "8.216.9.42",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 37 - hotick",
-      "server": "8.209.221.90",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 38 - hotick",
-      "server": "8.216.11.25",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 39 - hotick",
-      "server": "47.74.41.139",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 40 - hotick",
-      "server": "8.209.199.75",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 41 - hotick",
-      "server": "47.74.9.21",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 42 - hotick",
-      "server": "47.91.2.13",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 43 - hotick",
-      "server": "8.216.15.30",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 44 - hotick",
-      "server": "8.216.18.139",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 45 - hotick",
-      "server": "8.211.131.30",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 46 - hotick",
-      "server": "8.209.221.183",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 47 - hotick",
-      "server": "47.245.40.193",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 48 - hotick",
-      "server": "8.216.17.189",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 49 - hotick",
-      "server": "47.74.49.154",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 50 - hotick",
-      "server": "8.216.9.217",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 51 - hotick",
-      "server": "8.209.236.164",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 52 - hotick",
-      "server": "8.209.249.205",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 53 - hotick",
-      "server": "47.91.29.60",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 54 - hotick",
-      "server": "47.74.17.125",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 55 - hotick",
-      "server": "47.91.31.150",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 56 - hotick",
-      "server": "47.74.40.243",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 57 - hotick",
-      "server": "8.216.8.185",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 58 - hotick",
-      "server": "8.209.222.150",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 59 - hotick",
-      "server": "8.216.9.190",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 60 - hotick",
-      "server": "84.247.155.196",
-      "server_port": 80,
-      "method": "aes-256-gcm",
-      "password": "3eOFeNssde7PYYMv"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 61 - hotick",
-      "server": "8.216.18.167",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 62 - hotick",
-      "server": "8.209.249.190",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 63 - hotick",
-      "server": "jp-telegram-khp25-viber-09773510813.premiumx.giize.com",
-      "server_port": 1080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "cac43476cb1542a4830250444128b863"
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 64 - hotick",
-      "server": "23.175.24.62",
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 06 - hotick",
+      "server": "116.206.92.180",
       "server_port": 443,
-      "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU",
-          "short_id": "a63367d06006b716"
+      "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
+      "security": "auto"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 07 - hotick",
+      "server": "168.110.63.247",
+      "server_port": 8081,
+      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "168.110.63.247"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 65 - hotick",
-      "server": "23.175.24.78",
-      "server_port": 443,
-      "uuid": "a725456f-d38d-40f7-933b-eb477a25731e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE",
-          "short_id": "24a3286fe092a0c5"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇯🇵 日本 (Japan) 66 - hotick",
-      "server": "94.177.131.173",
-      "server_port": 443,
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "logical-kodiak.otter826.click",
-        "insecure": false
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇯🇵 日本 (Japan) 67 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 08 - hotick",
       "server": "38.207.136.9",
       "server_port": 443,
       "password": "FuxeHy2_2026Pass",
@@ -575,7 +80,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 68 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 09 - hotick",
       "server": "103.137.215.121",
       "server_port": 443,
       "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
@@ -595,8 +100,37 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 10 - hotick",
+      "server": "84.247.155.196",
+      "server_port": 80,
+      "method": "aes-256-gcm",
+      "password": "3eOFeNssde7PYYMv"
+    },
+    {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 69 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 11 - hotick",
+      "server": "23.175.24.62",
+      "server_port": 443,
+      "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU",
+          "short_id": "a63367d06006b716"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 12 - hotick",
       "server": "158.101.151.157",
       "server_port": 443,
       "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
@@ -606,7 +140,7 @@
         "server_name": "www.microsoft.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -616,23 +150,32 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 70 - hotick",
-      "server": "168.138.43.75",
-      "server_port": 80,
-      "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/cctv13.m3u8",
-        "headers": {
-          "Host": "168.138.43.75"
-        }
+      "type": "hysteria2",
+      "tag": "🇯🇵 日本 (Japan) 13 - hotick",
+      "server": "185.184.223.135",
+      "server_port": 443,
+      "password": "9df5fd4683520f3ca1b87bf140efd3e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇯🇵 日本 (Japan) 14 - hotick",
+      "server": "logical-kodiak.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "logical-kodiak.otter826.click",
+        "insecure": true
       }
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 71 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 15 - hotick",
       "server": "161.33.20.255",
       "server_port": 8880,
       "uuid": "e0856508-d693-450a-a099-455091dc4f25",
@@ -646,111 +189,44 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 72 - hotick",
-      "server": "116.206.93.33",
-      "server_port": 443,
-      "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
-          "short_id": "9b395e284c122848"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 73 - hotick",
-      "server": "168.110.63.247",
-      "server_port": 8081,
-      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "168.110.63.247"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇯🇵 日本 (Japan) 74 - hotick",
-      "server": "193.123.160.109",
-      "server_port": 8443,
-      "password": "F3NzMNuYnG7akU2mSlBY",
-      "tls": {
-        "enabled": true,
-        "server_name": "193.123.160.109",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 75 - hotick",
-      "server": "8.216.0.168",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇯🇵 日本 (Japan) 76 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 16 - hotick",
       "server": "129.225.181.46",
       "server_port": 8443,
       "password": "oracle_hy2_pass_2026",
       "tls": {
         "enabled": true,
-        "server_name": "bing.com%252cjp",
+        "server_name": "off",
         "insecure": true
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 77 - hotick",
-      "server": "jpa.123069.xyz",
-      "server_port": 53758,
-      "method": "aes-128-gcm",
-      "password": "Bwlqh7GcFB"
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇯🇵 日本 (Japan) 78 - hotick",
-      "server": "oracle.fuxe-source.top",
-      "server_port": 443,
-      "password": "FuxeHy2_2026Pass",
-      "tls": {
-        "enabled": true,
-        "server_name": "oracle.fuxe-source.top",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 79 - hotick",
-      "server": "84.247.155.196",
-      "server_port": 443,
-      "method": "aes-256-gcm",
-      "password": "3eOFeNssde7PYYMv"
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 80 - hotick",
-      "server": "45.76.100.165",
+      "tag": "🇯🇵 日本 (Japan) 17 - hotick",
+      "server": "vl.001.node-for-bigairport.com",
       "server_port": 443,
-      "uuid": "53427844-5ef5-4030-abbf-ec359c61e81d",
+      "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ap-northeast-1.console.aws.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VL5j9kQhFLzOJPGFe-E9Oa7ltcsv5ist9T5b8S4ePxQ",
+          "short_id": "1d9611f4d99ed34f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 18 - hotick",
+      "server": "139.162.91.235",
+      "server_port": 443,
+      "uuid": "df11261b-e25e-4dd5-8f41-752e00d53f00",
       "tls": {
         "enabled": true,
         "server_name": "itunes.apple.com",
@@ -760,8 +236,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A",
-          "short_id": "9dde1fdb"
+          "public_key": "HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ",
+          "short_id": "04bc2d25"
         }
       },
       "transport": {
@@ -774,7 +250,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 81 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 19 - hotick",
       "server": "45.63.127.213",
       "server_port": 443,
       "uuid": "73b158d1-ee95-4970-ab37-aa2609612e9f",
@@ -801,7 +277,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 82 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 20 - hotick",
       "server": "139.162.91.209",
       "server_port": 443,
       "uuid": "3bab6a50-6e9e-49b7-b3cb-35a8b698c99e",
@@ -827,71 +303,8 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇯🇵 日本 (Japan) 83 - hotick",
-      "server": "185.184.223.135",
-      "server_port": 443,
-      "password": "9df5fd4683520f3ca1b87bf140efd3e3",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 84 - hotick",
-      "server": "139.162.91.247",
-      "server_port": 443,
-      "uuid": "8cfdacf8-e781-42f0-9872-8d1d22469de5",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8",
-          "short_id": "536d7739"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 85 - hotick",
-      "server": "139.162.91.235",
-      "server_port": 443,
-      "uuid": "df11261b-e25e-4dd5-8f41-752e00d53f00",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ",
-          "short_id": "04bc2d25"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 86 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 21 - hotick",
       "server": "139.162.91.137",
       "server_port": 443,
       "uuid": "5e6575a1-459c-4077-ac3d-92dea966ad7c",
@@ -917,42 +330,128 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 87 - hotick",
-      "server": "54.64.16.147",
-      "server_port": 8087,
-      "method": "chacha20-ietf-poly1305",
-      "password": "fuckfuckxjpgfw"
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 22 - hotick",
+      "server": "139.162.91.182",
+      "server_port": 443,
+      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU",
+          "short_id": "db1a5f5e"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 23 - hotick",
+      "server": "139.162.91.247",
+      "server_port": 443,
+      "uuid": "8cfdacf8-e781-42f0-9872-8d1d22469de5",
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8",
+          "short_id": "536d7739"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
     },
     {
       "type": "hysteria2",
-      "tag": "🇯🇵 日本 (Japan) 88 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 24 - hotick",
+      "server": "oracle.fuxe-source.top",
+      "server_port": 443,
+      "password": "FuxeHy2_2026Pass",
+      "tls": {
+        "enabled": true,
+        "server_name": "oracle.fuxe-source.top",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 25 - hotick",
+      "server": "8.209.196.11",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 26 - hotick",
+      "server": "168.110.21.56",
+      "server_port": 18455,
+      "uuid": "8119e796-411b-41f8-9589-9800d71d76bb"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 27 - hotick",
+      "server": "84.247.155.196",
+      "server_port": 443,
+      "method": "aes-256-gcm",
+      "password": "3eOFeNssde7PYYMv"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 28 - hotick",
+      "server": "172.111.146.64",
+      "server_port": 80,
+      "uuid": "05b8c783-7f59-47f9-9923-06a465679f6a",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇯🇵 日本 (Japan) 29 - hotick",
       "server": "8.211.175.236",
       "server_port": 8443,
       "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
       "tls": {
         "enabled": true,
-        "server_name": "off",
+        "server_name": "8.211.175.236",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 89 - hotick",
-      "server": "104.17.0.1",
+      "tag": "🇯🇵 日本 (Japan) 30 - hotick",
+      "server": "172.66.0.1",
       "server_port": 443,
       "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
         "server_name": "jp3.yohototo.top",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -963,8 +462,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇯🇵 日本 (Japan) 31 - hotick",
+      "server": "ipv4.ap-northeast-1.aws.proxy.moslb.com",
+      "server_port": 8087,
+      "method": "chacha20-ietf-poly1305",
+      "password": "fuckfuckxjpgfw"
+    },
+    {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 90 - hotick",
+      "tag": "🇯🇵 日本 (Japan) 32 - hotick",
       "server": "jp.075661.xyz",
       "server_port": 46935,
       "uuid": "7a87d516-058e-495a-bc09-e527178639b4",
@@ -974,7 +481,7 @@
         "server_name": "yahoo.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -1019,65 +526,7 @@
         "🇯🇵 日本 (Japan) 29 - hotick",
         "🇯🇵 日本 (Japan) 30 - hotick",
         "🇯🇵 日本 (Japan) 31 - hotick",
-        "🇯🇵 日本 (Japan) 32 - hotick",
-        "🇯🇵 日本 (Japan) 33 - hotick",
-        "🇯🇵 日本 (Japan) 34 - hotick",
-        "🇯🇵 日本 (Japan) 35 - hotick",
-        "🇯🇵 日本 (Japan) 36 - hotick",
-        "🇯🇵 日本 (Japan) 37 - hotick",
-        "🇯🇵 日本 (Japan) 38 - hotick",
-        "🇯🇵 日本 (Japan) 39 - hotick",
-        "🇯🇵 日本 (Japan) 40 - hotick",
-        "🇯🇵 日本 (Japan) 41 - hotick",
-        "🇯🇵 日本 (Japan) 42 - hotick",
-        "🇯🇵 日本 (Japan) 43 - hotick",
-        "🇯🇵 日本 (Japan) 44 - hotick",
-        "🇯🇵 日本 (Japan) 45 - hotick",
-        "🇯🇵 日本 (Japan) 46 - hotick",
-        "🇯🇵 日本 (Japan) 47 - hotick",
-        "🇯🇵 日本 (Japan) 48 - hotick",
-        "🇯🇵 日本 (Japan) 49 - hotick",
-        "🇯🇵 日本 (Japan) 50 - hotick",
-        "🇯🇵 日本 (Japan) 51 - hotick",
-        "🇯🇵 日本 (Japan) 52 - hotick",
-        "🇯🇵 日本 (Japan) 53 - hotick",
-        "🇯🇵 日本 (Japan) 54 - hotick",
-        "🇯🇵 日本 (Japan) 55 - hotick",
-        "🇯🇵 日本 (Japan) 56 - hotick",
-        "🇯🇵 日本 (Japan) 57 - hotick",
-        "🇯🇵 日本 (Japan) 58 - hotick",
-        "🇯🇵 日本 (Japan) 59 - hotick",
-        "🇯🇵 日本 (Japan) 60 - hotick",
-        "🇯🇵 日本 (Japan) 61 - hotick",
-        "🇯🇵 日本 (Japan) 62 - hotick",
-        "🇯🇵 日本 (Japan) 63 - hotick",
-        "🇯🇵 日本 (Japan) 64 - hotick",
-        "🇯🇵 日本 (Japan) 65 - hotick",
-        "🇯🇵 日本 (Japan) 66 - hotick",
-        "🇯🇵 日本 (Japan) 67 - hotick",
-        "🇯🇵 日本 (Japan) 68 - hotick",
-        "🇯🇵 日本 (Japan) 69 - hotick",
-        "🇯🇵 日本 (Japan) 70 - hotick",
-        "🇯🇵 日本 (Japan) 71 - hotick",
-        "🇯🇵 日本 (Japan) 72 - hotick",
-        "🇯🇵 日本 (Japan) 73 - hotick",
-        "🇯🇵 日本 (Japan) 74 - hotick",
-        "🇯🇵 日本 (Japan) 75 - hotick",
-        "🇯🇵 日本 (Japan) 76 - hotick",
-        "🇯🇵 日本 (Japan) 77 - hotick",
-        "🇯🇵 日本 (Japan) 78 - hotick",
-        "🇯🇵 日本 (Japan) 79 - hotick",
-        "🇯🇵 日本 (Japan) 80 - hotick",
-        "🇯🇵 日本 (Japan) 81 - hotick",
-        "🇯🇵 日本 (Japan) 82 - hotick",
-        "🇯🇵 日本 (Japan) 83 - hotick",
-        "🇯🇵 日本 (Japan) 84 - hotick",
-        "🇯🇵 日本 (Japan) 85 - hotick",
-        "🇯🇵 日本 (Japan) 86 - hotick",
-        "🇯🇵 日本 (Japan) 87 - hotick",
-        "🇯🇵 日本 (Japan) 88 - hotick",
-        "🇯🇵 日本 (Japan) 89 - hotick",
-        "🇯🇵 日本 (Japan) 90 - hotick"
+        "🇯🇵 日本 (Japan) 32 - hotick"
       ]
     },
     {
@@ -1115,65 +564,7 @@
         "🇯🇵 日本 (Japan) 29 - hotick",
         "🇯🇵 日本 (Japan) 30 - hotick",
         "🇯🇵 日本 (Japan) 31 - hotick",
-        "🇯🇵 日本 (Japan) 32 - hotick",
-        "🇯🇵 日本 (Japan) 33 - hotick",
-        "🇯🇵 日本 (Japan) 34 - hotick",
-        "🇯🇵 日本 (Japan) 35 - hotick",
-        "🇯🇵 日本 (Japan) 36 - hotick",
-        "🇯🇵 日本 (Japan) 37 - hotick",
-        "🇯🇵 日本 (Japan) 38 - hotick",
-        "🇯🇵 日本 (Japan) 39 - hotick",
-        "🇯🇵 日本 (Japan) 40 - hotick",
-        "🇯🇵 日本 (Japan) 41 - hotick",
-        "🇯🇵 日本 (Japan) 42 - hotick",
-        "🇯🇵 日本 (Japan) 43 - hotick",
-        "🇯🇵 日本 (Japan) 44 - hotick",
-        "🇯🇵 日本 (Japan) 45 - hotick",
-        "🇯🇵 日本 (Japan) 46 - hotick",
-        "🇯🇵 日本 (Japan) 47 - hotick",
-        "🇯🇵 日本 (Japan) 48 - hotick",
-        "🇯🇵 日本 (Japan) 49 - hotick",
-        "🇯🇵 日本 (Japan) 50 - hotick",
-        "🇯🇵 日本 (Japan) 51 - hotick",
-        "🇯🇵 日本 (Japan) 52 - hotick",
-        "🇯🇵 日本 (Japan) 53 - hotick",
-        "🇯🇵 日本 (Japan) 54 - hotick",
-        "🇯🇵 日本 (Japan) 55 - hotick",
-        "🇯🇵 日本 (Japan) 56 - hotick",
-        "🇯🇵 日本 (Japan) 57 - hotick",
-        "🇯🇵 日本 (Japan) 58 - hotick",
-        "🇯🇵 日本 (Japan) 59 - hotick",
-        "🇯🇵 日本 (Japan) 60 - hotick",
-        "🇯🇵 日本 (Japan) 61 - hotick",
-        "🇯🇵 日本 (Japan) 62 - hotick",
-        "🇯🇵 日本 (Japan) 63 - hotick",
-        "🇯🇵 日本 (Japan) 64 - hotick",
-        "🇯🇵 日本 (Japan) 65 - hotick",
-        "🇯🇵 日本 (Japan) 66 - hotick",
-        "🇯🇵 日本 (Japan) 67 - hotick",
-        "🇯🇵 日本 (Japan) 68 - hotick",
-        "🇯🇵 日本 (Japan) 69 - hotick",
-        "🇯🇵 日本 (Japan) 70 - hotick",
-        "🇯🇵 日本 (Japan) 71 - hotick",
-        "🇯🇵 日本 (Japan) 72 - hotick",
-        "🇯🇵 日本 (Japan) 73 - hotick",
-        "🇯🇵 日本 (Japan) 74 - hotick",
-        "🇯🇵 日本 (Japan) 75 - hotick",
-        "🇯🇵 日本 (Japan) 76 - hotick",
-        "🇯🇵 日本 (Japan) 77 - hotick",
-        "🇯🇵 日本 (Japan) 78 - hotick",
-        "🇯🇵 日本 (Japan) 79 - hotick",
-        "🇯🇵 日本 (Japan) 80 - hotick",
-        "🇯🇵 日本 (Japan) 81 - hotick",
-        "🇯🇵 日本 (Japan) 82 - hotick",
-        "🇯🇵 日本 (Japan) 83 - hotick",
-        "🇯🇵 日本 (Japan) 84 - hotick",
-        "🇯🇵 日本 (Japan) 85 - hotick",
-        "🇯🇵 日本 (Japan) 86 - hotick",
-        "🇯🇵 日本 (Japan) 87 - hotick",
-        "🇯🇵 日本 (Japan) 88 - hotick",
-        "🇯🇵 日本 (Japan) 89 - hotick",
-        "🇯🇵 日本 (Japan) 90 - hotick"
+        "🇯🇵 日本 (Japan) 32 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
