@@ -14,6 +14,90 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - hotick",
+      "server": "31.58.212.10",
+      "server_port": 443,
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "eng.milas.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - hotick",
+      "server": "31.58.212.162",
+      "server_port": 443,
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "eng.milas.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 - hotick",
+      "server": "217.60.132.14",
+      "server_port": 443,
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fra.milas.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg",
+          "short_id": "c787e06189a11366"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 - hotick",
+      "server": "217.60.132.11",
+      "server_port": 443,
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fra.milas.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg",
+          "short_id": "c787e06189a11366"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - hotick",
       "server": "31.59.169.173",
       "server_port": 443,
       "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
@@ -37,44 +121,16 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - hotick",
-      "server": "103.112.70.144",
-      "server_port": 38812,
-      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
-      "tls": {
-        "enabled": true,
-        "server_name": "ae.jetstoreapp.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk",
-          "short_id": "caf16a472b63e11b"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "8b42df25bd3a"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - hotick",
-      "server": "151.241.19.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 - hotick",
-      "server": "uae.unixzone.us",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - hotick",
+      "server": "84.235.244.108",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
-        "type": "ws"
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
       }
     },
     {
@@ -86,7 +142,9 @@
         "🇦🇪 阿联酋 (UAE) 02 - hotick",
         "🇦🇪 阿联酋 (UAE) 03 - hotick",
         "🇦🇪 阿联酋 (UAE) 04 - hotick",
-        "🇦🇪 阿联酋 (UAE) 05 - hotick"
+        "🇦🇪 阿联酋 (UAE) 05 - hotick",
+        "🇦🇪 阿联酋 (UAE) 06 - hotick",
+        "🇦🇪 阿联酋 (UAE) 07 - hotick"
       ]
     },
     {
@@ -97,7 +155,9 @@
         "🇦🇪 阿联酋 (UAE) 02 - hotick",
         "🇦🇪 阿联酋 (UAE) 03 - hotick",
         "🇦🇪 阿联酋 (UAE) 04 - hotick",
-        "🇦🇪 阿联酋 (UAE) 05 - hotick"
+        "🇦🇪 阿联酋 (UAE) 05 - hotick",
+        "🇦🇪 阿联酋 (UAE) 06 - hotick",
+        "🇦🇪 阿联酋 (UAE) 07 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

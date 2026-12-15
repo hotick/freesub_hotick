@@ -19,20 +19,40 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 03 - hotick
-  server: 79.127.184.75
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 04 - hotick
   server: 79.127.184.104
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 04 - hotick
+  server: 79.127.184.75
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 05 - hotick
+  server: 208.69.78.133
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+- name: 🇨🇭 瑞士 (Switzerland) 06 - hotick
+  server: 132.243.162.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DBQ6reEwiaD6tsJabyDDOh1LXn2-O14QeGdgLh1S008
+    short-id: 025da50467f65f4d
+  servername: torr-01.file-rkat.online
+  client-fingerprint: firefox
+- name: 🇨🇭 瑞士 (Switzerland) 07 - hotick
   server: 208.69.78.217
   port: 2053
   udp: true
@@ -43,22 +63,7 @@ proxies:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
     short-id: e5bf7369f94cab43
   servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇨🇭 瑞士 (Switzerland) 06 - hotick
-  server: leviko-ch6289.shopingggg.ir
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-- name: 🇨🇭 瑞士 (Switzerland) 07 - hotick
-  server: 140.238.213.114
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 84a506ca5aca505696a454d828420b3f
-  sni: 'off'
-  skip-cert-verify: true
+  client-fingerprint: firefox
 - name: 🇨🇭 瑞士 (Switzerland) 08 - hotick
   server: 152.67.75.161
   port: 443
@@ -70,6 +75,26 @@ proxies:
   obfs: salamander
   obfs-password: c13f29db6a638ad2b211b9ce2669ef27
 - name: 🇨🇭 瑞士 (Switzerland) 09 - hotick
+  server: 140.238.213.114
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 84a506ca5aca505696a454d828420b3f
+  sni: 140.238.213.114
+  skip-cert-verify: true
+- name: 🇨🇭 瑞士 (Switzerland) 10 - hotick
+  server: 349cb6t.ch3.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6ea4aaa2-644d-46b1-bafe-d28c08cf3f98
+  tls: true
+  reality-opts:
+    public-key: UHrATE6TeSYwfOuVDqL-ez1LfXK31xm0XLzNEekzvjM
+    short-id: ccf043064a1ed439
+  servername: 349cb6t.ch3.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇨🇭 瑞士 (Switzerland) 11 - hotick
   server: 153.56.229.45
   port: 443
   udp: true
@@ -80,7 +105,19 @@ proxies:
     public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
     short-id: 8e80a263986b5eac
   servername: db66aft.ch1.h1clayd.click
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇨🇭 瑞士 (Switzerland) 12 - hotick
+  server: 82.24.145.21
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6ea4aaa2-644d-46b1-bafe-d28c08cf3f98
+  tls: true
+  reality-opts:
+    public-key: UHrATE6TeSYwfOuVDqL-ez1LfXK31xm0XLzNEekzvjM
+    short-id: ccf043064a1ed439
+  servername: 349cb6t.ch3.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -95,6 +132,9 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 07 - hotick
   - 🇨🇭 瑞士 (Switzerland) 08 - hotick
   - 🇨🇭 瑞士 (Switzerland) 09 - hotick
+  - 🇨🇭 瑞士 (Switzerland) 10 - hotick
+  - 🇨🇭 瑞士 (Switzerland) 11 - hotick
+  - 🇨🇭 瑞士 (Switzerland) 12 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -109,5 +149,8 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 07 - hotick
   - 🇨🇭 瑞士 (Switzerland) 08 - hotick
   - 🇨🇭 瑞士 (Switzerland) 09 - hotick
+  - 🇨🇭 瑞士 (Switzerland) 10 - hotick
+  - 🇨🇭 瑞士 (Switzerland) 11 - hotick
+  - 🇨🇭 瑞士 (Switzerland) 12 - hotick
 rules:
 - MATCH,PROXIES
