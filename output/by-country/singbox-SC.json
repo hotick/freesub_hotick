@@ -15,11 +15,7 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
+        ]
       },
       "transport": {
         "type": "grpc"
@@ -37,7 +33,7 @@
         "server_name": "35752dr.es1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -47,20 +43,8 @@
       }
     },
     {
-      "type": "anytls",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - hotick",
-      "server": "dnsgs.85s.me",
-      "server_port": 45329,
-      "password": "bf2a2884-d60e-4b50-a45e-90120755360a",
-      "tls": {
-        "enabled": true,
-        "server_name": "dnsgs.85s.me",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - hotick",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - hotick",
       "server": "ec5a2bg.es2.hopnode.icu",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
@@ -89,8 +73,7 @@
         "auto",
         "🇸🇨 塞舌尔 (Seychelles) 01 - hotick",
         "🇸🇨 塞舌尔 (Seychelles) 02 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - hotick"
+        "🇸🇨 塞舌尔 (Seychelles) 03 - hotick"
       ]
     },
     {
@@ -99,8 +82,7 @@
       "outbounds": [
         "🇸🇨 塞舌尔 (Seychelles) 01 - hotick",
         "🇸🇨 塞舌尔 (Seychelles) 02 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - hotick",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - hotick"
+        "🇸🇨 塞舌尔 (Seychelles) 03 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

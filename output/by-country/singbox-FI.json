@@ -37,7 +37,7 @@
         "server_name": "www.google.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -49,7 +49,7 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 04 - hotick",
-      "server": "leviko-fi2936.shopingggg.ir",
+      "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -70,35 +70,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 (Finland) 05 - hotick",
-      "server": "fnq1.sublinkplas.ir",
-      "server_port": 53731,
-      "method": "chacha20-ietf-poly1305",
-      "password": "gB12cJeOH0lxBKr_vfAyOvfNDoFnLoag"
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 06 - hotick",
-      "server": "109.172.54.170",
-      "server_port": 8443,
-      "uuid": "9f195b92-1122-51ce-84de-13f339786fed",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fi.illusion-vpn.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc",
-          "short_id": "36a7c1d53916950c"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 07 - hotick",
       "server": "213.176.92.148",
       "server_port": 40647,
       "method": "aes-256-gcm",
@@ -106,47 +77,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 08 - hotick",
-      "server": "196.196.204.171",
-      "server_port": 443,
-      "uuid": "804a5943-d73a-4961-aebc-aa73c8d6515c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "f0d6a8t.fi11.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs",
-          "short_id": "e4df9a46ae4246b7"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 09 - hotick",
-      "server": "37.139.40.128",
-      "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-      "tls": {
-        "enabled": true,
-        "server_name": "notes128.gazette.help",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/notes/v128-fi"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 10 - hotick",
+      "tag": "🇫🇮 芬兰 (Finland) 06 - hotick",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -166,6 +97,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 07 - hotick",
+      "server": "196.196.208.15",
+      "server_port": 443,
+      "uuid": "e21179eb-07f0-4ca9-85ad-85abb02f5275",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "f0d6a8t.fi11.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs",
+          "short_id": "e4df9a46ae4246b7"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -176,10 +128,7 @@
         "🇫🇮 芬兰 (Finland) 04 - hotick",
         "🇫🇮 芬兰 (Finland) 05 - hotick",
         "🇫🇮 芬兰 (Finland) 06 - hotick",
-        "🇫🇮 芬兰 (Finland) 07 - hotick",
-        "🇫🇮 芬兰 (Finland) 08 - hotick",
-        "🇫🇮 芬兰 (Finland) 09 - hotick",
-        "🇫🇮 芬兰 (Finland) 10 - hotick"
+        "🇫🇮 芬兰 (Finland) 07 - hotick"
       ]
     },
     {
@@ -192,10 +141,7 @@
         "🇫🇮 芬兰 (Finland) 04 - hotick",
         "🇫🇮 芬兰 (Finland) 05 - hotick",
         "🇫🇮 芬兰 (Finland) 06 - hotick",
-        "🇫🇮 芬兰 (Finland) 07 - hotick",
-        "🇫🇮 芬兰 (Finland) 08 - hotick",
-        "🇫🇮 芬兰 (Finland) 09 - hotick",
-        "🇫🇮 芬兰 (Finland) 10 - hotick"
+        "🇫🇮 芬兰 (Finland) 07 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

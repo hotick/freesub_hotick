@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - hotick
+  server: 155.103.70.195
+  port: 26779
+  udp: true
+  type: vmess
+  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  alterId: 0
+  cipher: auto
+- name: 🇹🇷 土耳其 (Turkey) 02 - hotick
   server: 168.222.66.15
   port: 11371
   udp: true
@@ -15,13 +23,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 02 - hotick
-  server: tr.subscriptionservice.ir
-  port: 2089
+- name: 🇹🇷 土耳其 (Turkey) 03 - hotick
+  server: 185.93.68.214
+  port: 2053
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  cipher: 2022-blake3-aes-128-gcm
+  password: E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +37,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - hotick
   - 🇹🇷 土耳其 (Turkey) 02 - hotick
+  - 🇹🇷 土耳其 (Turkey) 03 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +45,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - hotick
   - 🇹🇷 土耳其 (Turkey) 02 - hotick
+  - 🇹🇷 土耳其 (Turkey) 03 - hotick
 rules:
 - MATCH,PROXIES

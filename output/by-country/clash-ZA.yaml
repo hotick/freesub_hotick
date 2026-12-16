@@ -12,32 +12,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇿🇦 南非 (South Africa) 02 - hotick
-  server: 102.133.165.160
-  port: 16233
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-- name: 🇿🇦 南非 (South Africa) 03 - hotick
   server: 102.37.156.224
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇿🇦 南非 (South Africa) 04 - hotick
-  server: 129.232.175.90
-  port: 8443
+- name: 🇿🇦 南非 (South Africa) 03 - hotick
+  server: 102.133.165.160
+  port: 16233
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +33,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - hotick
   - 🇿🇦 南非 (South Africa) 02 - hotick
   - 🇿🇦 南非 (South Africa) 03 - hotick
-  - 🇿🇦 南非 (South Africa) 04 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +41,5 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - hotick
   - 🇿🇦 南非 (South Africa) 02 - hotick
   - 🇿🇦 南非 (South Africa) 03 - hotick
-  - 🇿🇦 南非 (South Africa) 04 - hotick
 rules:
 - MATCH,PROXIES

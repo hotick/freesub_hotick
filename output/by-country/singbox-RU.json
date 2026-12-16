@@ -6,45 +6,31 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - hotick",
-      "server": "222.167.237.177",
+      "server": "178.130.46.77",
       "server_port": 443,
-      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
+      "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false,
+        "server_name": "www.netlify.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do",
+          "short_id": "a0965d38b04e"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "86851c9f1da3ba07"
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
-      "server": "nd2.efv.me",
-      "server_port": 443,
-      "uuid": "5b8b7a66-9e15-473b-8c67-ac3fa7191808",
-      "tls": {
-        "enabled": true,
-        "server_name": "nd2.efv.me",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "media.60d44c201fc77d48.SessionGateway"
-      }
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
     },
     {
       "type": "vless",
@@ -67,22 +53,13 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - hotick",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - hotick",
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 03 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 04 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 03 - hotick"
       ]
     },
     {
@@ -91,8 +68,7 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - hotick",
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 03 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 04 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 03 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
