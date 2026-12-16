@@ -4,26 +4,59 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - hotick",
-      "server": "103.115.109.49",
+      "server": "136.176.200.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
+      "server": "136.176.200.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "103.115.109.49",
+        "server_name": "160.187.100.109",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
-      "server": "vpn-tw-002.fastervpn.world",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
+      "server": "103.115.109.49",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "css.rbxcdn.com",
+        "server_name": "https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - hotick",
+      "server": "dnsjp.85s.me",
+      "server_port": 31078,
+      "password": "bf2a2884-d60e-4b50-a45e-90120755360a",
+      "tls": {
+        "enabled": true,
+        "server_name": "dnsjp.85s.me",
         "insecure": true
       }
     },
@@ -33,7 +66,10 @@
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 02 - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 05 - hotick"
       ]
     },
     {
@@ -41,7 +77,10 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 02 - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
+        "🇹🇼 中国台湾 (Taiwan) 05 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
