@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 03 - hotick
-  server: 82.152.192.233
+  server: 82.152.192.161
   port: 1270
   udp: true
   type: vmess
@@ -34,8 +34,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 04 - hotick
-  server: 82.152.192.64
-  port: 11371
+  server: 82.152.192.110
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -45,8 +45,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 05 - hotick
-  server: 82.152.192.110
-  port: 1270
+  server: 82.152.192.64
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -67,9 +67,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇧🇪 比利时 (Belgium) 07 - hotick
-  server: 82.152.192.21
+  server: 82.152.192.183
   port: 11371
   udp: true
   type: vmess
@@ -91,28 +91,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 09 - hotick
-  server: 195.86.42.144
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 10 - hotick
-  server: 82.152.192.161
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 11 - hotick
   server: 82.152.192.118
   port: 1270
   udp: true
@@ -123,9 +101,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 12 - hotick
-  server: 82.152.192.183
+- name: 🇧🇪 比利时 (Belgium) 10 - hotick
+  server: 82.152.192.21
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 11 - hotick
+  server: 82.152.192.233
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -150,7 +139,6 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 09 - hotick
   - 🇧🇪 比利时 (Belgium) 10 - hotick
   - 🇧🇪 比利时 (Belgium) 11 - hotick
-  - 🇧🇪 比利时 (Belgium) 12 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -167,6 +155,5 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 09 - hotick
   - 🇧🇪 比利时 (Belgium) 10 - hotick
   - 🇧🇪 比利时 (Belgium) 11 - hotick
-  - 🇧🇪 比利时 (Belgium) 12 - hotick
 rules:
 - MATCH,PROXIES

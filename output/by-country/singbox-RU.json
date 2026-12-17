@@ -6,6 +6,30 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - hotick",
+      "server": "222.167.237.177",
+      "server_port": 443,
+      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
+      "tls": {
+        "enabled": true,
+        "server_name": "myrtle-sound.cdn.cachefleet.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "86851c9f1da3ba07"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
       "server": "178.130.46.77",
       "server_port": 443,
       "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
@@ -26,29 +50,53 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
+      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
-      "server": "f776ae32.al4.hopnode.icu",
-      "server_port": 443,
-      "uuid": "e777327e-b885-4aba-9a4f-e0d0fc0986fb",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - hotick",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
-        "server_name": "f776ae32.al4.hopnode.icu",
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - hotick",
+      "server": "159.194.229.179",
+      "server_port": 443,
+      "uuid": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.rutube.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik",
-          "short_id": "dc05dd1014774457"
+          "public_key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
+          "short_id": "00000000"
         }
       }
     },
@@ -59,7 +107,9 @@
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - hotick",
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 03 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 03 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 04 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 05 - hotick"
       ]
     },
     {
@@ -68,7 +118,9 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - hotick",
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 03 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 03 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 04 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 05 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

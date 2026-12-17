@@ -27,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 03 - hotick",
-      "server": "82.152.192.233",
+      "server": "82.152.192.161",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -40,8 +40,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 04 - hotick",
-      "server": "82.152.192.64",
-      "server_port": 11371,
+      "server": "82.152.192.110",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -53,8 +53,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 05 - hotick",
-      "server": "82.152.192.110",
-      "server_port": 1270,
+      "server": "82.152.192.64",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -75,7 +75,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -87,7 +87,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 07 - hotick",
-      "server": "82.152.192.21",
+      "server": "82.152.192.183",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -113,32 +113,6 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 09 - hotick",
-      "server": "195.86.42.144",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 (Belgium) 10 - hotick",
-      "server": "82.152.192.161",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 (Belgium) 11 - hotick",
       "server": "82.152.192.118",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -151,9 +125,22 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 (Belgium) 12 - hotick",
-      "server": "82.152.192.183",
+      "tag": "🇧🇪 比利时 (Belgium) 10 - hotick",
+      "server": "82.152.192.21",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 11 - hotick",
+      "server": "82.152.192.233",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -177,8 +164,7 @@
         "🇧🇪 比利时 (Belgium) 08 - hotick",
         "🇧🇪 比利时 (Belgium) 09 - hotick",
         "🇧🇪 比利时 (Belgium) 10 - hotick",
-        "🇧🇪 比利时 (Belgium) 11 - hotick",
-        "🇧🇪 比利时 (Belgium) 12 - hotick"
+        "🇧🇪 比利时 (Belgium) 11 - hotick"
       ]
     },
     {
@@ -195,8 +181,7 @@
         "🇧🇪 比利时 (Belgium) 08 - hotick",
         "🇧🇪 比利时 (Belgium) 09 - hotick",
         "🇧🇪 比利时 (Belgium) 10 - hotick",
-        "🇧🇪 比利时 (Belgium) 11 - hotick",
-        "🇧🇪 比利时 (Belgium) 12 - hotick"
+        "🇧🇪 比利时 (Belgium) 11 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
