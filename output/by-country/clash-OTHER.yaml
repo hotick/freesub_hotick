@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hotick
-  server: lay-prairie-corporation-lines.trycloudflare.com
+  server: 104.16.231.132
   port: 443
   udp: true
   type: vless
@@ -13,54 +13,23 @@ proxies:
   tls: true
   servername: lay-prairie-corporation-lines.trycloudflare.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /AXiiovrXQp
-- name: 🌐 其他地区 (Other) 02 - hotick
-  server: 188.114.96.3
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - hotick
-  server: 188.114.96.3
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - hotick
-  - 🌐 其他地区 (Other) 02 - hotick
-  - 🌐 其他地区 (Other) 03 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - hotick
-  - 🌐 其他地区 (Other) 02 - hotick
-  - 🌐 其他地区 (Other) 03 - hotick
 rules:
 - MATCH,PROXIES

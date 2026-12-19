@@ -5,29 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - hotick
-  server: 158.173.18.209
+  server: 158.173.18.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 (Australia) 02 - hotick
-  server: 87.121.33.34
-  port: 443
+  server: 158.173.18.209
+  port: 19999
   udp: true
-  type: trojan
-  password: UX82473651
-  sni: liked-doe.otter826.click
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 (Australia) 03 - hotick
-  server: glad-mallard.otter826.click
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: glad-mallard.otter826.click
-  skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 (Australia) 04 - hotick
   server: 158.173.18.208
   port: 1270
   udp: true
@@ -38,6 +29,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 04 - hotick
+  server: 87.121.33.113
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: glad-mallard.otter826.click
+  skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 05 - hotick
   server: 87.121.33.206
   port: 443
@@ -47,6 +46,14 @@ proxies:
   sni: inviting-serval.otter826.click
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 06 - hotick
+  server: 87.121.33.34
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: liked-doe.otter826.click
+  skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 07 - hotick
   server: 152.67.115.203
   port: 443
   udp: true
@@ -56,7 +63,7 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: 850a3fb1cd33a28f12d837578ae1a2e7
-- name: 🇦🇺 澳大利亚 (Australia) 07 - hotick
+- name: 🇦🇺 澳大利亚 (Australia) 08 - hotick
   server: 159.13.55.48
   port: 20000
   udp: true
@@ -78,6 +85,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 05 - hotick
   - 🇦🇺 澳大利亚 (Australia) 06 - hotick
   - 🇦🇺 澳大利亚 (Australia) 07 - hotick
+  - 🇦🇺 澳大利亚 (Australia) 08 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,5 +98,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 05 - hotick
   - 🇦🇺 澳大利亚 (Australia) 06 - hotick
   - 🇦🇺 澳大利亚 (Australia) 07 - hotick
+  - 🇦🇺 澳大利亚 (Australia) 08 - hotick
 rules:
 - MATCH,PROXIES

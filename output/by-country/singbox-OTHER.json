@@ -6,54 +6,24 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - hotick",
-      "server": "lay-prairie-corporation-lines.trycloudflare.com",
+      "server": "104.16.231.132",
       "server_port": 443,
       "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
       "tls": {
         "enabled": true,
         "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/AXiiovrXQp"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 02 - hotick",
-      "server": "188.114.96.3",
-      "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 03 - hotick",
-      "server": "188.114.96.3",
-      "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/ws"
+        "path": "/AXiiovrXQp",
+        "headers": {
+          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
+        }
       }
     },
     {
@@ -61,18 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - hotick",
-        "🌐 其他地区 (Other) 02 - hotick",
-        "🌐 其他地区 (Other) 03 - hotick"
+        "🌐 其他地区 (Other) 01 - hotick"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - hotick",
-        "🌐 其他地区 (Other) 02 - hotick",
-        "🌐 其他地区 (Other) 03 - hotick"
+        "🌐 其他地区 (Other) 01 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
