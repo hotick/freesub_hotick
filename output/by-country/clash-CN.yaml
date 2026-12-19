@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇨🇳 CN 01 - hotick
   server: dog-hk.kunlun01dns.com
-  port: 21022
+  port: 21019
   udp: true
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
@@ -14,12 +14,23 @@ proxies:
   cipher: auto
 - name: 🇨🇳 CN 02 - hotick
   server: dog-hk.kunlun01dns.com
-  port: 21019
+  port: 21021
   udp: true
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
   alterId: 0
   cipher: auto
+- name: 🇨🇳 CN 03 - hotick
+  server: 120.48.133.162
+  port: 10086
+  udp: true
+  type: vmess
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -27,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇨🇳 CN 01 - hotick
   - 🇨🇳 CN 02 - hotick
+  - 🇨🇳 CN 03 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -34,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇨🇳 CN 01 - hotick
   - 🇨🇳 CN 02 - hotick
+  - 🇨🇳 CN 03 - hotick
 rules:
 - MATCH,PROXIES
