@@ -19,6 +19,56 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - hotick
+  server: 187.54.52.254
+  port: 30115
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - hotick
+  server: 172.67.128.53
+  port: 2087
+  udp: true
+  type: trojan
+  password: c08498df-c401-4371-b517-159ccd497137
+  sni: vota-hp92.kabe-j644wz.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/DEVCOP/159ccd497137/loc-0?ed=2048
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - hotick
+  server: 151.247.44.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - hotick
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - hotick
+  server: 187.54.52.254
+  port: 15670
+  udp: true
+  type: vless
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: d405e0cb146f67f2
+  servername: www.lovelive-anime.jp
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - hotick
   server: 151.247.44.7
   port: 52014
   udp: true
@@ -30,8 +80,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - hotick
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - hotick
   server: 151.247.44.16
   port: 52014
   udp: true
@@ -44,37 +94,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - hotick
-  server: 151.247.44.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - hotick
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - hotick
-  server: 151.247.44.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - hotick
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - hotick
   server: 151.247.44.8
   port: 1270
   udp: true
@@ -85,15 +105,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - hotick
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/clashv8
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - hotick
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - hotick
   server: 151.247.44.15
   port: 11371
   udp: true
@@ -104,9 +116,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - hotick
-  server: 87.83.171.8
-  port: 1270
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - hotick
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - hotick
+  server: 151.247.44.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -115,15 +135,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - hotick
-  server: 185.14.47.138
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - hotick
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - hotick
   server: 210.0.244.253
   port: 443
   udp: true
@@ -134,8 +146,48 @@ proxies:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - hotick
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - hotick
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - hotick
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87%c3%b0%c2%9f%c2%87
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 17 - hotick
+  server: 46.8.224.142
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 1e842b6b-fb14-41a1-8e77-d14a52b5eaf1
+  tls: true
+  servername: vlessvx.ir
+  skip-cert-verify: false
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 18 - hotick
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 127.0.0.1
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 19 - hotick
   server: 8.217.1.203
   port: 8443
   udp: true
@@ -147,7 +199,7 @@ proxies:
     public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
     short-id: 0bf55f64
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -167,6 +219,11 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 12 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 13 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 14 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 15 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 16 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 17 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 18 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 19 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -186,5 +243,10 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 12 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 13 - hotick
   - 🇭🇰 中国香港 (Hong Kong) 14 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 15 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 16 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 17 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 18 - hotick
+  - 🇭🇰 中国香港 (Hong Kong) 19 - hotick
 rules:
 - MATCH,PROXIES

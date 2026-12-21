@@ -12,22 +12,17 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 02 - hotick",
-      "server": "178.83.150.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "178.83.150.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 03 - hotick",
-      "server": "217.79.119.67",
+      "server": "178.83.150.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -93,6 +88,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 07 - hotick",
+      "server": "217.79.119.67",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -102,7 +110,8 @@
         "🇸🇰 斯洛伐克 (Slovakia) 03 - hotick",
         "🇸🇰 斯洛伐克 (Slovakia) 04 - hotick",
         "🇸🇰 斯洛伐克 (Slovakia) 05 - hotick",
-        "🇸🇰 斯洛伐克 (Slovakia) 06 - hotick"
+        "🇸🇰 斯洛伐克 (Slovakia) 06 - hotick",
+        "🇸🇰 斯洛伐克 (Slovakia) 07 - hotick"
       ]
     },
     {
@@ -114,7 +123,8 @@
         "🇸🇰 斯洛伐克 (Slovakia) 03 - hotick",
         "🇸🇰 斯洛伐克 (Slovakia) 04 - hotick",
         "🇸🇰 斯洛伐克 (Slovakia) 05 - hotick",
-        "🇸🇰 斯洛伐克 (Slovakia) 06 - hotick"
+        "🇸🇰 斯洛伐克 (Slovakia) 06 - hotick",
+        "🇸🇰 斯洛伐克 (Slovakia) 07 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

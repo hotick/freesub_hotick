@@ -23,10 +23,10 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇱🇺 卢森堡 (Luxembourg) 03 - hotick
-  server: 158.173.198.6
-  port: 11371
+  server: 158.173.198.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,17 +36,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 04 - hotick
-  server: 158.173.198.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 05 - hotick
   server: 158.173.198.16
   port: 52014
   udp: true
@@ -59,9 +48,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 - hotick
-  server: 158.173.198.8
-  port: 1270
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 - hotick
+  server: 158.173.198.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -70,7 +59,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 07 - hotick
+- name: 🇱🇺 卢森堡 (Luxembourg) 06 - hotick
   server: 158.173.198.17
   port: 1270
   udp: true
@@ -81,6 +70,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 07 - hotick
+  server: 172.67.159.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  tls: true
+  servername: abibas.nl.eu.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select

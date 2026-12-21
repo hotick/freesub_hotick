@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -35,21 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - hotick",
-      "server": "158.173.198.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 04 - hotick",
-      "server": "158.173.198.15",
-      "server_port": 11371,
+      "server": "158.173.198.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -60,7 +47,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - hotick",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 04 - hotick",
       "server": "158.173.198.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -81,9 +68,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - hotick",
-      "server": "158.173.198.8",
-      "server_port": 1270,
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - hotick",
+      "server": "158.173.198.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -94,7 +81,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - hotick",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - hotick",
       "server": "158.173.198.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -103,6 +90,29 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - hotick",
+      "server": "172.67.159.162",
+      "server_port": 443,
+      "uuid": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
+      "tls": {
+        "enabled": true,
+        "server_name": "abibas.nl.eu.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/l33tLhx0SFASG4l9FERJ1g",
+        "headers": {
+          "Host": "abibas.nl.eu.org"
+        }
       }
     },
     {

@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - hotick
-  server: 5641sdds.df6h451rh.xin
-  port: 443
+  server: f01.fzvip1.com
+  port: 27120
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
+  type: trojan
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  sni: f01.fzvip1.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hotick
   server: ibsdsf.df6h451rh.xin

@@ -14,14 +14,30 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 02 - hotick",
+      "server": "217.217.207.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 03 - hotick",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
       "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 04 - hotick",
+      "server": "217.217.207.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 03 - hotick",
+      "tag": "🇿🇦 南非 (South Africa) 05 - hotick",
       "server": "217.217.207.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -34,9 +50,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 04 - hotick",
-      "server": "217.217.207.6",
-      "server_port": 11371,
+      "tag": "🇿🇦 南非 (South Africa) 06 - hotick",
+      "server": "217.217.207.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -47,9 +63,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 05 - hotick",
-      "server": "217.217.207.17",
-      "server_port": 1270,
+      "tag": "🇿🇦 南非 (South Africa) 07 - hotick",
+      "server": "217.217.207.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -67,7 +83,9 @@
         "🇿🇦 南非 (South Africa) 02 - hotick",
         "🇿🇦 南非 (South Africa) 03 - hotick",
         "🇿🇦 南非 (South Africa) 04 - hotick",
-        "🇿🇦 南非 (South Africa) 05 - hotick"
+        "🇿🇦 南非 (South Africa) 05 - hotick",
+        "🇿🇦 南非 (South Africa) 06 - hotick",
+        "🇿🇦 南非 (South Africa) 07 - hotick"
       ]
     },
     {
@@ -78,7 +96,9 @@
         "🇿🇦 南非 (South Africa) 02 - hotick",
         "🇿🇦 南非 (South Africa) 03 - hotick",
         "🇿🇦 南非 (South Africa) 04 - hotick",
-        "🇿🇦 南非 (South Africa) 05 - hotick"
+        "🇿🇦 南非 (South Africa) 05 - hotick",
+        "🇿🇦 南非 (South Africa) 06 - hotick",
+        "🇿🇦 南非 (South Africa) 07 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
