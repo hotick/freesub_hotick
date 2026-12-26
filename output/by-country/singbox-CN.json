@@ -7,15 +7,7 @@
       "type": "vmess",
       "tag": "🇨🇳 CN 01 - hotick",
       "server": "dog-hk.kunlun01dns.com",
-      "server_port": 21022,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 02 - hotick",
-      "server": "dog-hk.kunlun01dns.com",
-      "server_port": 21018,
+      "server_port": 21019,
       "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
       "security": "auto"
     },
@@ -24,16 +16,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - hotick",
-        "🇨🇳 CN 02 - hotick"
+        "🇨🇳 CN 01 - hotick"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - hotick",
-        "🇨🇳 CN 02 - hotick"
+        "🇨🇳 CN 01 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

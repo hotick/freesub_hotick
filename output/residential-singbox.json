@@ -5,36 +5,39 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - hotick",
-      "server": "vi.amiranvip.sbs",
-      "server_port": 8880,
-      "uuid": "8110f4c1-9f71-464c-bb3e-8f573fdd82f0",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - hotick",
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "vi.amiranvip.sbs",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
-      },
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/app/v1/configuration",
-        "host": "vi.amiranvip.sbs"
       }
     },
     {
       "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21036,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - hotick",
+      "server": "126.25.69.241",
+      "server_port": 2082,
+      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -53,140 +56,28 @@
       "tls": {
         "enabled": true,
         "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick",
-      "server": "er8u54dh.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "px.ads.linkedin.com",
         "insecure": true
       }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - hotick",
-      "server": "a54ge.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - hotick",
-      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "px.ads.linkedin.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 09 (家宽) - hotick",
-      "server": "f01.fzvip1.com",
-      "server_port": 27120,
-      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
-      "tls": {
-        "enabled": true,
-        "server_name": "f01.fzvip1.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 10 (家宽) - hotick",
-      "server": "ibsdsf.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 11 (家宽) - hotick",
-      "server": "f01.fzvip1.com",
-      "server_port": 27190,
-      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
-      "tls": {
-        "enabled": true,
-        "server_name": "f01.fzvip1.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 12 (移动家宽) - hotick",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - hotick",
+        "🇯🇵 日本 (Japan) 02 (家宽) - hotick",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 09 (家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 10 (家宽) - hotick",
-        "🇰🇷 韩国 (South Korea) 11 (家宽) - hotick",
-        "🇹🇷 土耳其 (Turkey) 12 (移动家宽) - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick",
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - hotick",
+        "🇯🇵 日本 (Japan) 02 (家宽) - hotick",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 09 (家宽) - hotick",
-        "🇭🇰 中国香港 (Hong Kong) 10 (家宽) - hotick",
-        "🇰🇷 韩国 (South Korea) 11 (家宽) - hotick",
-        "🇹🇷 土耳其 (Turkey) 12 (移动家宽) - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
