@@ -6,39 +6,31 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - hotick",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
       "server": "136.176.124.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
-      "server": "136.176.124.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
+      "server": "136.176.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
     },
     {
       "type": "vless",
@@ -64,6 +56,41 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - hotick",
+      "server": "136.176.124.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - hotick",
+      "server": "194.26.229.207",
+      "server_port": 4100,
+      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "transport": {
+        "type": "ws",
+        "path": "/v1",
+        "headers": {
+          "Host": "live.ok.ru"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - hotick",
       "server": "194.26.229.207",
       "server_port": 2200,
       "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
@@ -77,7 +104,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - hotick",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -100,13 +127,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - hotick",
-      "server": "cdn.dobrotogether.fun",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - hotick",
+      "server": "95.129.236.176",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
+        "server_name": "cdn.playremote.stream",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -120,23 +147,23 @@
         "type": "ws",
         "path": "/session-ws",
         "headers": {
-          "Host": "cdn.dobrotogether.fun"
+          "Host": "cdn.playremote.stream"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - hotick",
-      "server": "81.163.22.114",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - hotick",
+      "server": "185.130.115.122",
       "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "uuid": "cacf23fd-33ba-47f7-ad31-15dfd6d64ae7",
       "tls": {
         "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
+        "server_name": "ru.reddotcorp.org",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -152,7 +179,9 @@
         "🇷🇺 俄罗斯 (Russia) 05 - hotick",
         "🇷🇺 俄罗斯 (Russia) 06 - hotick",
         "🇷🇺 俄罗斯 (Russia) 07 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 08 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 08 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 09 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 10 - hotick"
       ]
     },
     {
@@ -166,7 +195,9 @@
         "🇷🇺 俄罗斯 (Russia) 05 - hotick",
         "🇷🇺 俄罗斯 (Russia) 06 - hotick",
         "🇷🇺 俄罗斯 (Russia) 07 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 08 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 08 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 09 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 10 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,28 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇭 泰国 (Thailand) 02 - hotick
-  server: 82.110.49.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 03 - hotick
-  server: 82.110.49.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 04 - hotick
   server: 82.110.49.7
   port: 52014
   udp: true
@@ -46,18 +24,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇹🇭 泰国 (Thailand) 05 - hotick
-  server: 82.110.49.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 06 - hotick
+- name: 🇹🇭 泰国 (Thailand) 03 - hotick
   server: 82.110.49.16
   port: 52014
   udp: true
@@ -70,6 +37,39 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇹🇭 泰国 (Thailand) 04 - hotick
+  server: 82.110.49.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 05 - hotick
+  server: 82.110.49.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 06 - hotick
+  server: 82.110.49.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 07 - hotick
   server: 119.59.98.52
   port: 443
@@ -81,8 +81,19 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇹🇭 泰国 (Thailand) 08 - hotick
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
+- name: 🇹🇭 泰国 (Thailand) 09 - hotick
   server: 103.27.202.82
   port: 443
   udp: true
@@ -95,26 +106,7 @@ proxies:
     short-id: 4cb9141a44121f49
   servername: www.ubuntu.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 09 - hotick
-  server: 117.18.125.227
-  port: 33000
-  udp: true
-  type: hysteria2
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  sni: maps.google.com
-  skip-cert-verify: true
 - name: 🇹🇭 泰国 (Thailand) 10 - hotick
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 4dad12f6-2e17-4578-90d0-2111db0f9404
-  network: ws
-  ws-opts:
-    path: /pro
-    headers:
-      Host: d3m1rd0rqz4xie.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 11 - hotick
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -125,28 +117,17 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 12 - hotick
+- name: 🇹🇭 泰国 (Thailand) 11 - hotick
   server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: 4dad12f6-2e17-4578-90d0-2111db0f9404
   network: ws
   ws-opts:
-    path: /put
+    path: /pro
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 13 - hotick
-  server: 8.213.195.38
-  port: 31674
-  udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
+      Host: d3m1rd0rqz4xie.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -163,8 +144,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 09 - hotick
   - 🇹🇭 泰国 (Thailand) 10 - hotick
   - 🇹🇭 泰国 (Thailand) 11 - hotick
-  - 🇹🇭 泰国 (Thailand) 12 - hotick
-  - 🇹🇭 泰国 (Thailand) 13 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -181,7 +160,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 09 - hotick
   - 🇹🇭 泰国 (Thailand) 10 - hotick
   - 🇹🇭 泰国 (Thailand) 11 - hotick
-  - 🇹🇭 泰国 (Thailand) 12 - hotick
-  - 🇹🇭 泰国 (Thailand) 13 - hotick
 rules:
 - MATCH,PROXIES

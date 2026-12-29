@@ -45,28 +45,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - hotick
-  server: 151.245.149.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 06 - hotick
-  server: 151.245.149.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 07 - hotick
   server: 151.245.149.7
   port: 52014
   udp: true
@@ -78,9 +56,32 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇮🇪 爱尔兰 (Ireland) 06 - hotick
+  server: 151.245.149.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 07 - hotick
+  server: 63.33.112.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  tls: true
+  servername: aws95-03d6.ir-learn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
 - name: 🇮🇪 爱尔兰 (Ireland) 08 - hotick
-  server: 34.255.236.200
+  server: aws23-5f99.ir-learn.com
   port: 443
   udp: true
   type: vless
@@ -92,34 +93,17 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 爱尔兰 (Ireland) 09 - hotick
-  server: 63.33.112.153
-  port: 443
+  server: 151.245.149.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: aws95-03d6.ir-learn.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-- name: 🇮🇪 爱尔兰 (Ireland) 10 - hotick
-  server: 51.24.252.205
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  tls: true
-  servername: aws94-bffb.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
 proxy-groups:
 - name: PROXIES
   type: select
@@ -134,7 +118,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 07 - hotick
   - 🇮🇪 爱尔兰 (Ireland) 08 - hotick
   - 🇮🇪 爱尔兰 (Ireland) 09 - hotick
-  - 🇮🇪 爱尔兰 (Ireland) 10 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -149,6 +132,5 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 07 - hotick
   - 🇮🇪 爱尔兰 (Ireland) 08 - hotick
   - 🇮🇪 爱尔兰 (Ireland) 09 - hotick
-  - 🇮🇪 爱尔兰 (Ireland) 10 - hotick
 rules:
 - MATCH,PROXIES
