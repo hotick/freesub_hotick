@@ -14,31 +14,6 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
-      "server": "136.176.200.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
-      "server": "151.242.189.247",
-      "server_port": 2443,
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
-      "tls": {
-        "enabled": true,
-        "server_name": "tw2.freeguard.org",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
       "server": "136.176.200.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -51,7 +26,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - hotick",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
+      "server": "35.236.181.93",
+      "server_port": 443,
+      "uuid": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U",
+          "short_id": "af7c64"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
       "server": "156.245.236.104",
       "server_port": 59317,
       "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
@@ -68,8 +64,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 05 - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 04 - hotick"
       ]
     },
     {
@@ -79,8 +74,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 02 - hotick",
         "🇹🇼 中国台湾 (Taiwan) 03 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 04 - hotick",
-        "🇹🇼 中国台湾 (Taiwan) 05 - hotick"
+        "🇹🇼 中国台湾 (Taiwan) 04 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

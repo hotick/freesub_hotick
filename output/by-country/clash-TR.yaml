@@ -19,19 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇷 土耳其 (Turkey) 03 - hotick
-  server: 168.222.66.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 04 - hotick
   server: 168.222.66.17
   port: 1270
   udp: true
@@ -42,7 +29,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 05 - hotick
+- name: 🇹🇷 土耳其 (Turkey) 04 - hotick
   server: 168.222.66.15
   port: 11371
   udp: true
@@ -53,7 +40,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 06 - hotick
+- name: 🇹🇷 土耳其 (Turkey) 05 - hotick
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -66,30 +53,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 07 - hotick
-  server: trn14.mobileemdad.top
+- name: 🇹🇷 土耳其 (Turkey) 06 - hotick
+  server: trn27.mobileemdad.top
   port: 443
   udp: true
   type: vless
-  uuid: d8dae5bb-3e09-43d4-a04f-da224cb80486
+  uuid: a7eb93fe-4515-4e37-b30a-d78fa5265ecb
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    short-id: f88610dd
-  servername: delivery.mp.microsoft.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 08 - hotick
-  server: trn33.mobileemdad.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: d8dae5bb-3e09-43d4-a04f-da224cb80486
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    short-id: cbe2503ffd040d
+    short-id: 08
   servername: delivery.mp.microsoft.com
   client-fingerprint: chrome
 proxy-groups:
@@ -103,8 +77,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - hotick
   - 🇹🇷 土耳其 (Turkey) 05 - hotick
   - 🇹🇷 土耳其 (Turkey) 06 - hotick
-  - 🇹🇷 土耳其 (Turkey) 07 - hotick
-  - 🇹🇷 土耳其 (Turkey) 08 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -116,7 +88,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - hotick
   - 🇹🇷 土耳其 (Turkey) 05 - hotick
   - 🇹🇷 土耳其 (Turkey) 06 - hotick
-  - 🇹🇷 土耳其 (Turkey) 07 - hotick
-  - 🇹🇷 土耳其 (Turkey) 08 - hotick
 rules:
 - MATCH,PROXIES

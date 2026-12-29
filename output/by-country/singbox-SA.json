@@ -6,6 +6,50 @@
     {
       "type": "vless",
       "tag": "🇸🇦 沙特 (Saudi Arabia) 01 - hotick",
+      "server": "185.253.118.245",
+      "server_port": 443,
+      "uuid": "a08a6704-b6c0-4893-bdf2-da13f935e58f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw",
+          "short_id": "cd62f7ddf72a2dcc"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇦 沙特 (Saudi Arabia) 02 - hotick",
+      "server": "81.208.170.142",
+      "server_port": 1500,
+      "uuid": "e332f028-d343-5b44-8016-b3130f39e133",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ebay.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE",
+          "short_id": "775eb6408888248e"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇦 沙特 (Saudi Arabia) 03 - hotick",
       "server": "130.94.57.31",
       "server_port": 443,
       "uuid": "418e46e0-288d-46d2-9d81-fcc8474ab52c",
@@ -25,33 +69,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇦 沙特 (Saudi Arabia) 02 - hotick",
-      "server": "185.253.118.245",
-      "server_port": 443,
-      "uuid": "a08a6704-b6c0-4893-bdf2-da13f935e58f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw",
-          "short_id": "cd62f7ddf72a2dcc"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇦 沙特 (Saudi Arabia) 01 - hotick",
-        "🇸🇦 沙特 (Saudi Arabia) 02 - hotick"
+        "🇸🇦 沙特 (Saudi Arabia) 02 - hotick",
+        "🇸🇦 沙特 (Saudi Arabia) 03 - hotick"
       ]
     },
     {
@@ -59,7 +83,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇦 沙特 (Saudi Arabia) 01 - hotick",
-        "🇸🇦 沙特 (Saudi Arabia) 02 - hotick"
+        "🇸🇦 沙特 (Saudi Arabia) 02 - hotick",
+        "🇸🇦 沙特 (Saudi Arabia) 03 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
