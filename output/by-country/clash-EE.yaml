@@ -32,8 +32,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 04 - hotick
-  server: 158.173.197.6
-  port: 11371
+  server: 158.173.197.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -56,7 +56,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 06 - hotick
-  server: 158.173.197.15
+  server: 158.173.197.6
   port: 11371
   udp: true
   type: vmess
@@ -67,28 +67,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 07 - hotick
-  server: 158.173.197.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 08 - hotick
-  server: 158.173.197.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 09 - hotick
   server: 2.27.243.120
   port: 443
   udp: true
@@ -97,12 +75,23 @@ proxies:
   tls: true
   servername: germanyhetz.onlineblog.ir
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
-      Host: germanyhetz.onlineblog.ir
+      Host: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 08 - hotick
+  server: 158.173.197.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -116,7 +105,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 07 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - hotick
-  - 🇪🇪 爱沙尼亚 (Estonia) 09 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -130,6 +118,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 07 - hotick
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - hotick
-  - 🇪🇪 爱沙尼亚 (Estonia) 09 - hotick
 rules:
 - MATCH,PROXIES
