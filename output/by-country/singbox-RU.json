@@ -12,8 +12,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - hotick",
+      "server": "136.176.124.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
@@ -21,7 +42,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - hotick",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -31,7 +52,7 @@
         "server_name": "bcd707t.es21.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -42,18 +63,34 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - hotick",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - hotick",
+      "server": "russia-tcp.h1.vpnprime.ru",
+      "server_port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "tls": {
+        "enabled": true,
+        "server_name": "90ac46t.msk1.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - hotick",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
         "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -65,13 +102,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - hotick",
-      "server": "95.129.236.176",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - hotick",
+      "server": "91.215.42.128",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.playremote.stream",
+        "server_name": "cdn.dobrotogether.fun",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -85,7 +122,23 @@
         "type": "ws",
         "path": "/session-ws",
         "headers": {
-          "Host": "cdn.playremote.stream"
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - hotick",
+      "server": "81.163.22.114",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -98,7 +151,10 @@
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
         "🇷🇺 俄罗斯 (Russia) 03 - hotick",
         "🇷🇺 俄罗斯 (Russia) 04 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 05 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 05 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 06 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 07 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 08 - hotick"
       ]
     },
     {
@@ -109,7 +165,10 @@
         "🇷🇺 俄罗斯 (Russia) 02 - hotick",
         "🇷🇺 俄罗斯 (Russia) 03 - hotick",
         "🇷🇺 俄罗斯 (Russia) 04 - hotick",
-        "🇷🇺 俄罗斯 (Russia) 05 - hotick"
+        "🇷🇺 俄罗斯 (Russia) 05 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 06 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 07 - hotick",
+        "🇷🇺 俄罗斯 (Russia) 08 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
