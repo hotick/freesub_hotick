@@ -5,19 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - hotick
-  server: 31.58.191.140
-  port: 8443
-  udp: true
-  type: vless
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  tls: true
-  reality-opts:
-    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
-    short-id: 75add29ad308a69f
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 02 - hotick
-  server: 84.235.244.108
+  server: uae.unixzone.us
   port: 22573
   udp: true
   type: vless
@@ -27,7 +15,7 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 03 - hotick
+- name: 🇦🇪 阿联酋 (UAE) 02 - hotick
   server: 95.174.68.18
   port: 443
   udp: true
@@ -40,6 +28,18 @@ proxies:
     short-id: c074ddac9d44e25d
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 03 - hotick
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  tls: true
+  reality-opts:
+    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+    short-id: 75add29ad308a69f
+  servername: aws.amazon.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
