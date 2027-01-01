@@ -33,8 +33,34 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 03 - hotick",
+      "server": "87.229.48.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇩 印尼 (Indonesia) 04 - hotick",
+      "server": "87.229.48.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 05 - hotick",
       "server": "87.229.48.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -44,7 +70,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -55,7 +81,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 04 - hotick",
+      "tag": "🇮🇩 印尼 (Indonesia) 06 - hotick",
       "server": "87.229.48.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -68,34 +94,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 05 - hotick",
-      "server": "87.229.48.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 06 - hotick",
-      "server": "87.229.48.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 07 - hotick",
-      "server": "87.229.48.15",
+      "server": "87.229.48.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -118,27 +118,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 09 - hotick",
-      "server": "3.168.50.167",
-      "server_port": 443,
-      "uuid": "41a279e7-7547-452e-9d45-fc9ab2756a12",
-      "tls": {
-        "enabled": true,
-        "server_name": "d1jcauqygny66c.cloudfront.net",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/upvless",
-        "host": "d1jcauqygny66c.cloudfront.net"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -150,8 +129,7 @@
         "🇮🇩 印尼 (Indonesia) 05 - hotick",
         "🇮🇩 印尼 (Indonesia) 06 - hotick",
         "🇮🇩 印尼 (Indonesia) 07 - hotick",
-        "🇮🇩 印尼 (Indonesia) 08 - hotick",
-        "🇮🇩 印尼 (Indonesia) 09 - hotick"
+        "🇮🇩 印尼 (Indonesia) 08 - hotick"
       ]
     },
     {
@@ -165,8 +143,7 @@
         "🇮🇩 印尼 (Indonesia) 05 - hotick",
         "🇮🇩 印尼 (Indonesia) 06 - hotick",
         "🇮🇩 印尼 (Indonesia) 07 - hotick",
-        "🇮🇩 印尼 (Indonesia) 08 - hotick",
-        "🇮🇩 印尼 (Indonesia) 09 - hotick"
+        "🇮🇩 印尼 (Indonesia) 08 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

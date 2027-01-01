@@ -25,6 +25,28 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇮🇩 印尼 (Indonesia) 03 - hotick
+  server: 87.229.48.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 04 - hotick
+  server: 87.229.48.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 05 - hotick
   server: 87.229.48.16
   port: 52014
   udp: true
@@ -36,8 +58,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇩 印尼 (Indonesia) 04 - hotick
+  client-fingerprint: firefox
+- name: 🇮🇩 印尼 (Indonesia) 06 - hotick
   server: 87.229.48.17
   port: 1270
   udp: true
@@ -48,30 +70,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 05 - hotick
-  server: 87.229.48.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 06 - hotick
-  server: 87.229.48.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 07 - hotick
-  server: 87.229.48.15
+  server: 87.229.48.6
   port: 11371
   udp: true
   type: vmess
@@ -89,21 +89,6 @@ proxies:
   password: b652305a-0c63-4527-8cb3-0ea582076124
   sni: ja.freeguard.org
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 09 - hotick
-  server: 3.168.50.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 41a279e7-7547-452e-9d45-fc9ab2756a12
-  tls: true
-  servername: d1jcauqygny66c.cloudfront.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /upvless
-    headers:
-      Host: d1jcauqygny66c.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,7 +102,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 06 - hotick
   - 🇮🇩 印尼 (Indonesia) 07 - hotick
   - 🇮🇩 印尼 (Indonesia) 08 - hotick
-  - 🇮🇩 印尼 (Indonesia) 09 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -131,6 +115,5 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 06 - hotick
   - 🇮🇩 印尼 (Indonesia) 07 - hotick
   - 🇮🇩 印尼 (Indonesia) 08 - hotick
-  - 🇮🇩 印尼 (Indonesia) 09 - hotick
 rules:
 - MATCH,PROXIES

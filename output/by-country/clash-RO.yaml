@@ -5,20 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - hotick
-  server: 149.102.239.195
+  server: 172.111.130.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇴 罗马尼亚 (Romania) 02 - hotick
-  server: 185.126.237.96
-  port: 49684
+  server: 149.102.239.195
+  port: 19999
   udp: true
   type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: p1/Moumr8GkoFTPK3U83iq/RnwV5dWAwSuOTQODP+Oo=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇴 罗马尼亚 (Romania) 03 - hotick
+  server: 172.111.130.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇴 罗马尼亚 (Romania) 04 - hotick
   server: 172.111.130.7
   port: 52014
   udp: true
@@ -31,71 +38,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇷🇴 罗马尼亚 (Romania) 04 - hotick
-  server: 172.111.130.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇴 罗马尼亚 (Romania) 05 - hotick
-  server: 85.90.196.146
-  port: 443
-  udp: true
-  type: vless
-  uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
-    short-id: 01312a10bde874ca
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇷🇴 罗马尼亚 (Romania) 06 - hotick
-  server: 172.111.130.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 07 - hotick
-  server: 172.111.130.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇷🇴 罗马尼亚 (Romania) 08 - hotick
-  server: 82.41.119.244
-  port: 8443
-  udp: true
-  type: vless
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  tls: true
-  servername: cdn-static.aleque-cdn.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /entry/aleque/xzone
-    headers:
-      Host: cdn-static.aleque-cdn.net
-- name: 🇷🇴 罗马尼亚 (Romania) 09 - hotick
-  server: 172.111.130.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 10 - hotick
   server: 172.111.130.16
   port: 52014
   udp: true
@@ -108,7 +51,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇷🇴 罗马尼亚 (Romania) 11 - hotick
+- name: 🇷🇴 罗马尼亚 (Romania) 06 - hotick
   server: 172.111.130.8
   port: 1270
   udp: true
@@ -119,37 +62,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 12 - hotick
-  server: 82.41.119.42
-  port: 8443
-  udp: true
-  type: vless
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  tls: true
-  servername: cdn-static.aleque-cdn.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /entry/aleque/xzone
-    headers:
-      Host: cdn-static.aleque-cdn.net
-- name: 🇷🇴 罗马尼亚 (Romania) 13 - hotick
-  server: 82.148.239.211
-  port: 443
-  udp: true
-  type: vless
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  tls: true
-  servername: de10-ru.node.aleque-cdn.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /entry/aleque/de10
-    headers:
-      Host: de10-ru.node.aleque-cdn.net
-- name: 🇷🇴 罗马尼亚 (Romania) 14 - hotick
+- name: 🇷🇴 罗马尼亚 (Romania) 07 - hotick
   server: 46.28.67.55
   port: 443
   udp: true
@@ -161,7 +74,57 @@ proxies:
     public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
-  client-fingerprint: safari
+  client-fingerprint: ''
+- name: 🇷🇴 罗马尼亚 (Romania) 08 - hotick
+  server: 172.111.130.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 09 - hotick
+  server: 172.111.130.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 10 - hotick
+  server: 178.236.254.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  tls: true
+  servername: nl4-ru.node.aleque-cdn.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /entry/aleque/nl4
+    headers:
+      Host: nl4-ru.node.aleque-cdn.net
+- name: 🇷🇴 罗马尼亚 (Romania) 11 - hotick
+  server: 85.90.196.146
+  port: 443
+  udp: true
+  type: vless
+  uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
+    short-id: 01312a10bde874ca
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -178,9 +141,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 09 - hotick
   - 🇷🇴 罗马尼亚 (Romania) 10 - hotick
   - 🇷🇴 罗马尼亚 (Romania) 11 - hotick
-  - 🇷🇴 罗马尼亚 (Romania) 12 - hotick
-  - 🇷🇴 罗马尼亚 (Romania) 13 - hotick
-  - 🇷🇴 罗马尼亚 (Romania) 14 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -197,8 +157,5 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 09 - hotick
   - 🇷🇴 罗马尼亚 (Romania) 10 - hotick
   - 🇷🇴 罗马尼亚 (Romania) 11 - hotick
-  - 🇷🇴 罗马尼亚 (Romania) 12 - hotick
-  - 🇷🇴 罗马尼亚 (Romania) 13 - hotick
-  - 🇷🇴 罗马尼亚 (Romania) 14 - hotick
 rules:
 - MATCH,PROXIES
