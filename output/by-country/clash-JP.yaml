@@ -5,84 +5,261 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - hotick
-  server: 8.216.15.46
-  port: 5555
+  server: 199.237.101.119
+  port: 10038
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: bc427bea-8cf1-4831-9879-79055c9cd743
+  tls: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
 - name: 🇯🇵 日本 (Japan) 02 - hotick
-  server: 8.216.4.158
-  port: 5555
+  server: 129.153.71.28
+  port: 28863
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: b3a15df4-c8ad-4e98-b427-7a679aee2b18
+  tls: true
+  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristifp=chrome
+    headers:
+      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
 - name: 🇯🇵 日本 (Japan) 03 - hotick
-  server: 8.216.9.15
-  port: 5555
+  server: 129.153.71.28
+  port: 28863
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 3e956106-7f92-4cbf-bf77-715d3890fa84
+  tls: true
+  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
 - name: 🇯🇵 日本 (Japan) 04 - hotick
-  server: 47.91.16.50
+  server: 149.88.103.207
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 05 - hotick
+  server: 8.216.15.55
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 (Japan) 05 - hotick
-  server: 64.176.58.253
-  port: 8444
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: VIJ+wuvgdM65pBsmgo4DzA==
 - name: 🇯🇵 日本 (Japan) 06 - hotick
-  server: 8.216.18.139
+  server: 8.209.249.205
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 07 - hotick
-  server: 163.8.44.18
+  server: 82.47.148.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇯🇵 日本 (Japan) 08 - hotick
+  server: 129.153.71.28
+  port: 28863
+  udp: true
+  type: vless
+  uuid: 0e296d67-6b7b-4f0e-9f84-fd5a42ecc99e
+  tls: true
+  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+- name: 🇯🇵 日本 (Japan) 09 - hotick
+  server: 8.209.236.2
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 10 - hotick
+  server: 8.216.8.185
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 11 - hotick
+  server: 64.176.58.253
+  port: 8444
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: VIJ+wuvgdM65pBsmgo4DzA==
+- name: 🇯🇵 日本 (Japan) 12 - hotick
+  server: 82.47.148.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 13 - hotick
   server: 163.8.44.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 09 - hotick
-  server: 140.245.91.236
-  port: 52923
+- name: 🇯🇵 日本 (Japan) 14 - hotick
+  server: 163.8.44.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 15 - hotick
+  server: 8.211.174.191
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 16 - hotick
+  server: 185.125.103.62
+  port: 8082
   udp: true
   type: vless
-  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  uuid: fa61fd81-dd3d-466d-ad4a-0d316c3e4003
+  tls: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 17 - hotick
+  server: 79.137.199.52
+  port: 21
+  udp: true
+  type: vless
+  uuid: e7b1256f-aba7-460e-8246-8d6a5156972a
+  tls: true
+  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+- name: 🇯🇵 日本 (Japan) 18 - hotick
+  server: 82.47.148.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 19 - hotick
+  server: 116.206.92.180
+  port: 443
+  udp: true
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  alterId: 0
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 20 - hotick
+  server: 37.120.222.70
+  port: 8082
+  udp: true
+  type: vless
+  uuid: 59c3c1c7-62d0-4707-9d67-5ff9c008591c
+  tls: true
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+- name: 🇯🇵 日本 (Japan) 21 - hotick
+  server: 5.9.117.252
+  port: 4433
+  udp: true
+  type: vless
+  uuid: ef286b0e-21ed-4e2b-9110-e2ddc7627892
+  tls: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 22 - hotick
+  server: 80.240.18.227
+  port: 10051
+  udp: true
+  type: vless
+  uuid: d161dcf1-fde2-44cc-b08d-d8944895e842
+  tls: true
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+- name: 🇯🇵 日本 (Japan) 23 - hotick
+  server: 8.216.10.204
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 24 - hotick
+  server: 132.145.119.56
+  port: 21467
+  udp: true
+  type: vless
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
   network: ws
   ws-opts:
     path: /
-- name: 🇯🇵 日本 (Japan) 10 - hotick
-  server: 38.207.136.179
-  port: 443
+- name: 🇯🇵 日本 (Japan) 25 - hotick
+  server: 177.3.88.104
+  port: 46977
   udp: true
   type: vless
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  servername: www.apple.com
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+  servername: www.amazon.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 11 - hotick
+- name: 🇯🇵 日本 (Japan) 26 - hotick
   server: 116.206.93.33
   port: 443
   udp: true
@@ -94,34 +271,102 @@ proxies:
     public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
     short-id: 9b395e284c122848
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 12 - hotick
-  server: 31.76.91.98
-  port: 443
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 27 - hotick
+  server: 79.137.199.52
+  port: 21
   udp: true
   type: vless
-  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  uuid: f346f223-ebf6-4da3-955e-425de7e9c372
+  tls: true
+  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+- name: 🇯🇵 日本 (Japan) 28 - hotick
+  server: 31.57.172.21
+  port: 11518
+  udp: true
+  type: vless
+  uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-    short-id: bd6f67b6b2152b45
-  servername: fuji.etherhub.cc
+    public-key: Lsls8fGM5mZOXmVha-0AlSZWacHoHf63vSIeWPzzxls
+    short-id: 6ba85179e30d4fc2
+  servername: download-installer.cdn.mozilla.net
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 29 - hotick
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: zfIzZ8ra2qDXGu9LthR1uA
+- name: 🇯🇵 日本 (Japan) 30 - hotick
+  server: 82.41.50.104
+  port: 20057
+  udp: true
+  type: vless
+  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  tls: true
+  reality-opts:
+    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
+    short-id: 46e3b75cd192562a
+  servername: aws.amazon.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 13 - hotick
-  server: 158.101.151.157
+- name: 🇯🇵 日本 (Japan) 31 - hotick
+  server: 140.245.91.236
+  port: 52923
+  udp: true
+  type: vless
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇯🇵 日本 (Japan) 32 - hotick
+  server: 8.211.163.140
+  port: 80
+  udp: true
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- name: 🇯🇵 日本 (Japan) 33 - hotick
+  server: 45.192.207.238
   port: 443
   udp: true
   type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  uuid: c959f936-9291-408d-b3ae-7760044ab902
+  tls: true
+  reality-opts:
+    public-key: 5HxrodlLRYamo1kScufXj30uXe-MH_mxRYblWxxp2AA
+    short-id: dbd6ddd1a25499d4
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 34 - hotick
+  server: 82.47.148.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 14 - hotick
+- name: 🇯🇵 日本 (Japan) 35 - hotick
   server: 103.137.215.121
   port: 443
   udp: true
@@ -134,28 +379,52 @@ proxies:
     short-id: 9de0781494911ff3
   servername: www.apple.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 15 - hotick
-  server: 178.157.60.192
-  port: 8446
-  udp: true
-  type: trojan
-  password: XRFfRVHwDS9knO5G
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 16 - hotick
-  server: 129.225.216.246
-  port: 2053
+- name: 🇯🇵 日本 (Japan) 36 - hotick
+  server: 38.207.136.179
+  port: 443
   udp: true
   type: vless
-  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
-    short-id: 4cec9735d61bb53e
-  servername: www.cloudflare.com
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 37 - hotick
+  server: 31.76.91.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short-id: bd6f67b6b2152b45
+  servername: fuji.etherhub.cc
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 17 - hotick
+- name: 🇯🇵 日本 (Japan) 38 - hotick
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: bing.com%2cjp
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 39 - hotick
+  server: 82.47.148.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 40 - hotick
   server: 96.62.214.20
   port: 443
   udp: true
@@ -168,8 +437,36 @@ proxies:
     short-id: 4c9c63a5f4c30175
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 18 - hotick
-  server: 163.8.44.17
+- name: 🇯🇵 日本 (Japan) 41 - hotick
+  server: 80.240.18.227
+  port: 10051
+  udp: true
+  type: vless
+  uuid: f4d859eb-abc6-4c57-9eee-8fe9e2ef0f94
+  tls: true
+  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+- name: 🇯🇵 日本 (Japan) 42 - hotick
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 43 - hotick
+  server: 82.47.148.17
   port: 1270
   udp: true
   type: vmess
@@ -179,7 +476,174 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 19 - hotick
+- name: 🇯🇵 日本 (Japan) 44 - hotick
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 45 - hotick
+  server: 82.47.148.34
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 46 - hotick
+  server: 8.209.253.145
+  port: 16888
+  udp: true
+  type: hysteria2
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  sni: 8.209.253.145
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 47 - hotick
+  server: 82.47.148.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 48 - hotick
+  server: 185.125.103.62
+  port: 8082
+  udp: true
+  type: vless
+  uuid: 72af1965-ec91-4376-82b1-75be51885506
+  tls: true
+  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+- name: 🇯🇵 日本 (Japan) 49 - hotick
+  server: 82.47.148.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 50 - hotick
+  server: 82.47.148.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 51 - hotick
+  server: 45.32.12.134
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 4f2070b7-2914-49ac-8ec4-eb423e1a008f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: node.yuguai102938.top
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 52 - hotick
+  server: 193.123.160.109
+  port: 8443
+  udp: true
+  type: trojan
+  password: F3NzMNuYnG7akU2mSlBY
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 53 - hotick
+  server: 193.123.160.109
+  port: 8443
+  udp: true
+  type: trojan
+  password: F3NzMNuYnG7akU2mSlBY
+  sni: 193.123.160.109
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 54 - hotick
+  server: 82.47.148.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 55 - hotick
+  server: 45.143.234.187
+  port: 443
+  udp: true
+  type: vless
+  uuid: 17d0cecd-f88b-442f-a569-2be8ae2a3f0b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6zbyAGTOEGPs8sbqJHrLXUuMzJDMfS6vtmyPbgBgITg
+    short-id: 6fe1843d7ae4a7ee
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 56 - hotick
+  server: 82.47.148.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 57 - hotick
+  server: 82.47.148.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 58 - hotick
+  server: 129.225.181.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: 129.225.181.46%252cjp%252cjp
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 59 - hotick
   server: 163.8.44.8
   port: 1270
   udp: true
@@ -190,44 +654,208 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 20 - hotick
-  server: 8.216.16.98
-  port: 5555
+- name: 🇯🇵 日本 (Japan) 60 - hotick
+  server: 82.47.148.33
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 21 - hotick
-  server: 177.3.88.104
-  port: 46977
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 61 - hotick
+  server: 188.34.142.174
+  port: 444
   udp: true
   type: vless
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
-  flow: xtls-rprx-vision
+  uuid: da46ec1f-84ad-4470-866f-010b58357b19
   tls: true
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  servername: www.amazon.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 22 - hotick
-  server: 8.209.245.25
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 23 - hotick
-  server: 8.211.150.75
-  port: 56697
-  udp: true
-  type: vless
-  uuid: 1c6a4944-f1a2-4a16-93c8-1a92f9d18d44
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8
-  servername: aws.amazon.com
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 62 - hotick
+  server: 89.22.224.146
+  port: 43788
+  udp: true
+  type: vless
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  tls: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇯🇵 日本 (Japan) 63 - hotick
+  server: 82.47.148.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 64 - hotick
+  server: 89.22.224.146
+  port: 43788
+  udp: true
+  type: vless
+  uuid: 49a6eeaf-7dbf-4aa5-ba21-b36cd47e724e
+  tls: true
+  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+- name: 🇯🇵 日本 (Japan) 65 - hotick
+  server: 203.137.165.164
+  port: 57554
+  udp: true
+  type: vless
+  uuid: 7fdb95f9-c758-486c-865a-7c1219823670
+  tls: true
+  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+- name: 🇯🇵 日本 (Japan) 66 - hotick
+  server: 80.240.18.227
+  port: 10051
+  udp: true
+  type: vless
+  uuid: 73996ef7-544c-45e7-abc0-973218c727e2
+  tls: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇯🇵 日本 (Japan) 67 - hotick
+  server: 31.57.172.21
+  port: 39919
+  udp: true
+  type: vless
+  uuid: 7c0d912b-586e-44c9-8f94-f717ce61baf3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: jp.ajmyxx.cn
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 68 - hotick
+  server: 139.162.91.182
+  port: 443
+  udp: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 69 - hotick
+  server: 203.137.165.164
+  port: 57554
+  udp: true
+  type: vless
+  uuid: 9c7501fb-4e23-44d8-9a9e-973807ae4f35
+  tls: true
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+- name: 🇯🇵 日本 (Japan) 70 - hotick
+  server: node2.565651.xyz
+  port: 22
+  udp: true
+  type: vless
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 814461672b42cf54
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 71 - hotick
+  server: 45.77.241.190
+  port: 8441
+  udp: true
+  type: vless
+  uuid: 3011e40c-228f-4f2e-9dbf-5b256887e071
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇯🇵 日本 (Japan) 72 - hotick
+  server: 188.114.97.3
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 73 - hotick
+  server: node2.565651.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: e295fe30ac8e9c41
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 74 - hotick
+  server: 8.216.9.151
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 proxy-groups:
 - name: PROXIES
   type: select
@@ -256,6 +884,57 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 21 - hotick
   - 🇯🇵 日本 (Japan) 22 - hotick
   - 🇯🇵 日本 (Japan) 23 - hotick
+  - 🇯🇵 日本 (Japan) 24 - hotick
+  - 🇯🇵 日本 (Japan) 25 - hotick
+  - 🇯🇵 日本 (Japan) 26 - hotick
+  - 🇯🇵 日本 (Japan) 27 - hotick
+  - 🇯🇵 日本 (Japan) 28 - hotick
+  - 🇯🇵 日本 (Japan) 29 - hotick
+  - 🇯🇵 日本 (Japan) 30 - hotick
+  - 🇯🇵 日本 (Japan) 31 - hotick
+  - 🇯🇵 日本 (Japan) 32 - hotick
+  - 🇯🇵 日本 (Japan) 33 - hotick
+  - 🇯🇵 日本 (Japan) 34 - hotick
+  - 🇯🇵 日本 (Japan) 35 - hotick
+  - 🇯🇵 日本 (Japan) 36 - hotick
+  - 🇯🇵 日本 (Japan) 37 - hotick
+  - 🇯🇵 日本 (Japan) 38 - hotick
+  - 🇯🇵 日本 (Japan) 39 - hotick
+  - 🇯🇵 日本 (Japan) 40 - hotick
+  - 🇯🇵 日本 (Japan) 41 - hotick
+  - 🇯🇵 日本 (Japan) 42 - hotick
+  - 🇯🇵 日本 (Japan) 43 - hotick
+  - 🇯🇵 日本 (Japan) 44 - hotick
+  - 🇯🇵 日本 (Japan) 45 - hotick
+  - 🇯🇵 日本 (Japan) 46 - hotick
+  - 🇯🇵 日本 (Japan) 47 - hotick
+  - 🇯🇵 日本 (Japan) 48 - hotick
+  - 🇯🇵 日本 (Japan) 49 - hotick
+  - 🇯🇵 日本 (Japan) 50 - hotick
+  - 🇯🇵 日本 (Japan) 51 - hotick
+  - 🇯🇵 日本 (Japan) 52 - hotick
+  - 🇯🇵 日本 (Japan) 53 - hotick
+  - 🇯🇵 日本 (Japan) 54 - hotick
+  - 🇯🇵 日本 (Japan) 55 - hotick
+  - 🇯🇵 日本 (Japan) 56 - hotick
+  - 🇯🇵 日本 (Japan) 57 - hotick
+  - 🇯🇵 日本 (Japan) 58 - hotick
+  - 🇯🇵 日本 (Japan) 59 - hotick
+  - 🇯🇵 日本 (Japan) 60 - hotick
+  - 🇯🇵 日本 (Japan) 61 - hotick
+  - 🇯🇵 日本 (Japan) 62 - hotick
+  - 🇯🇵 日本 (Japan) 63 - hotick
+  - 🇯🇵 日本 (Japan) 64 - hotick
+  - 🇯🇵 日本 (Japan) 65 - hotick
+  - 🇯🇵 日本 (Japan) 66 - hotick
+  - 🇯🇵 日本 (Japan) 67 - hotick
+  - 🇯🇵 日本 (Japan) 68 - hotick
+  - 🇯🇵 日本 (Japan) 69 - hotick
+  - 🇯🇵 日本 (Japan) 70 - hotick
+  - 🇯🇵 日本 (Japan) 71 - hotick
+  - 🇯🇵 日本 (Japan) 72 - hotick
+  - 🇯🇵 日本 (Japan) 73 - hotick
+  - 🇯🇵 日本 (Japan) 74 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -284,5 +963,56 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 21 - hotick
   - 🇯🇵 日本 (Japan) 22 - hotick
   - 🇯🇵 日本 (Japan) 23 - hotick
+  - 🇯🇵 日本 (Japan) 24 - hotick
+  - 🇯🇵 日本 (Japan) 25 - hotick
+  - 🇯🇵 日本 (Japan) 26 - hotick
+  - 🇯🇵 日本 (Japan) 27 - hotick
+  - 🇯🇵 日本 (Japan) 28 - hotick
+  - 🇯🇵 日本 (Japan) 29 - hotick
+  - 🇯🇵 日本 (Japan) 30 - hotick
+  - 🇯🇵 日本 (Japan) 31 - hotick
+  - 🇯🇵 日本 (Japan) 32 - hotick
+  - 🇯🇵 日本 (Japan) 33 - hotick
+  - 🇯🇵 日本 (Japan) 34 - hotick
+  - 🇯🇵 日本 (Japan) 35 - hotick
+  - 🇯🇵 日本 (Japan) 36 - hotick
+  - 🇯🇵 日本 (Japan) 37 - hotick
+  - 🇯🇵 日本 (Japan) 38 - hotick
+  - 🇯🇵 日本 (Japan) 39 - hotick
+  - 🇯🇵 日本 (Japan) 40 - hotick
+  - 🇯🇵 日本 (Japan) 41 - hotick
+  - 🇯🇵 日本 (Japan) 42 - hotick
+  - 🇯🇵 日本 (Japan) 43 - hotick
+  - 🇯🇵 日本 (Japan) 44 - hotick
+  - 🇯🇵 日本 (Japan) 45 - hotick
+  - 🇯🇵 日本 (Japan) 46 - hotick
+  - 🇯🇵 日本 (Japan) 47 - hotick
+  - 🇯🇵 日本 (Japan) 48 - hotick
+  - 🇯🇵 日本 (Japan) 49 - hotick
+  - 🇯🇵 日本 (Japan) 50 - hotick
+  - 🇯🇵 日本 (Japan) 51 - hotick
+  - 🇯🇵 日本 (Japan) 52 - hotick
+  - 🇯🇵 日本 (Japan) 53 - hotick
+  - 🇯🇵 日本 (Japan) 54 - hotick
+  - 🇯🇵 日本 (Japan) 55 - hotick
+  - 🇯🇵 日本 (Japan) 56 - hotick
+  - 🇯🇵 日本 (Japan) 57 - hotick
+  - 🇯🇵 日本 (Japan) 58 - hotick
+  - 🇯🇵 日本 (Japan) 59 - hotick
+  - 🇯🇵 日本 (Japan) 60 - hotick
+  - 🇯🇵 日本 (Japan) 61 - hotick
+  - 🇯🇵 日本 (Japan) 62 - hotick
+  - 🇯🇵 日本 (Japan) 63 - hotick
+  - 🇯🇵 日本 (Japan) 64 - hotick
+  - 🇯🇵 日本 (Japan) 65 - hotick
+  - 🇯🇵 日本 (Japan) 66 - hotick
+  - 🇯🇵 日本 (Japan) 67 - hotick
+  - 🇯🇵 日本 (Japan) 68 - hotick
+  - 🇯🇵 日本 (Japan) 69 - hotick
+  - 🇯🇵 日本 (Japan) 70 - hotick
+  - 🇯🇵 日本 (Japan) 71 - hotick
+  - 🇯🇵 日本 (Japan) 72 - hotick
+  - 🇯🇵 日本 (Japan) 73 - hotick
+  - 🇯🇵 日本 (Japan) 74 - hotick
 rules:
 - MATCH,PROXIES
