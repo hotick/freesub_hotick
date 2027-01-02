@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇯 TJ 01 - hotick",
-      "server": "186.241.190.18",
+      "server": "186.241.190.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇯 TJ 02 - hotick",
-      "server": "186.241.190.9",
+      "server": "186.241.190.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -101,6 +101,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇯 TJ 08 - hotick",
+      "server": "186.241.190.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -111,7 +124,8 @@
         "🇹🇯 TJ 04 - hotick",
         "🇹🇯 TJ 05 - hotick",
         "🇹🇯 TJ 06 - hotick",
-        "🇹🇯 TJ 07 - hotick"
+        "🇹🇯 TJ 07 - hotick",
+        "🇹🇯 TJ 08 - hotick"
       ]
     },
     {
@@ -124,7 +138,8 @@
         "🇹🇯 TJ 04 - hotick",
         "🇹🇯 TJ 05 - hotick",
         "🇹🇯 TJ 06 - hotick",
-        "🇹🇯 TJ 07 - hotick"
+        "🇹🇯 TJ 07 - hotick",
+        "🇹🇯 TJ 08 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

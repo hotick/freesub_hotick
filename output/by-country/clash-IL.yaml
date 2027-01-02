@@ -16,7 +16,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇮🇱 以色列 (Israel) 02 - hotick
   server: 79.176.255.9
   port: 19999
@@ -25,33 +25,20 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇱 以色列 (Israel) 03 - hotick
-  server: 79.176.255.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇱 以色列 (Israel) 04 - hotick
   server: 169.150.248.97
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇱 以色列 (Israel) 05 - hotick
-  server: 79.176.255.16
-  port: 52014
+- name: 🇮🇱 以色列 (Israel) 04 - hotick
+  server: 79.176.255.18
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇱 以色列 (Israel) 06 - hotick
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇱 以色列 (Israel) 05 - hotick
   server: 79.176.255.7
   port: 52014
   udp: true
@@ -64,8 +51,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇮🇱 以色列 (Israel) 07 - hotick
-  server: 79.176.255.15
+- name: 🇮🇱 以色列 (Israel) 06 - hotick
+  server: 79.176.255.6
   port: 11371
   udp: true
   type: vmess
@@ -75,6 +62,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇱 以色列 (Israel) 07 - hotick
+  server: 79.176.255.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇮🇱 以色列 (Israel) 08 - hotick
   server: 64.176.171.17
   port: 443
@@ -89,7 +89,7 @@ proxies:
   servername: www.tau.ac.il
   client-fingerprint: chrome
 - name: 🇮🇱 以色列 (Israel) 09 - hotick
-  server: 79.176.255.6
+  server: 79.176.255.15
   port: 11371
   udp: true
   type: vmess
@@ -110,17 +110,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇱 以色列 (Israel) 11 - hotick
-  server: platform109.golnamakcert.top
-  port: 80
-  udp: true
-  type: vless
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: platform109.halalkhor.info
 proxy-groups:
 - name: PROXIES
   type: select
@@ -136,7 +125,6 @@ proxy-groups:
   - 🇮🇱 以色列 (Israel) 08 - hotick
   - 🇮🇱 以色列 (Israel) 09 - hotick
   - 🇮🇱 以色列 (Israel) 10 - hotick
-  - 🇮🇱 以色列 (Israel) 11 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -152,6 +140,5 @@ proxy-groups:
   - 🇮🇱 以色列 (Israel) 08 - hotick
   - 🇮🇱 以色列 (Israel) 09 - hotick
   - 🇮🇱 以色列 (Israel) 10 - hotick
-  - 🇮🇱 以色列 (Israel) 11 - hotick
 rules:
 - MATCH,PROXIES

@@ -6,25 +6,25 @@ log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - hotick
   server: 213.183.63.60
-  port: 9098
+  port: 9064
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
+  password: cp8pRSUAyLhTfVWH
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - hotick
-  server: 213.183.63.60
-  port: 9085
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 9ej82EKe2gq7gLAM
-- name: 🇧🇬 保加利亚 (Bulgaria) 03 - hotick
   server: 82.22.99.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - hotick
+  server: 213.183.63.60
+  port: 9061
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 4R3hUfZ2FHhDmNcP
 - name: 🇧🇬 保加利亚 (Bulgaria) 04 - hotick
   server: 213.183.63.60
   port: 9049
@@ -33,19 +33,19 @@ proxies:
   cipher: aes-256-cfb
   password: PRBf4BS2HvJqtWxY
 - name: 🇧🇬 保加利亚 (Bulgaria) 05 - hotick
-  server: 213.183.63.60
-  port: 9054
+  server: 82.22.99.18
+  port: 19999
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇬 保加利亚 (Bulgaria) 06 - hotick
   server: 213.183.63.60
-  port: 9028
+  port: 9098
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 9eeJ2fwnZA5Fxgz8
+  password: aLpQtfEZe445QyHk
 - name: 🇧🇬 保加利亚 (Bulgaria) 07 - hotick
   server: 213.183.63.60
   port: 9066
@@ -55,11 +55,11 @@ proxies:
   password: 2KUaE2a8NWTvuCZ3
 - name: 🇧🇬 保加利亚 (Bulgaria) 08 - hotick
   server: 213.183.63.60
-  port: 9064
+  port: 9054
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: cp8pRSUAyLhTfVWH
+  password: VcFuyXvND2yQWSFY
 - name: 🇧🇬 保加利亚 (Bulgaria) 09 - hotick
   server: 213.183.63.60
   port: 9030
@@ -69,27 +69,21 @@ proxies:
   password: GeregetR8cvQHzYr
 - name: 🇧🇬 保加利亚 (Bulgaria) 10 - hotick
   server: 213.183.63.60
-  port: 9061
+  port: 9028
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 4R3hUfZ2FHhDmNcP
+  password: 9eeJ2fwnZA5Fxgz8
 - name: 🇧🇬 保加利亚 (Bulgaria) 11 - hotick
-  server: 82.22.99.16
-  port: 52014
+  server: 213.183.63.60
+  port: 9085
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  type: ss
+  cipher: aes-256-cfb
+  password: 9ej82EKe2gq7gLAM
 - name: 🇧🇬 保加利亚 (Bulgaria) 12 - hotick
-  server: 82.22.99.6
-  port: 11371
+  server: 82.22.99.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -99,6 +93,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇬 保加利亚 (Bulgaria) 13 - hotick
+  server: 82.22.99.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇬 保加利亚 (Bulgaria) 14 - hotick
   server: 82.22.99.7
   port: 52014
   udp: true
@@ -111,19 +116,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇧🇬 保加利亚 (Bulgaria) 14 - hotick
-  server: 82.22.99.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇧🇬 保加利亚 (Bulgaria) 15 - hotick
-  server: 82.22.99.15
+  server: 82.22.99.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇬 保加利亚 (Bulgaria) 16 - hotick
+  server: 82.22.99.6
   port: 11371
   udp: true
   type: vmess
@@ -153,6 +160,7 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 13 - hotick
   - 🇧🇬 保加利亚 (Bulgaria) 14 - hotick
   - 🇧🇬 保加利亚 (Bulgaria) 15 - hotick
+  - 🇧🇬 保加利亚 (Bulgaria) 16 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -173,5 +181,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 13 - hotick
   - 🇧🇬 保加利亚 (Bulgaria) 14 - hotick
   - 🇧🇬 保加利亚 (Bulgaria) 15 - hotick
+  - 🇧🇬 保加利亚 (Bulgaria) 16 - hotick
 rules:
 - MATCH,PROXIES
