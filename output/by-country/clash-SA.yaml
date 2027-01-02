@@ -29,7 +29,7 @@ proxies:
     public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
     short-id: bab903504066c4ca
   servername: www.ubuntu.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇸🇦 沙特 (Saudi Arabia) 03 - hotick
   server: 130.94.57.31
   port: 443
