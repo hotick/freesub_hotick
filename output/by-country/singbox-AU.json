@@ -20,8 +20,37 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇦🇺 澳大利亚 (Australia) 03 - hotick",
+      "server": "158.173.18.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇦🇺 澳大利亚 (Australia) 04 - hotick",
+      "server": "152.67.115.203",
+      "server_port": 443,
+      "password": "633bc3be486b646190661ac2387c150a",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "850a3fb1cd33a28f12d837578ae1a2e7"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇺 澳大利亚 (Australia) 05 - hotick",
       "server": "51.161.204.242",
       "server_port": 443,
       "uuid": "3c778768-d511-4221-8be3-3eba45640e9e",
@@ -41,16 +70,24 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇦🇺 澳大利亚 (Australia) 04 - hotick",
-      "server": "158.173.18.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇦🇺 澳大利亚 (Australia) 06 - hotick",
+      "server": "54.79.198.219",
+      "server_port": 443,
+      "uuid": "aad760a3-568c-4a1a-87c0-d2391d6a98fe",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "www.stengg.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fm7qI7Drv4UzQBzFatMEeQ2Rtd_a_Ew209x_SC7pfkc",
+          "short_id": ""
+        }
       }
     },
     {
@@ -61,7 +98,9 @@
         "🇦🇺 澳大利亚 (Australia) 01 - hotick",
         "🇦🇺 澳大利亚 (Australia) 02 - hotick",
         "🇦🇺 澳大利亚 (Australia) 03 - hotick",
-        "🇦🇺 澳大利亚 (Australia) 04 - hotick"
+        "🇦🇺 澳大利亚 (Australia) 04 - hotick",
+        "🇦🇺 澳大利亚 (Australia) 05 - hotick",
+        "🇦🇺 澳大利亚 (Australia) 06 - hotick"
       ]
     },
     {
@@ -71,7 +110,9 @@
         "🇦🇺 澳大利亚 (Australia) 01 - hotick",
         "🇦🇺 澳大利亚 (Australia) 02 - hotick",
         "🇦🇺 澳大利亚 (Australia) 03 - hotick",
-        "🇦🇺 澳大利亚 (Australia) 04 - hotick"
+        "🇦🇺 澳大利亚 (Australia) 04 - hotick",
+        "🇦🇺 澳大利亚 (Australia) 05 - hotick",
+        "🇦🇺 澳大利亚 (Australia) 06 - hotick"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

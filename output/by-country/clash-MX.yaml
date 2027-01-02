@@ -5,27 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01 - hotick
-  server: 151.242.20.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 墨西哥 (Mexico) 02 - hotick
   server: 151.242.20.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇽 墨西哥 (Mexico) 03 - hotick
+- name: 🇲🇽 墨西哥 (Mexico) 02 - hotick
   server: 151.242.20.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 墨西哥 (Mexico) 03 - hotick
+  server: 151.242.20.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇽 墨西哥 (Mexico) 04 - hotick
+  server: 151.242.20.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 墨西哥 (Mexico) 05 - hotick
   server: 38.60.224.173
   port: 32153
   udp: true
@@ -33,36 +40,7 @@ proxies:
   uuid: 5cf1f470-3f70-4589-a2a4-4657ea3a1edf
   alterId: 0
   cipher: auto
-- name: 🇲🇽 墨西哥 (Mexico) 05 - hotick
-  server: 151.242.20.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇽 墨西哥 (Mexico) 06 - hotick
-  server: 151.242.20.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 07 - hotick
-  server: 151.242.20.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 08 - hotick
   server: 151.242.20.34
   port: 52014
   udp: true
@@ -75,21 +53,41 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇲🇽 墨西哥 (Mexico) 09 - hotick
-  server: 151.242.20.7
-  port: 52014
+- name: 🇲🇽 墨西哥 (Mexico) 07 - hotick
+  server: 151.242.20.35
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 08 - hotick
+  server: 151.242.20.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 09 - hotick
+  server: 151.242.20.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇲🇽 墨西哥 (Mexico) 10 - hotick
-  server: 151.242.20.25
+  server: 151.242.20.16
   port: 52014
   udp: true
   type: vless
@@ -102,18 +100,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇲🇽 墨西哥 (Mexico) 11 - hotick
-  server: 151.242.20.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 12 - hotick
-  server: 151.242.20.33
+  server: 151.242.20.24
   port: 11371
   udp: true
   type: vmess
@@ -123,6 +110,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 12 - hotick
+  server: 151.242.20.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇲🇽 墨西哥 (Mexico) 13 - hotick
   server: 151.242.20.6
   port: 11371
@@ -135,17 +135,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇽 墨西哥 (Mexico) 14 - hotick
-  server: 151.242.20.24
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 15 - hotick
   server: 151.242.20.8
   port: 1270
   udp: true
@@ -156,8 +145,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇽 墨西哥 (Mexico) 16 - hotick
-  server: 151.242.20.16
+- name: 🇲🇽 墨西哥 (Mexico) 15 - hotick
+  server: 151.242.20.7
   port: 52014
   udp: true
   type: vless
@@ -189,7 +178,6 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 13 - hotick
   - 🇲🇽 墨西哥 (Mexico) 14 - hotick
   - 🇲🇽 墨西哥 (Mexico) 15 - hotick
-  - 🇲🇽 墨西哥 (Mexico) 16 - hotick
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -210,6 +198,5 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 13 - hotick
   - 🇲🇽 墨西哥 (Mexico) 14 - hotick
   - 🇲🇽 墨西哥 (Mexico) 15 - hotick
-  - 🇲🇽 墨西哥 (Mexico) 16 - hotick
 rules:
 - MATCH,PROXIES
